@@ -440,7 +440,10 @@ number: 67 raises and 27 lowers from 0.2.0 to the prose compaction, and the ever
 landed by 0.25.0; the three releases after it added 0.2% to the words. From
 2026-11-05 `TOTAL_CAP` is the limit a commit may not raise for itself: 47,387
 words, 10% over the 43,079 the compaction left, with 45,382 in the skills
-when it was set. The test can't stop such a commit; the rule in `AGENTS.md`
+when it was set. On 2026-11-28 the maintainer raised it by 31 words, to
+47,418, for a clause in SDD's Finish that the 13 words then left could not
+hold, the compaction to follow as separate work
+(`docs/backlog/prose-compaction-owed.md`). The test can't stop such a commit; the rule in `AGENTS.md`
 and the branch reviewer's check do. The cap sits in the test because agents raise
 the lines of `tests/prose-budget.txt` routinely. Reaching it asks the operator
 to compact or raise it. The compaction's record ranked a per-route token cap first.
@@ -612,6 +615,7 @@ the build-history rule included (`skills/using-crucible/SKILL.md`).
 
 ## Changes
 
+- 2026-11-28: `TOTAL_CAP` is 47,418, raised by 31 words on the maintainer's ruling for a clause in SDD's Finish, the compaction left to separate work; because the skills stood 13 words under the cap and the clause took 31.
 - 2026-11-24: features run after a compaction with no skill invoked again, and skills announced without the call, take no new rule, on the maintainer's ruling: the router already requires the call. No position changes.
 - 2026-11-23: the compaction re-read is measured on a code project: in 43 compactions no skill came back cut short, and at 18 of the 22 with a step in flight the controller re-read that step's reference before acting, the 4 others showing no consequence. No position changes.
 - 2026-11-06: a fix to agent-read text restates the sentence over its whole class where that covers the case, no longer only adding a condition; because adding a condition was the one shape the rule named, which pushes a fix toward special cases.

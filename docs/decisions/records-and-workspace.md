@@ -295,6 +295,18 @@ maintainer's preference, for the deletion's order, rebasing and the pull
 request's scope; judgment, accepted by the maintainer, for the
 fast-forward.)
 
+Since 2026-11-28 Finish looks at the base before its suite. With the
+fast-forward's refusal as the only detector, a base that had already
+moved cost two suite runs, the first on a tree that never lands; a
+controller that knew its base had moved reported setting the order aside
+to run the suite once. Where the answer chose a local merge and the base
+holds commits the branch lacks, the base now comes in before the suite.
+The look reads the local base only, and a base can move after it, so the
+refusal stays the guard. Finishing with no close readout runs its tests
+before an option is chosen, and keeps its order. How often a base moves
+under a feature at its Finish is not measured. (Basis: a single incident,
+reported 2026-11-28; judgment, accepted by the maintainer.)
+
 Repository conventions come first in a pull request (2026-10-08), with no
 attempt to detect who owns the repository; a convention that rewrites
 commits already made, such as sign-offs, is a history rewrite and the
@@ -346,6 +358,7 @@ worktree. (Basis: judgment, accepted by the maintainer.)
 
 ## Changes
 
+- 2026-11-28: where the answer chose a local merge and the base already holds commits the branch lacks, Finish brings the base in before its suite, the fast-forward's refusal staying the guard; because a base already moved cost a suite run on a tree that never lands, and a controller set the binding order aside for it.
 - 2026-11-24: SDD Finish deletes the feature workspace after finishing, no longer before it, a discard taking finishing's own typed confirmation, and finishing's local merge is a fast-forward, a moved base coming into the branch first and Finish's suite running again; because a conflict or a red merged result at finishing's merge surfaced on the base, where no review reads, after the workspace was gone.
 - 2026-11-19: the close readout gives the controller's call to keep or drop each deferred minor, lead and `## Questions` item, which the operator's answer may change, in place of a proposal; parked BLOCKER or MAJOR findings, unruled premise asks and open `unstated break` asks keep a proposal and are never the controller's to drop; because in a read of sixteen sessions of one code project 29 such choices drew one departure.
 - 2026-11-05: a feature reads the repository's commit conventions before its first commit, and hands implementers those beyond the instruction files, since meeting them only at a pull request made a sign-off a history rewrite.
