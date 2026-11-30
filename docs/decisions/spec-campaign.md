@@ -355,8 +355,8 @@ overturn after code was found in the task reviews or in the six spec
 amendments made during execution, all ruled contained by the controller;
 the branch reviews were not read for it. Merged MAJORs, premise findings
 counted among them, came to about 6.2 per campaign in round 1, 3.2 in
-round 2, 1.6 in round 3 and 1.0 in round 4, among campaigns reaching
-each. A seat on another host sat in round 1 of all 13, beside 2 to 5
+round 2, 1.6 in round 3 and 1.0 in round 4, among the rounds merged. A
+seat on another host sat in round 1 of all 13, beside 2 to 5
 seats on this host. Answering a controller's process notes, the
 operator wrote: "yep, I believe normally the process converges in two
 rounds". (Basis: measured.)

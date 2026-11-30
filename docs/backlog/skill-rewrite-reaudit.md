@@ -27,7 +27,7 @@
     features; the two that said so restated questions still open, and
     carried them to a disposition.
   - Process notes (`docs/decisions/operator-steering.md` § Process notes):
-    the offer of the full list was taken in none of 19 closes, the
+    the offer of the full list was taken none of the 19 times made, the
     reference behind it was never read, so no draft issue was offered,
     and most seats' remarks never reached the notes. The controller
     recommended cutting the unused parts; the maintainer: "On process

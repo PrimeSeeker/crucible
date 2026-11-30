@@ -220,9 +220,10 @@ it, and in the 8 others every one seeded reached the branch review's
 triage. (Basis: measured; the drift counts are a line proxy, not
 adjudicated.)
 
-The read of 2026-11-30 (§ Blind verification) found the same by another
-method. Of the 48 accepted BLOCKER or MAJOR findings of rounds 2 to 4 in
-13 campaigns, a reader classified 39 as introduced by a fix wave, 5 as
+The read of 2026-11-30 (§ Blind verification) again found most later
+rounds' findings in text a fix wave had written, by another method. Of
+the 48 accepted BLOCKER or MAJOR findings of rounds 2 to 4 in 13
+campaigns, a reader classified 39 as introduced by a fix wave, 5 as
 present at round 1 and missed, 1 as a ruling in flight and 3 as
 undetermined, from the records' own words and, for 8, from the artifact
 at its round-1 revision in git; in four campaigns a later round reversed
