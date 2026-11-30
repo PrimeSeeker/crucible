@@ -1,21 +1,94 @@
-# Re-audit the changes since 0.33.1 on real code, and recalibrate
+# What the reads of real runs leave open, and recalibration
 
 ## Observation
 
-- The re-audit the skill text rewrite owed ran on 2026-11-23, over 36
-  features of one code project on crucible 0.33.1. Its results are in the
-  records that hold each question, its scope and limits in
-  `docs/decisions/fix-verification-and-merge.md` § Blind verification: the
-  verifier stays, the stuck trigger is closed, a lane note with a plan met
-  its reopening condition and was rejected on a check of the campaigns
-  concerned, and the figures of the read of 2026-11-19, whose
-  script counted from a seat index holding 640 of 880 seats, are corrected
-  where recounted.
-- No run on 0.34 or later existed then, so nothing measured the changes
-  made since. That project's first sessions on 0.38.0-rc.1 have begun.
-- The read did not examine the waves' line counts the readout trace lost,
-  the load-bearing marks, or the containment test's exclusions; snapshot
-  blessing never fired.
+- Two reads of one code project's runs are recorded in the records that
+  hold each question: the re-audit of 2026-11-23, 36 features on crucible
+  0.33.1, and the read of 2026-11-30, 12 sessions on 0.38.0-rc.1 to rc.3
+  with crucible's own sessions of the same days. The second read's scope
+  and limits are in `docs/decisions/fix-verification-and-merge.md`
+  § Blind verification: one project, one operator, one reader a question,
+  and classifications that are a reader's judgment.
+- The second read reopens questions the maintainer has not ruled on:
+  - The full-scope pass after every wave (`docs/decisions/branch-review.md`
+    § An iterative loop with a floor and a cap): 1 of 24 later passes
+    raised a MAJOR, one the first pass had missed; controllers flagged a
+    full pass or round after a small change as costly 5 times, the
+    operator once skipping the pass after a wave past the cap; and on the
+    largest branch the third to sixth passes read part of the diff and
+    relied on earlier passes for the rest.
+  - The terminal pass's wait (`docs/decisions/spec-campaign.md` § Stop
+    rule and cap): held in 6 of 10 campaigns, 31 hours in all, mostly
+    overnight or across a session's exit; two of its six answers changed
+    nothing in the artifact.
+  - The ledger's questions (`docs/decisions/branch-review.md` § The
+    ledger's questions): the condition reopening the exclusion's removal
+    was met, later passes restating earlier passes' questions in 4
+    features; the two that said so restated questions still open, and
+    carried them to a disposition.
+  - Process notes (`docs/decisions/operator-steering.md` § Process notes):
+    the offer of the full list was taken in none of 19 closes, the
+    reference behind it was never read, so no draft issue was offered,
+    and most seats' remarks never reached the notes. The controller
+    recommended cutting the unused parts; the maintainer: "On process
+    notes, given what was highlighted (various flavours of oops, which
+    are on priors unfruitful to fight), I wasn't inclined to look
+    further, maybe I should eventually".
+  - Record corrections: widening them is agreed in principle and has an
+    item of its own (`record-corrections-wider.md`).
+  - The calibrations (below).
+- Neither read reached:
+  - The routes on prose-only branches. Two such features of similar size
+    were built back to back on crucible itself: the folded route took 27
+    seat runs, the very-small lane 6, and none of the lane's three
+    full-scope reads raised a BLOCKER or MAJOR. One pair settles nothing,
+    and the folded feature changed review mechanics across routes while
+    the lane's replaced no mechanism. No folded prose feature ran in the
+    second read's window. Crucible's own 7 features then all ran on the
+    lane, and 4 of their 17 full-scope reads raised a MAJOR, in 2 of
+    them; one, forecast to overturn nothing, re-shaped the landing's
+    merge, which every route builds on, while every reviewer answered the
+    overturn question no.
+  - A plan phase meeting a ruling between its readout and its terminal
+    pass, which has no stated path: none in 6 plan phases, the readout
+    going out with or after the pass in 4.
+  - Whether the retirement of `[LOAD-BEARING]` marks
+    (`docs/decisions/the-spec.md`, 2026-11-02) let a failure reach a
+    later stage. Of the rest the re-audit left unexamined, snapshot
+    blessing fired in neither read, and the containment test's
+    exclusions fired in none of about 9 applications in the second; the
+    waves' line counts the readout trace lost were measured from git,
+    and whether their loss reached a later stage was not read.
+  - Whether a stop was overturned after code
+    (`campaign-early-stop-investigation.md`).
+- The second read saw these, and nobody has ruled on them:
+  - Controllers ruled alone on a committed lane note's binding text four
+    times, and one edited the Intent after the handoff to execution
+    (`docs/decisions/routes.md` § The very-small lane).
+  - Controllers read answers as covering more than they said: engagement
+    with a side question as a design's approval, and "Your call here",
+    given on three decisions, as a go-ahead for a landing, which the
+    controller then made; and in three sessions the confirmation that an
+    umbrella's next child is not in flight elsewhere, which a skill
+    prescribes asking for, was stated instead of asked.
+  - The same `CONCLUSION-CHANGING` stop correction was met two ways, one
+    controller running the further round without the decision ask the
+    correction is (`docs/decisions/terminal-pass.md` § What the pass
+    reports).
+  - A rulings list that re-shaped a major mechanism passed its verifier,
+    which checks landing; only the terminal pass saw the re-shape.
+  - Recorded readouts were fuller than what the operator received in 5
+    of 68, three of them never sent, and a second read passed a close
+    lacking an ask the operator was sent
+    (`docs/decisions/fix-verification-and-merge.md` § Readouts and the
+    trace).
+  - Three defects of one feature were found after every pass by the
+    controller's own runs on real data, at a process boundary the tests
+    mock and no reviewer may run.
+  - Seats' recurring tool frictions (a scratch script's import path,
+    shell heredocs, duplicate waiters on one test run, a search tool
+    finding nothing in the ignored workspace) mostly never reached a
+    note.
 - Crucible's calibrations (four or five seats in a large new spec's first
   round, the cap of four rounds, plan sizes) come from one project, and
   were meant to be re-derived before reuse elsewhere; the README says where
@@ -24,121 +97,29 @@
   too expensive: one run can burn about 5% of a weekly usage limit. The
   outcome review found no detectable difference
   (`docs/decisions/publication.md`), and a recount of campaign records left
-  the cap unchanged (`campaign-early-stop-investigation.md`). The re-audit's
-  campaigns, on the same project, seated two seats in round 1 in 10 of 23
-  and four or five in 10, ran one to four rounds, one reaching the cap, and
-  planned 3 to 14 tasks: what controllers chose, not what serves.
+  the cap unchanged (`campaign-early-stop-investigation.md`). The
+  re-audit's campaigns seated two seats in round 1 in 10 of 23 and four or
+  five in 10, ran one to four rounds, one reaching the cap, and planned 3
+  to 14 tasks. The second read's 13 seated 2 to 5 seats on this host in
+  round 1, with a seat on another host in each, ran one to four rounds,
+  two reaching the cap, and planned 4 to 17 tasks: in both, what
+  controllers chose, not what serves. Answering a controller's process
+  notes, the maintainer: "yep, I believe normally the process converges
+  in two rounds".
 
 ## Follow-up
 
-Once a few features of real code have run on 0.38 or later, read their
-transcripts for the threads below. Count seats from the transcripts
-themselves: the index behind the read of 2026-11-19 took dispatches from an
-event that repeats them without a timestamp and lost the originals. Report
-aggregate figures only for any project, and judge a session by its events'
-timestamps: a file's date can be recent on an old run.
-
-Read what the lean-gates narrowing did
-(`docs/decisions/operator-steering.md`, `docs/decisions/branch-review.md`,
-`docs/decisions/adjudication.md`, `docs/decisions/terminal-pass.md`). Five
-things, each against what the runs on 0.33.1 showed before it:
-
-- the share of decisions put to the operator that are housekeeping: about
-  30% by the reader seats of 2026-11-19, about half by the re-audit's hand
-  check of 30 items, two classifications;
-- later full-scope passes per first pass: 51 per 34, about 1.5;
-- any BLOCKER or MAJOR a later pass raised, and whether the first pass
-  missed it or a wave introduced it: 3 in 51 later passes, none introduced
-  by a wave;
-- any choice the operator said they should have been asked, which the test
-  for a choice no skill puts to them withheld;
-- any controller ruling on a literal-reading finding that a later pass or
-  the operator reversed: no adjudicator's ruling of 24 was reversed, and
-  one controller's ruling, that a stop rule read literally did not fire,
-  was later superseded by an amendment the operator confirmed.
-
-On the terminal pass's record check, before lean-gates, 20 of 22 spec first
-passes reported a record correction, 63 in all.
-
-Such a read shows what the remaining passes caught and what the operator
-objected to. It cannot show a defect that a pass not run would have caught,
-what the narrowed steps cost, or what every pass missed: the earlier counts
-have no ground truth behind them, and the figures are approximate.
-
-Read what the path for a late ruling and the recorded readout did (the last
-paragraph and the list of `skills/redteaming/references/round-readout.md`;
-`docs/decisions/fix-verification-and-merge.md`,
-`docs/decisions/spec-campaign.md`, `docs/decisions/terminal-pass.md`). Four
-things, each against what was observed before them:
-
-- whether a ruling arriving after a spec campaign's last numbered round's
-  fix list froze went by that path, what its rulings list's verifier found,
-  and whether the list raised an ask of its own; before it, three campaigns
-  met such a ruling and their controllers did three different things, and
-  in about 20 campaigns of one code project at least 2 of 11 fix passes
-  around the terminal pass carried a ruling, a lower bound;
-- whether recorded readouts match the messages delivered; before it, in two
-  runs the controller recorded a shortened readout and delivered a fuller
-  one. Only a read of transcripts can show this: no seat reads the
-  operator's messages;
-- whether a plan phase met a ruling between its readout and its terminal
-  pass, which has no stated path; none is known, the three known cases being
-  spec campaigns;
-- how often a ruling arrived after the terminal pass was dispatched, the case
-  the rule sends to the campaign's close, and how long the terminal pass's
-  wait for the operator's answers held, so the trade-off accepted over never
-  waiting gets a figure; no figure exists from before, neither was observed.
-
-Read what process notes did (`docs/decisions/operator-steering.md`
-§ Process notes): whether controllers made notes as the work went and
-offered them in a line when it ended, whether that line named what deserved
-attention and whether the operator agreed with the choice (since 2026-11-23
-it no longer gives a count), whether expected but large costs came back
-into the line as "material" (a branch reviewer asked; the maintainer reads
-the word as beyond what the work was expected to cost, and left the
-wording), what the notes held and which causes they named, whether a seat's
-remark reached them as the seat wrote it, whether seats reported the host's
-rule against report files as something off (two did on the build of process
-notes; none of nine probe seats did, with or without the rule's reason; on
-one run with the reason, four or more seats did, so since 2026-11-26 the
-rule frames the file as the host rule's exception: count reports after
-that), and
-whether an operator took the offer. Before them, a keyword search of 18
-sessions over two weeks found one operator request for a process report,
-and nothing measured whether anything had been volunteered.
-
-Read what the changes of 2026-11-23 did
-(`docs/decisions/branch-review.md` § Record corrections;
-`docs/decisions/routes.md` § The very-small lane): how many record
-corrections controllers made after a review ended, and whether a later
-read found one wrong or reaching a document that binds work; whether a lane
-note written without being shown departed from the design the operator
-approved, and whether a branch reviewer's goal check found it; whether a
-reviewer who found a note excluding something asked for raised it as a
-premise finding, which the lane passage's "mismatch" implies and the
-definition in `skills/redteaming/references/premise-asks.md` does not name
-(a branch reviewer asked; either route reaches the operator); and whether a
-prose change on the lane landed with an outcome its Intent stated and its
-text did not carry. Nothing was measured before them: they rest on a
-controller's notes on three features.
-
-Read whether a full-scope pass re-raised an earlier pass's question, which
-reopens the branch reviewer's read of the ledger's `## Questions`
-(`docs/decisions/branch-review.md` § The ledger's questions).
-
-Compare the routes on branches that are prose only. Two such features of
-similar size were built back to back on crucible itself: the folded route
-took 27 seat runs, the very-small lane 6, and none of the lane's three
-full-scope reads raised a BLOCKER or MAJOR. One pair settles nothing, and
-the folded feature changed review mechanics across routes while the lane's
-replaced no mechanism. Read what the folded feature's spec campaign found
-that a branch review would have missed, and whether the overturn question
-(`skills/subagent-driven-development/references/review-terms.md` § The
-arrangement questions), which asks how likely an overturn is, should also
-weigh what one costs where the branch is text.
-
-From the same runs, read seat counts, rounds and plan sizes against the
-calibrations and re-derive what they support, labelling results from one
-project as one project's. A second project is better evidence, not a
-condition. Where the retirements the read did not examine come up, read
-whether their failure reached a later stage or the operator.
+- Each reopened question waits on the maintainer's ruling; record each
+  ruling in the record that holds the question.
+- Once runs reach what these did not, read them for those threads. Count
+  seats from the transcripts themselves; take a seat's reply from the
+  host's hand-back call, not the seat file's last message, and an
+  operator's message typed while the controller works from its queued
+  attachment, which digests have missed; recover records written through
+  the shell from the transcripts' reads of them. Take figures from a
+  report's tables, not its summary lines, report aggregate figures only
+  for any project, and judge a session by its events' timestamps.
+- From the same runs, read seat counts, rounds and plan sizes against the
+  calibrations and re-derive what they support, labelling results from
+  one project as one project's. A second project is better evidence, not
+  a condition.
