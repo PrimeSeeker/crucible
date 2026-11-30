@@ -21,6 +21,15 @@
 - Both were found by the last branch-review pass of the change that made
   them, with the skills' word total at `TOTAL_CAP`, so neither fix had
   words.
+- The read of 2026-11-30 saw what the workspace's deletion costs on one
+  code project (`docs/decisions/operator-steering.md` § Process notes):
+  two controllers told the operator that the offer of the rest of the
+  notes had lapsed with the workspace, five kept a copy of the notes
+  outside it, which the rule does not provide for, an item one controller
+  gave the operator after its landing never reached the notes, and a
+  reviewer's
+  question left unanswered at a landing survived only in the
+  conversation.
 
 ## Follow-up
 

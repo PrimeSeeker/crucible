@@ -43,9 +43,20 @@
 - Since 2026-11-26 § Report file frames the file as the exception to that
   host rule, and § Report file required is gone
   (`docs/decisions/instruments.md` § Why › Report files).
+- The read of 2026-11-30 counted them on one code project's runs
+  (`docs/decisions/fix-verification-and-merge.md` § Blind verification
+  gives its limits). After that change, on 0.38.0-rc.3, two readers'
+  lists name four blind verifiers on the bounded role returning without
+  the file, two saying their write tool was unusable and none citing the
+  host's rule; each report was saved by the controller or written on a
+  resume. Before it, on rc.1 and rc.2, two more did, one the verifier
+  above. Seats naming the clash fell from 18 of 275 to 10 of 255, and
+  none skipped the file for the host's rule. No other seat kind's misses
+  were counted.
 
 ## Follow-up
 
-- Count report-file misses on runs after 2026-11-26, by role. If they
-  persist, carry the report path too as an absolute path in the slot card,
-  as the scratch directory now is.
+- Misses persist after 2026-11-26 on the bounded role's blind verifiers,
+  half of them saying no write tool was usable. Find why those seats
+  report one unusable, or carry the report path too as an absolute path in the slot
+  card, as the scratch directory now is.

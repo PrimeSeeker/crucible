@@ -12,6 +12,10 @@
   praised and called prone to scope creep
   (`docs/decisions/runtime-adapters.md` § Codex as a host). Neither
   measured a review seat.
+- In one feature of a code project's runs on 0.38.0-rc.3, the operator
+  had round 1's seat on another host run on the 6.2 line as a test; its
+  controller reported three findings no other seat had, none fabricated.
+  No seat ran both lines from one card, so the comparison is still owed.
 
 ## Follow-up
 
