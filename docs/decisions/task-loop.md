@@ -341,7 +341,7 @@ retirement and, at the execution-retirements brainstorm, for the cap of
 three and the ask's options.) The re-audit of 2026-11-23 (§ Around the
 diff) left that retirement untested: of 146 tasks, 34 had one fix
 wave and none a second, and no task's fixes kept failing. (Basis:
-measured.) In the read of 2026-11-30 (§ Task review) 18 tasks took one
+measured.) In the read of 2026-11-30 (§ Task review) 17 tasks took one
 fix wave and one a second, which closed the two findings its first
 re-review had found not addressed; none reached a third, so the
 retirement is still untested. (Basis: measured.)

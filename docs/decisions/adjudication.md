@@ -198,9 +198,10 @@ In the read of 2026-11-30 (its scope and limits in
 adjudicator ran. Controllers ruled on 28 literal-reading findings, 22 in
 the task loop and 6 in the branch review, and none was reversed by a
 later pass or the operator, who confirmed three explicitly and met the
-rest, listed in close readouts, with blanket answers. Two of the six
-were on very-small-lane diffs the controller had written itself; it
-upheld both findings, so no dispute arose for an adjudicator
+rest, listed in close readouts, with blanket answers. Three of the six
+were on very-small-lane diffs, two of them written by the controller
+itself; it upheld all three findings, so no dispute arose for an
+adjudicator
 (`docs/decisions/routes.md` § The very-small lane has its rulings on a
 note's text). That counts
 controllers' rulings on literal readings, the earlier figure

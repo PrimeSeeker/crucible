@@ -61,7 +61,7 @@
     reviewer found one in the second read's 29 lane passes.
   - A plan phase meeting a ruling between its readout and its terminal
     pass, which has no stated path: none in 6 plan phases, the readout
-    going out with or after the pass in 4.
+    going out with or after the pass in 5.
   - Whether the retirement of `[LOAD-BEARING]` marks
     (`docs/decisions/the-spec.md`, 2026-11-02) let a failure reach a
     later stage. Of the rest the re-audit left unexamined, snapshot

@@ -520,11 +520,13 @@ times in 4 campaigns, and once more at a landing. One changed the
 artifact before the close: it answered an ask the pass's
 `CONCLUSION-CHANGING` correction had put again and rode the pass's further
 wave, which the reader judged could be read as the late ruling in that
-wave rejected below or as a terminal-pass finding the wave takes. Another
+wave rejected below or as a terminal-pass finding the wave takes. One
+more, leaving the call to the controller, opened a further round whose
+wave changed it. Another
 changed the artifact after the close, by a scoped amendment. 1 of the 10
 spec further waves carried a ruling, against a lower bound of 2 of 11 fix
 passes around the terminal pass before. No plan phase met a ruling
-between its readout and its terminal pass; in 4 of the 6 the readout went
+between its readout and its terminal pass; in 5 of the 6 the readout went
 out with or after the pass's dispatch. (Basis: measured, the reading of
 the further wave a reader's judgment.)
 

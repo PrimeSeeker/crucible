@@ -119,7 +119,9 @@ passes' 34 minors traced 10 to a wave, 16 to the branch before its
 waves, 6 to the operator's ruling, another landing on the base or the
 controller's own conflict resolutions, and 2 to earlier passes, carried.
 On the largest branch, 135 files, the third to sixth passes said they
-read part of the diff in full and relied on earlier passes for the rest.
+read part of the diff in full and relied on earlier passes for the rest:
+no reader's figure, but a lead of the seat on another host, which the
+controller confirmed in those passes' own reports.
 Five controllers left a minor out of the cleanup wave in so many words
 because it only reworded, two of those coming back through the
 operator's answer. Controllers flagged the review's cost or rules to the
