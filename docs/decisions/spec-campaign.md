@@ -339,6 +339,28 @@ any stop was overturned after code was not determined. Among campaigns
 reaching each round, round 1 merged about 3.7 MAJORs per campaign, round 2
 about 2.2 and round 3 about 1.4. (Basis: measured.)
 
+The read of 2026-11-30 (its scope and limits in
+`docs/decisions/fix-verification-and-merge.md` § Blind verification)
+followed 13 spec-stage campaigns: 8 stopped on the question, 2 closed at
+the cap after the terminal pass showed their round-3 stop resting on a
+wrong judgment, each fourth round finding one MAJOR, and the operator
+superseded or redirected 3. They ran one round in 1, two in 4, three in
+6 and four in 2, against 8, 10, 4 and 1 of the re-audit's 23. The pass
+flagged the stop basis `CONCLUSION-CHANGING` in 3 of the 10 stops it
+read, against 4 of 21; in all three every seat of the stop round had
+forecast no overturn, and what was wrong was the controller's judgment
+that the stop round's wave, or the rulings applied after it, re-shaped
+nothing. No stop was called against a seat's forecast of an overturn. No
+overturn after code was found in the task reviews or in the six spec
+amendments made during execution, all ruled contained by the controller;
+the branch reviews were not read for it. Merged MAJORs, premise findings
+counted among them, came to about 6.2 per campaign in round 1, 3.2 in
+round 2, 1.6 in round 3 and 1.0 in round 4, among campaigns reaching
+each. A seat on another host sat in round 1 of all 13, beside 2 to 5
+seats on this host. Answering a controller's process notes, the
+operator wrote: "yep, I believe normally the process converges in two
+rounds". (Basis: measured.)
+
 The hypothesis-specs umbrella asked that a seat be able to say the spec,
 or the goal behind it, is wrong without costing a fix wave, so a premise
 finding reaches the operator as a decision ask rather than as an open
@@ -385,6 +407,16 @@ by the maintainer, who chose it over never waiting; the controller's
 calls in the spec campaign, told to the maintainer in a round readout,
 for its reach to an earlier round's asks and the end on a deferring
 answer.)
+
+In the read of 2026-11-30 (above), 6 of the 10 campaigns that reached a
+terminal pass waited, 31 hours in all: four waits ran 3 to 10 hours,
+overnight or across a session's exit, and the shortest under five
+minutes, the operator present. The answers were three delegations, two
+acceptances of the recommendation and one choice, and two of the six
+changed nothing in the artifact. The other four campaigns held no ask
+and dispatched within seconds; six times the pass went out 5 to 10
+seconds before the readout it follows was delivered, no ask pending. No
+figure from before the wait exists. (Basis: measured.)
 
 The arrangements spec, as approved at its digest gate, made the stop a
 downshift for the operator to confirm, never the controller's alone;
@@ -483,6 +515,7 @@ maintainer in its round readouts, for the question kind and the line.)
 
 ## Changes
 
+- 2026-12-01: the outcomes of the read of 2026-11-30 are recorded: 13 campaigns on real code, their rounds and seats, the terminal pass flagging 3 of 10 stop bases, each a controller's judgment that the stop round re-shaped nothing where every seat forecast no overturn, and no overturn after code found; and the terminal pass's wait, held in 6 of 10 campaigns for 31 hours, two of its answers changing nothing. No position changes.
 - 2026-11-23: the first campaigns on real code under the overturn question are recorded, the terminal pass flagging 4 of 21 stop bases and whether any stop was overturned after code undetermined, with the round-1 yield of the outside-the-frame lens and of a seat on another host; the operating stance's figure is the recount's (`docs/decisions/terminal-pass.md`). No position changes.
 - 2026-11-20: before dispatching the terminal pass the controller waits for an answer, a deferral included, to each decision ask whose answer it judges could change the artifact, a premise ask aside, and a premise ruling's change takes the path any ruling's takes (`skills/redteaming/references/round-readout.md`); because a pass run before the answer reads text about to change, and three controllers met a ruling after the last numbered round with no stated path (`docs/decisions/fix-verification-and-merge.md`).
 - 2026-11-19: the terminal pass reports a breach of the operating stance through the kinds of correction it still reports and its line on a record materially misleading as a whole, no longer through the bias line, since in a read of sixteen sessions of one code project reporting every mismatch had not reduced the lean toward the controller's recommendation and, of about 24 readouts reporting corrections, two visibly changed what happened next (`docs/decisions/terminal-pass.md`).

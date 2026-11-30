@@ -165,7 +165,15 @@ the request among its inputs, for a premise finding. Beside an approval the
 request now quotes the option approved, and beside a message pointing to a
 document its path (`docs/decisions/the-spec.md`), so a goal check reads
 more than a bare yes. (Basis: measured, for the counts; judgment, accepted
-by the maintainer, for the withdrawal.)
+by the maintainer, for the withdrawal.) In the read of 2026-11-30 (its
+scope and limits in `docs/decisions/fix-verification-and-merge.md`
+§ Blind verification), none of the 29 lane goal checks, on the code
+project and on crucible's own, called a note a mismatch, while 3 of the
+12 notes departed from the approved design, each disclosed by its
+controller, and one reviewer described a departure without calling it
+one (`docs/decisions/routes.md` § The very-small lane); no lane pass
+labelled a finding `premise`. (Basis: measured, the departures a
+reader's judgment.)
 
 Doubts stopped at the controller. A seat question could be carried to
 the readout, but the readout's list had no item for it, and a doubt
@@ -339,6 +347,7 @@ records that cite "the audit" draw on these figures. (Basis: measured.)
 
 ## Changes
 
+- 2026-12-01: the outcome of the read of 2026-11-30 for the lane's goal check is recorded: 29 checks called no note a mismatch while 3 of 12 notes departed from the approved design, each disclosed. No position changes.
 - 2026-11-24: the branch reviewer runs the goal check only on the very-small lane, keeping the request among its inputs; because in the re-audit all 85 branch-review goal checks raised nothing, several checking against the controller's summaries of a request that held only approvals, while round 1's goal checks changed designs and the lane's is the one check of the note's exclusions against what was asked.
 - 2026-11-23: the re-audit's outcomes for the retired premise hold and the narrowed goal check are recorded: the hold's target failure occurred once and the terminal pass caught it, at the cost of a round, and 85 branch-review goal checks raised nothing, several noting a request that held only approvals. No position changes.
 - 2026-11-23: on the very-small lane the goal check reads the note's Out of scope with its Intent; because the operator no longer approves the note, so nothing else holds its exclusions against what was asked (`docs/decisions/routes.md`).

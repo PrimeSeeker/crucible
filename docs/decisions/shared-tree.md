@@ -110,7 +110,13 @@ reviewers added and removed a throwaway worktree to run tests at the base,
 a write to the repository's shared git metadata that the status check does
 not see; each said so in its report. One branch wave's re-review read a
 moving tree, the controller resuming the implementer while it ran. (Basis:
-measured; checks run in PowerShell may be undercounted.)
+measured; checks run in PowerShell may be undercounted.) In the read of
+2026-11-30 (its scope and limits in
+`docs/decisions/fix-verification-and-merge.md` § Blind verification), 5
+of the code project's 38 branch-review passes added such a worktree and
+removed it; controllers reported two to the operator and barred it in
+later briefs, and no re-reviewer did it. (Basis: measured, by a scan of
+the seats' shell calls.)
 
 An umbrella's closing review runs after the last landing, in the session's
 checkout, usually on the base, so another session landing there moves HEAD
@@ -173,6 +179,7 @@ seat beside a live one, so the gate stayed untested. (Basis: measured.)
 
 ## Changes
 
+- 2026-12-01: the outcome of the read of 2026-11-30 is recorded: 5 of 38 branch-review passes added and removed a throwaway worktree. No position changes.
 - 2026-11-23: the re-audit's outcomes are recorded: one difference in 301 status checks, the controller's own announced edit; no review seat writing into the tree, three branch reviewers writing to shared git metadata the check cannot see; and no seat replaced, so the replacement gate untested. No position changes.
 - 2026-11-07: a fresh look is a status-check window, using the host's temporary directory and recording a dirty tree before a workspace exists; because it can fire before any feature's worktree, and that uncommitted work is not the controller's to clean (`docs/decisions/model-roles-and-effort.md` § A fresh look).
 - 2026-11-04: another session's landing voiding a closing review's window is stated as an accepted residual, and an exception for it declined; because no such void is on record and the exception would cost a second rule.

@@ -220,6 +220,15 @@ it, and in the 8 others every one seeded reached the branch review's
 triage. (Basis: measured; the drift counts are a line proxy, not
 adjudicated.)
 
+The read of 2026-11-30 (§ Blind verification) found the same by another
+method. Of the 48 accepted BLOCKER or MAJOR findings of rounds 2 to 4 in
+13 campaigns, a reader classified 39 as introduced by a fix wave, 5 as
+present at round 1 and missed, 1 as a ruling in flight and 3 as
+undetermined, from the records' own words and, for 8, from the artifact
+at its round-1 revision in git; in four campaigns a later round reversed
+an earlier round's fix. (Basis: measured, the classes a reader's
+judgment.)
+
 ### Repeat hits
 
 The maintainer saw campaigns generate special cases round after round,
@@ -414,6 +423,47 @@ verdict may lend comfort to a wave wrong in ways it cannot see. An agent's
 recommendation, which the maintainer accepted. (Basis: judgment, accepted
 by the maintainer, 2026-11-23.)
 
+The read of 2026-11-30 covered the transcripts and records of 12 sessions
+of one code project between 2026-11-23 and 2026-11-29, 530 dispatched
+seats, all on crucible 0.38.0-rc.1 to rc.3, and five sessions on
+crucible's own repository in the same days, 40 seats, with one operator
+throughout. Six reader seats on the default role read it, one question
+each, so each figure is one reader's and each classification that
+reader's judgment. A seat on another host recounted the branch-review
+passes and their severities and matched the reader's totals; the
+controller checked the table sums behind the headline figures of four of
+the six reports, and three single claims against the transcripts or the
+seats' own reports. Half the code project's sessions ran their controller
+on the alternate role's model and half on the default role's, and the
+readers split some figures by it. The two groups also differed in
+crucible version, the default role's sessions running rc.1 and rc.2 and
+the alternate role's rc.1 and rc.3, in their features, the default
+role's holding four of the five very-small lanes and the alternate
+role's the long umbrella efforts and one feature that went through three
+designs, and in how the operator answered, so a split shows a difference
+between those sessions and explains it by none of these. The re-audit's
+sessions also ran both models, its figures unsplit, so no split is set
+beside it. Whether a later stage would have caught what a mechanism
+caught is a reader's judgment throughout, and the transcripts are not in
+this repository; other records cite this paragraph for the read's scope.
+(Basis: measured.)
+
+That read counted 62 verifier runs: 32 on numbered rounds' waves, 10 on
+terminal passes' waves, 6 on plan phases' waves, 4 on rulings lists, 1 on
+a scoped amendment after a close and 9 re-checks of a repair. 9 changed
+the artifact, by a repair of a fix not landed or landed at fewer sites
+(5), of a delta claim found FALSE (2) or of an untraced hunk (2), no
+severity staked on any; 2 more carried a remark outside the verifier's
+mandate into the next fix list, 8 kept an untraced hunk with a reason or
+found the controller's list naming sites it need not, and about 43 were
+clean. No re-check failed. The re-audit's 12 of 72 counted a change to
+the artifact or its record, so the units differ slightly. The runs wrote
+236 thousand output tokens, a median of about 3.5 thousand. Checking
+landing and not design, the verifier passed a rulings list that
+re-shaped a major mechanism (§ Rulings after the last round) and a
+rewording that no longer parsed, which a second read found. (Basis:
+measured.)
+
 ### Rulings after the last round
 
 Once a spec campaign's last numbered round had applied and verified its
@@ -452,6 +502,28 @@ goes on, so the pass follows the ruling on it. (Basis: judgment, accepted by the
 the call on the verified wave to the agent; the controller's calls in
 the spec campaign, told to the maintainer in its readouts, for the rest.)
 
+In the read of 2026-11-30 (§ Blind verification), 6 of the 10 spec
+campaigns that reached a terminal pass met a ruling after their last
+numbered round's fix list froze. Four took the rulings list and its
+verifier, which found every item landed, needed no repair and raised no
+ask, for about 11 thousand output tokens in all; in the other two the
+ruling kept the spec as it stood, so no list ran. None improvised another
+procedure. One list removed two of an umbrella's five children, a major
+mechanism; its verifier passed it, and the terminal pass flagged the stop
+basis it left standing, the operator then leaving a further round to the
+controller, which ran none. Rulings arrived after the pass's dispatch 5
+times in 4 campaigns, and once more at a landing. One changed the
+artifact before the close: it answered an ask the pass's
+`CONCLUSION-CHANGING` correction had put again and rode the pass's further
+wave, which the reader judged could be read as the late ruling in that
+wave rejected below or as a terminal-pass finding the wave takes. Another
+changed the artifact after the close, by a scoped amendment. 1 of the 10
+spec further waves carried a ruling, against a lower bound of 2 of 11 fix
+passes around the terminal pass before. No plan phase met a ruling
+between its readout and its terminal pass; in 4 of the 6 the readout went
+out with or after the pass's dispatch. (Basis: measured, the reading of
+the further wave a reader's judgment.)
+
 ### Readouts and the trace
 
 The coverage check on readouts used to run in a script: the round checks
@@ -472,12 +544,26 @@ the operator a fuller one, so the terminal pass, which reads the record,
 reported omissions the delivered asks did not have, and its second read
 could not check what was delivered. The rule to deliver the readout as
 recorded already stood; only a read of transcripts can show whether the
-new wording stops the shortening (`docs/backlog/skill-rewrite-reaudit.md`).
+new wording stops the shortening (below).
 (Basis: two runs, for the observation; judgment, an agent's proposal
 approved by the maintainer with the design, for word-for-word delivery
 and dropping "compact"; the controller's addition while writing the
 spec, not put to the maintainer on its own, for recording a close's
 corrections before delivery.)
+
+In the read of 2026-11-30 (§ Blind verification) a reader compared 68
+recorded readouts with the messages delivered: 7 word for word, 37 word
+for word in the readout's body with framing added outside it, such as a
+heading or a status line, 16 the same in substance with differences
+inside, 3 materially different, 3 recorded and never delivered, and 2
+delivered with no record found. The shortened record appeared once, a
+close whose delivery added a section and a second decision ask the record
+lacked, so its second read checked a close without the ask the operator
+received; the reverse, a record fuller than the message delivered or a
+readout recorded and never sent, appeared 5 times. Most closes and many round records
+were written through the shell just before delivery, so only the
+transcripts show what was sent. (Basis: measured, the classes a reader's
+judgment.)
 
 ## Rejected
 
@@ -508,6 +594,7 @@ corrections before delivery.)
 
 ## Changes
 
+- 2026-12-01: the outcomes of the read of 2026-11-30 are recorded, its scope and limits stated once in § Blind verification: 62 verifier runs, 9 changing the artifact; every late ruling in a spec campaign taking the rulings list or needing none, one list passed by its verifier though it re-shaped a mechanism; 68 recorded readouts against the messages delivered, the shortened record once and the reverse five times; and 39 of 48 later-round MAJORs introduced by a fix wave. No position changes.
 - 2026-11-23: the verifier stays, no longer for now, on an agent's recommendation the maintainer accepted; because on 72 runs over 36 features of one code project it repaired unlanded fixes, breakage the wave brought and false claims at little cost, every catch with a full read coming and 60 runs changing nothing. What the same read showed of retired merge conservation, deferred minors and repeat hits is recorded, and changes no position.
 - 2026-11-20: only a repair's ask on the rulings list holds no pass; the cap's ask decides whether the campaign goes on and the pass follows its ruling, since the record said the opposite of the skill text, whose cap offers a round or a supersede that voids a pass dispatched before the answer.
 - 2026-11-20: the recorded readout is the delivered one word for word, less its trace, the record format no longer calling it compact, and a close is delivered only once a second read's corrections are recorded in it; because in two runs the controller recorded a shortened readout and delivered a fuller one, so the terminal pass audited text the operator had not seen.

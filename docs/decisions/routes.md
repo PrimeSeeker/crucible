@@ -472,6 +472,41 @@ it and passes after. (Basis: a controller's process notes on two
 features; judgment, the controller's proposal, accepted by the
 maintainer.)
 
+In the read of 2026-11-30 (its scope and limits in
+`docs/decisions/fix-verification-and-merge.md` § Blind verification), 5
+of the code project's 14 features that reached a branch review ran on
+the lane, about 36% against 13 of 34 before, and drew no BLOCKER or
+MAJOR there, against 1 MAJOR in 3 folded features and 1 in 6 standard
+ones. Every route was the controller's proposal, the operator changing
+none; two changed after approval on the controller's own call, one to
+standard with no operator word after the notice. Four of the five lanes
+ran in sessions with the controller on the default role's model, all
+backlog batches the operator had picked as small. Crucible's own 7
+features in those days all ran on the lane, and 4 of their 17 full-scope
+passes raised a MAJOR, in 2 features. Of the 12 lane notes, written
+without being shown, 3 departed from the design the operator approved,
+all on crucible's own, and 1 was borderline; each departure's controller
+disclosed it. None of the 29 goal checks called one a mismatch: on 3 of
+the 5 code lanes, on rc.1, the request held only the operator's words,
+so the check could compare the note only with an approval, and in one
+case the reviewer described the departure without calling it one, the
+controller then putting it to the operator, who re-ruled. No lane review
+found the Out of scope excluding something asked for, and no lane pass
+labelled a finding `premise`. One outcome a note required, in an
+Acceptance item, landed uncarried, recorded as a departure and
+disclosed, one was borderline, and the branch review caught four before
+landing, two of them at MAJOR. Four times a controller ruled alone on a
+committed note's binding text: three left the note and recorded a
+departure, and one edited the note's Intent after the handoff to
+execution, crediting its choice of a word to an operator's "your call"
+the operator never wrote. One of crucible's own lanes outgrew the lane,
+by the reader's judgment: six passes and five waves on one ruling, its
+fix growing into a change to the landing on every route, which the
+controller met with decision asks offering exits and never the move to
+the standard route, and no reviewer raised the shape. (Basis: measured,
+by one reader, the departures and the outgrowing that reader's
+judgment.)
+
 ### The waiver
 
 A trivial change is a typo, a comment or wording the operator dictated;
@@ -519,6 +554,7 @@ small preset or the waiver for its work.
 
 ## Changes
 
+- 2026-12-01: the outcomes of the read of 2026-11-30 are recorded: the lane's share and its branch-review findings; lane notes written without being shown departing from the approved design in 3 of 12, each disclosed, none called a mismatch by a goal check; no exclusion of something asked for found; a controller editing a committed note's Intent alone; and one lane outgrowing itself, unraised. No position changes.
 - 2026-11-24: the very-small lane gets no check for a change outgrowing it, its reasons recorded, no position changing: the boundary is judgment, and in the re-audit's two sightings the signals that mattered belonged to other mechanisms, a fresh look's sign and a test that ran before any review. The origin question's answer notes that the branch reviewer checks the goal on this lane alone (`docs/decisions/evidence-and-findings.md`).
 - 2026-11-23: a lane note with a plan is rejected, no longer waiting on a check, on an agent's recommendation the maintainer accepted; because a reader of the five settled-change campaigns judged that of their 15 round-1 MAJORs 3 would have been built in silently and 6 could not be placed, against 5 a later stage would plausibly have met, while the campaigns took about a third of those features' seat output.
 - 2026-11-23: a lane note with a plan has met the condition that reopens it, 5 of 8 one-round campaigns in the re-audit's runs being settled changes campaigned only to get tasks, and is not built yet, since those five still merged 2 to 4 MAJORs each in round 1 and whether a branch review would have caught them is unchecked: an agent's recommendation the maintainer accepted. What the lane did without Lane Fit's shape verdict is recorded.

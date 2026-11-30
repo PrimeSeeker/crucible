@@ -100,6 +100,39 @@ documentation written for the product's users, to improvements under the
 same test and to working documents that state something false or lack
 something a rule requires, and for the exclusion's wording.)
 
+In the read of 2026-11-30 (its scope and limits in
+`docs/decisions/fix-verification-and-merge.md` § Blind verification), 14
+features of the code project ran 38 full-scope passes, and a seat on
+another host matched the reader's counts of passes, BLOCKERs and MAJORs.
+Of 14 first passes, 1 raised a MAJOR, against 4 of 34 before, and one
+more opened a wave by a lead confirmed as an intent gap; of 24 later
+passes, about 1.7 per first pass against about 1.5, 1 raised a MAJOR,
+against 3 of 51. That MAJOR, a false
+rationale in three documents, was on the branch at the first pass, by
+git, and followed a cleanup wave that took only minors, the case the pass
+after such a wave was kept for. Of the 26 waves, 13 were cleanup waves,
+6 opened by the operator's answer, 3 by defects the controller's own
+runs on real data found, 2 by a MAJOR, 1 by an intent gap and 1 by a
+MAJOR a scoped re-review found the cleanup wave had introduced; 3 ran
+past the cap. By the reader's reading of each finding's place, the later
+passes' 34 minors traced 10 to a wave, 16 to the branch before its
+waves, 6 to the operator's ruling, another landing on the base or the
+controller's own conflict resolutions, and 2 to earlier passes, carried.
+On the largest branch, 135 files, the third to sixth passes said they
+read part of the diff in full and relied on earlier passes for the rest.
+Five controllers left a minor out of the cleanup wave in so many words
+because it only reworded, two of those coming back through the
+operator's answer. Controllers flagged the review's cost or rules to the
+operator 17 times in 9 features, 5 about a full pass or a round after a
+small change, against about 30 and 15 before; one flag changed what ran,
+the operator skipping the full pass after a wave past the cap. Later
+passes per first ran 2.0 in features whose controller was on the default
+role's model and 1.2 on the alternate role's, one feature with five
+later passes carrying most of it, and the features and versions also
+differed. The 38 passes wrote 1.48 million output tokens, a mean of 39
+thousand against 32 thousand before. (Basis: measured, each finding's
+place a reader's judgment except the MAJOR's.)
+
 ### Changes that ride a wave
 
 An adopted improvement used to ride a fix wave "as one of its
@@ -202,6 +235,22 @@ added to a record was itself the misattribution a later pass found.
 (Basis: a controller's process notes on three features, for the counts;
 judgment, the controller's proposal, accepted by the maintainer.)
 
+In the read of 2026-11-30 (§ An iterative loop with a floor and a cap)
+controllers made 10 such corrections in 8 of 14 features. Five went
+beyond the rule's letter, reaching reference documents, adding what a
+document omitted or correcting a feature's own readout; three
+controllers told the operator the rule seemed narrower than its reason,
+and one close named only part of its corrections. One reached a
+document that binds work: a corrected open item was a later feature's
+incoming document, whose brainstorm found it contradicting the umbrella
+and asked the operator; two others corrected an item a reviewer had
+called a follow-up's only brief. No later pass read a correction except
+in one feature, where it raised nothing on them. The maintainer agreed in principle to widening the rule, "OK with
+widening, I guess"; nothing is built
+(`docs/backlog/record-corrections-wider.md`). (Basis: measured, whether
+a document binds work a reader's judgment; the maintainer's words,
+quoted.)
+
 ### The feature folder's files are not shipped history
 
 The branch reviewer flags build history (task numbers, wave names,
@@ -253,7 +302,11 @@ the choice is one the code makes (`docs/decisions/evidence-and-findings.md`).
 (Basis: measured, for the audit's finding; judgment, accepted by the
 maintainer.) Since 2026-11-24 the reviewer runs the goal check only on the
 very-small lane, its 85 checks in the re-audit of 2026-11-23 having raised
-nothing (`docs/decisions/evidence-and-findings.md`).
+nothing (`docs/decisions/evidence-and-findings.md`). In the read of
+2026-11-30 (§ An iterative loop with a floor and a cap) three defects
+every pass of one feature had missed were found after the passes by the
+controller's own runs on real data, at a process boundary the test
+suite mocks, which no reviewer may run. (Basis: measured.)
 
 Leads carry what task reviewers and implementers voice to the one seat
 that sees every task. The trace question comes from the umbrella-specs
@@ -281,6 +334,18 @@ questions reopens it, a file of their own being the form that holds
 then. (Basis: measured, for the three reads; judgment, accepted by the
 maintainer.)
 
+That condition was met in the read of 2026-11-30 (§ An iterative loop
+with a floor and a cap): later passes restated an earlier pass's
+question in 4 features, 2 saying so, one of those 2 still under the
+exclusion, its reviewer having read the section anyway. In both
+explicit cases the question was still undisposed or deferred and the
+restatement carried it to a disposition; none changed a verdict or
+opened a wave. The maintainer has not ruled on reopening the question.
+One question went unanswered at a landing and was lost when Finish
+deleted the workspace, the controller asking afterwards whether to file
+it, with no answer. (Basis: measured, two of the restatements a reader's
+judgment.)
+
 ### A conflict resolved by hand
 
 In the re-audit of 2026-11-23 three landings had no full-scope read after
@@ -303,6 +368,16 @@ moved base comes into the branch first
 moment falls where the workspace and the loop are. The rule's place is
 the fresh look's proposal. (Basis: judgment, accepted by the
 maintainer.)
+
+In the read of 2026-11-30 (§ An iterative loop with a floor and a cap)
+two landings on 0.38.0-rc.3 carried conflicts the controller had
+resolved by hand in a rebase after the last full-scope pass, and landed
+with no pass after them: both rebases ran inside finishing, after the
+Finish step that states the rule. The runs predate 2026-11-28, since
+when Finish brings a moved base in before its suite
+(`docs/decisions/records-and-workspace.md` § Finish). In a third
+feature a later pass read four such conflicts, by the controller's
+choice. (Basis: measured.)
 
 ### The first review of a task with none
 
@@ -372,6 +447,7 @@ accepted by the maintainer.)
 
 ## Changes
 
+- 2026-12-01: the outcomes of the read of 2026-11-30 are recorded: 38 full-scope passes, 1 of 24 later ones raising a MAJOR present at the first pass, and passes on the largest branch reading part of its diff; record corrections, half beyond the rule's letter and one reaching a document that binds work, with the maintainer's agreement in principle to widening, not built; the condition reopening the ledger's questions met, unruled; and two hand-resolved conflicts landing unread, before Finish brought a moved base in first. No position changes.
 - 2026-11-24: off the very-small lane the branch reviewer no longer runs the goal check (`docs/decisions/evidence-and-findings.md`); a marked task's concerns reach it as leads (`docs/decisions/task-loop.md`); its read scoping no longer excludes the ledger's `## Questions`, because a seat told to read a file reads all of it, three reviewers having read the section with no effect on record, accepted as tentative until a read finds passes re-raising earlier passes' questions; and a conflict the controller resolves by hand, in a rebase or at the merge, takes a full-scope pass on the result before landing, because one landing carried six hand-merged rebase conflicts no reviewer read.
 
 - 2026-11-23: the counts behind keeping the full-scope pass after every wave are the re-audit's, the read of 2026-11-19 having counted on a partial seat index with a wrong severity tally: 34 first passes, 4 raising a BLOCKER or MAJOR, and 51 later passes, 3 raising a MAJOR, none introduced by a wave. The rule stands, the new counts pointing the same way.

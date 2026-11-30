@@ -233,6 +233,18 @@ code the probe found the rubric hiding nothing, so a premise doubt is
 one of its questions, not a finding (`docs/decisions/evidence-and-findings.md`).
 (Basis: measured; judgment, accepted by the maintainer.)
 
+In the read of 2026-11-30 (its scope and limits in
+`docs/decisions/fix-verification-and-merge.md` § Blind verification), 9
+planned features ran 93 tasks, 92 by implementers and one inline. 82
+task reviews approved 64 and asked fixes on 18, raising 14 MAJORs, 9 of
+them code defects with a reproduced failure. Implementers' first
+statuses were 74 DONE_WITH_CONCERNS, 14 DONE, 3 BLOCKED and 1
+NEEDS_CONTEXT, against 114, 26, 4 and 0 of 144 before; three of the four
+stops came from a plan's census missing test files that pinned what the
+task changed, and the controller settled each without the operator. The
+six plan tasks on the bounded role drew only MINORs at the branch
+review. (Basis: measured.)
+
 ### Branch review only
 
 The maintainer named per-task review among the choices a route fixes
@@ -290,6 +302,12 @@ mark's criterion). A failed gate or a `plan changed` re-run still sends
 it to its task review. (Basis: measured, for the counts; judgment,
 accepted by the maintainer.)
 
+In the read of 2026-11-30 (§ Task review), 12 tasks carried the mark: 11
+completed branch review only, and the one reviewed ran before the change,
+its report carrying concerns. A search of the first two branch reviews of
+each feature found no BLOCKER or MAJOR on a marked task. (Basis:
+measured, the search lexical.)
+
 ### Loop wiring
 
 Intent, scope and the deviation audit are pass-or-fail questions about
@@ -323,7 +341,10 @@ retirement and, at the execution-retirements brainstorm, for the cap of
 three and the ask's options.) The re-audit of 2026-11-23 (§ Around the
 diff) left that retirement untested: of 146 tasks, 34 had one fix
 wave and none a second, and no task's fixes kept failing. (Basis:
-measured.)
+measured.) In the read of 2026-11-30 (§ Task review) 18 tasks took one
+fix wave and one a second, which closed the two findings its first
+re-review had found not addressed; none reached a third, so the
+retirement is still untested. (Basis: measured.)
 
 Upstream also moves a BLOCKED reasoning problem to a more capable model;
 crucible's escalation stops at the default role, since no escalation
@@ -400,7 +421,8 @@ dropped (the skill-text-rewrite umbrella's D4, the controller's
 proposal, accepted by the maintainer). In the re-audit of 2026-11-23
 (§ Around the diff) it never fired, the snapshots and goldens that changed
 being intended changes of behaviour, so it stays untested on real code.
-(Basis: measured, not exhaustively.)
+(Basis: measured, not exhaustively.) In the read of 2026-11-30 (§ Task
+review) it again never fired. (Basis: measured.)
 
 ### Inline mode
 
@@ -496,6 +518,7 @@ maintainer.)
 
 ## Changes
 
+- 2026-12-01: the outcomes of the read of 2026-11-30 are recorded: task reviews and implementers' first statuses, their stops settled by the controller; 11 of 12 marked tasks completing branch review only after the 2026-11-24 change, no BLOCKER or MAJOR found on them; one task reaching a second fix wave and none a third; and snapshot blessing again not firing. No position changes.
 - 2026-11-24: a task marked `Review: branch only` reporting concerns completes branch review only as one reporting none does, its concerns reaching the branch reviewer as leads; a failed gate or a `plan changed` re-run still sends it to its task review; because in the re-audit any concern sent a marked task to its task review and 114 of 144 implementers reported concerns, so 3 of 17 marked tasks completed branch review only, while the 4 of the 14 reviewed anyway that drew fixes drew prose defects a branch review would plausibly catch, and the mark's criterion already excludes tasks whose details something else builds on. The rejection of a marked task's concerns as leads alone is withdrawn.
 - 2026-11-24: a plan task run inline as controller-composed seats by its own Contract, keeping its task review, takes no new rule, on the maintainer's ruling. No position changes.
 - 2026-11-23: a stuck trigger is closed as not needed, no longer waiting on the re-audit (`docs/decisions/model-roles-and-effort.md`); and the re-audit's outcomes for the retired fix ladder, drift's revert, snapshot blessing, the `Review: branch only` mark and the around-the-diff rule are recorded, the first three as untested, since no task reached a second wave, none was reverted and no blessing case arose.

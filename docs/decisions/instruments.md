@@ -375,9 +375,16 @@ Codex seat may get no such note (unverified), and says this dispatch is
 the exception: the controller requires the file, as it outlives the
 controller's context. § Report file required went, covered by it; the
 host map states the host's rule as a bar. Whether this reduces clash
-reports or misses is untested. (Basis: observed, the run's notes and the
-quoted host text; the maintainer's wording of the reason, the verb left
-to the controller.)
+reports or misses was untested then. (Basis: observed, the run's notes
+and the quoted host text; the maintainer's wording of the reason, the
+verb left to the controller.) In the read of 2026-11-30 (its scope and
+limits in `docs/decisions/fix-verification-and-merge.md` § Blind
+verification), seats' replies on the code project named the clash in 18
+of 275 seats before the change and 10 of 255 after it, six of the ten
+saying they followed the stated exception, and after it no seat skipped
+the file for the host's rule. Blind verifiers on the bounded role still
+returned without the file, for other reasons
+(`docs/backlog/review-seat-report-write.md`). (Basis: measured.)
 
 ### The plugin root
 
@@ -515,6 +522,7 @@ judgment, accepted by the maintainer.)
 
 ## Changes
 
+- 2026-12-01: the outcome of the read of 2026-11-30 for the report-file exception is recorded: seats naming the clash fell from 18 of 275 to 10 of 255, most of the ten saying they followed the exception, and none skipped the file for the host's rule. No position changes.
 - 2026-11-26: § Report file frames the file as the exception to a host rule against report files, the controller requiring it as it outlives the controller's context, in place of the reason that the controller reads the file and not the reply; § Report file required retired; a composed seat is given the exception with the reason; the host map calls the host's note a bar, not advice. Because the clash reports went on under the reason, a verifier skipped its file under § Report file required citing the host's "Do NOT", and the host's note, quoted word for word, is a prohibition.
 - 2026-11-24: the branch reviewer takes § The goal check, and its report's `### Goal Check` section, only where its card's `lane` selector is `very-small`, since off that lane it no longer runs the goal check (`docs/decisions/evidence-and-findings.md`).
 - 2026-11-24: instrument agents deny the host's four artifact tools, no longer carrying no tool restriction; because eight review agents used the artifact tool's publish call with edits on their own reports, one publishing, and a prose ban had not stopped it.

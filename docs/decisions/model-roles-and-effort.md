@@ -376,7 +376,14 @@ the choice to the operator or patching again. (Basis: measured.) The
 timing stays a matter of the router's signs, not a trigger (2026-11-24):
 the signs sit beside the controller's judgment, chosen over a hard
 trigger on a repeat hit (above). (Basis: judgment, accepted by the
-maintainer.)
+maintainer.) In the read of 2026-11-30 (its scope and limits in
+`docs/decisions/fix-verification-and-merge.md` § Blind verification) 9
+fresh looks ran on the code project, all on the alternate role, 8 in a
+campaign or at its close and 1 during execution, each on a named
+passage, and three re-shaped a design. Controllers' own notes recorded
+the fresh look coming one or two hits after its sign, a second patch to
+one passage, in five code features and one of crucible's own. (Basis:
+measured; the notes the controllers' own.)
 
 ### Effort
 
@@ -460,6 +467,7 @@ operator's config key.
 
 ## Changes
 
+- 2026-12-01: the outcome of the read of 2026-11-30 for fresh looks is recorded: 9 ran, three re-shaping a design, and controllers' notes found them late after their sign in six features. No position changes.
 - 2026-11-27: Codex's roles stay for now on the models read on codex-cli 0.164.0, an exception to the floor now that Codex labels two of them previous generation; because the maintainer deems the line that replaced them inadequate for a review-driven loop on the first reports, pending further evidence, and a seat started from Claude Code takes the default role's model.
 - 2026-11-24: fresh looks firing at a passage's third patch, a round after the router's sign of a second, stay a matter of the router's signs, not a trigger, its reason recorded; no position changes.
 - 2026-11-23: the stuck trigger is closed as not needed, no longer waiting on the re-audit, on an agent's recommendation the maintainer accepted; because in 146 tasks and 58 branch waves of one code project no finding failed its re-review twice, and what recurred was a class of finding across passes, which a fresh look addresses. What those runs' six fresh looks did, and the alternate-role seat's unique merged MAJORs in round 1, are recorded.

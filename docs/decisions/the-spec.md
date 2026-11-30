@@ -185,7 +185,14 @@ controller's text the operator approved, and beside an asking message
 that points to a document, such as a backlog item or an issue, that
 document's path. (Basis: measured, for the re-audit; the maintainer's
 preference, for the account; judgment, accepted by the maintainer, for
-the form.)
+the form.) In the read of 2026-11-30 (its scope and limits in
+`docs/decisions/fix-verification-and-merge.md` § Blind verification),
+lane requests on rc.3 quoted the approved option and on rc.2 held a
+one-line summary of it by the controller, while on 3 of the code
+project's 5 lanes, on rc.1, they held the operator's words alone, once a
+bare agreement with recommendations the request did not hold, so the
+goal check could not see a departure from the design
+(`docs/decisions/routes.md` § The very-small lane). (Basis: measured.)
 
 ### The trace
 
@@ -323,6 +330,7 @@ design, 2026-11-19; measured, for the two features.)
 
 ## Changes
 
+- 2026-12-01: the outcome of the read of 2026-11-30 for the request is recorded: lane requests on rc.3 quoted the approved option, and on rc.1 held only the operator's words on 3 of 5 code lanes. No position changes.
 - 2026-11-24: the request file quotes, beside an approval, the option it approved, marked as the controller's text, and beside a message pointing to a document, its path; because branch reviewers found requests holding only approvals, and in many sessions the work is a backlog item or a brief idea the controller expands, so the quoted messages hold little of the goal. The reason a landing's break is stated in the Intent names the branch reviewer's read of it, no longer its goal check, which off the very-small lane it no longer runs (`docs/decisions/evidence-and-findings.md`).
 - 2026-11-19: the premise line: the design presentation and the Intent, a lane note's included, state the observation a feature rests on and whether it was measured, a measurement a context-gathering probe can take running before the design is presented and a paid one put as a decision ask; because in at least two features of a sixteen-session read a measurement taking minutes redirected the work after it was built.
 - 2026-11-04: a landing that breaks the base, permanently or not, states it in its Intent, the operator sees it at the design presentation and before the landing, and the branch reviewer labels an unstated one that follows from what the branch sets out to do, for the operator to repair or accept by a ruling; because by default a landing could break the base with nobody saying so.

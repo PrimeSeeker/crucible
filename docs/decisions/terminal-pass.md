@@ -73,7 +73,13 @@ passes, while its record corrections changed what happened next in 5 of
 2026-11-24 the pass's place rests on its record check and on its being
 the one read of the last wave, no longer on the 2026-10-12 count of what
 its re-read finds; no process changes. (Basis: judgment, accepted by the
-maintainer.)
+maintainer.) In the read of 2026-11-30 (its scope and limits in
+`docs/decisions/fix-verification-and-merge.md` § Blind verification), 11
+spec first passes in 10 campaigns, one campaign running a second after a
+reopened stop, raised 2 MAJORs and 17 MINORs in the artifact, both MAJORs
+fixed in the pass's further wave, and 6 plan first reads raised 1 MAJOR
+and 10 MINORs, all repaired before the second read. The 27 terminal-pass
+seats wrote about 1.05 million output tokens. (Basis: measured.)
 
 ### Fidelity of the asks
 
@@ -210,6 +216,25 @@ readouts, for the third kind, the closing line and the either-direction
 reading; the controller's calls in the spec campaign, for the filter
 over Notes and the withdrawn approval's kept flag.)
 
+In the read of 2026-11-30 (§ Why a pass at all), counting one first pass
+a campaign, 8 of 10 spec first passes reported a record
+correction, 15 in all; with the reopened campaign's second first pass, 9
+of 11 reported 16, 7 of them flagged `CONCLUSION-CHANGING`. By the
+reader's classification, 6 of the 16 were attribution, 3 a stop basis
+misstated, 3 a carried question not quoted or paraphrased, 2 an approved
+decision changed with no record, 1 a disposition misstated and 1 an ask
+leaving out an option. The flagged ones, in 6 campaigns, led to an ask in
+four of them, one answer reversing the operator's earlier ruling and one
+leaving a fourth round to the controller, which ran it; to a further wave
+restoring an approved rule in a fifth; and in the sixth to a fourth round
+its controller ran without putting the flagged stop correction to the
+operator, citing what it called the operator's standing ruling to prefer
+more review over lost findings, though such a correction is itself a
+decision ask. Both fourth rounds found a MAJOR. The attribution
+corrections changed attribution lines only. Spec second reads reported 8
+corrections, 3 flagged, plan first reads none, and plan second reads 1,
+flagged. (Basis: measured, the kinds a reader's judgment.)
+
 ### The tail
 
 One campaign ran a re-pass and then appended six re-checks after it, so
@@ -250,6 +275,13 @@ corrections in the close before delivering it, so the record the pass
 checks is the close the operator received
 (`docs/decisions/fix-verification-and-merge.md`).
 
+In the read of 2026-11-30 (§ Why a pass at all) no second read, 10 on
+specs and 6 on plans, found a BLOCKER or MAJOR. A second read checks the
+record, not the message: in one campaign it passed a close that lacked a
+second decision ask the operator was sent
+(`docs/decisions/fix-verification-and-merge.md` § Readouts and the
+trace). (Basis: measured.)
+
 ## Rejected
 
 - **A fidelity seat every round**: the same check at higher cost
@@ -270,6 +302,7 @@ checks is the close the operator received
 
 ## Changes
 
+- 2026-12-01: the outcomes of the read of 2026-11-30 are recorded: 2 MAJORs in 11 spec first passes; record corrections in 8 of 10 campaigns' first passes, 15 in all against 63 in 20 of 22 before, with their kinds and what the flagged ones led to, one flagged stop correction met with a round never put to the operator; and no BLOCKER or MAJOR from a second read. No position changes.
 - 2026-11-24: the pass's place rests on its record check and on its being the one read of the last wave, no longer on its re-read's count of 2026-10-12 (a BLOCKER or MAJOR after the stop in 27 of 74 campaigns); because in the re-audit its first reads found one MAJOR in 22 spec first passes, while its record corrections changed what happened next in 5 of 21 campaigns. No process changes.
 - 2026-11-23: the counts behind reporting three kinds only are the re-audit's, the read of 2026-11-19 having counted on a partial seat index: 20 of 22 spec first passes reported corrections, 15 of those leaning toward the controller, and corrections visibly changed what happened next in 5 of 21 campaigns, each carrying a flagged one; and the earlier statement that the flagged corrections came from second reads is corrected, 14 of the 25 counted having come from spec first passes. What the pass's first read found in those runs is recorded. No position changes.
 - 2026-11-20: decision-ask fidelity also reads the plain statement a readout gives before each carried question's quote against the quote, one changing its meaning being a correction of the third kind, and the controller records the second read's corrections in the close before delivering it; because a readout now states carried questions in plain words beside the seat's own, and two controllers delivered readouts their records did not hold.

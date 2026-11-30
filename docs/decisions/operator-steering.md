@@ -180,6 +180,34 @@ half substance and half process by a hand check of 30, and 127 of the 354
 operator messages pure assent: another reader's estimate, not a correction
 of the counts above. (Basis: measured, an estimate.)
 
+The read of 2026-11-30 (its scope and limits in
+`docs/decisions/fix-verification-and-merge.md` § Blind verification)
+counted every choice put to the operator in the code project's 12
+sessions, one row a choice however many a message put and design-section
+approvals among them, a unit unlike either earlier count's: 174 asks in
+117 messages, 55 of them housekeeping, 32%, or 29% to 34% as the 8
+borderline rows move. 48 of the 55 were prescribed by a skill, an
+instruction file or a host notice, 25 of them landings; of the 7 no
+skill prescribed, 3 were choices the test leaves to the controller. The
+operator departed from the recommendation or raised something new on 22
+of 119 substantive asks and 2 of the 55, against 45 of 217 and 4 of 121
+before. Of 103 calls the controllers made alone and stated, every one in
+the messages read in full, the reader judged 24 the operator's by the
+test: a prescribed ask replaced by an assumption or by an inference from
+another answer (6), among them "Your call here", given on three
+decisions, read as a go-ahead for a landing; a change against an
+approval made first and asked or caught later (6); a product or scope
+change stated, mostly with a veto (8); money spent outside the session
+(3); and a required step set aside, stated (1). No operator message said
+they should have been asked; the operator reversed or questioned 3
+choices made alone, and seats and passes caught four others. Controllers
+on the alternate role's model put 113 asks, 27% of them housekeeping,
+and those on the default role's 61, 39%; the default role's sessions
+held most of the lanes and the batch selections, whose asks are mostly
+landings, and 12 of the 18 delegations came in the alternate role's rc.3
+sessions. (Basis: measured, by one reader, every classification that
+reader's judgment.)
+
 ### The case against a recommendation
 
 A controller's readouts and asks lean toward a coherent account and toward
@@ -212,7 +240,13 @@ very-small lane, which has no terminal pass to check its asks. It has no
 wording test: the failure is on record and the clause is a trial, the
 controller's call, which the maintainer accepted. (Basis: the maintainer's
 preference, over the controller's recommendation, for the clause; judgment,
-accepted by the maintainer, for skipping the test.)
+accepted by the maintainer, for skipping the test.) In the read of
+2026-11-30 (§ Which choices reach the operator) the recommendation came
+with 145 of the 174 asks and the strongest case against with 119; of the
+47 without one, 26 were housekeeping, 13 of those landings, and 12 were
+design or design-section approvals, which brainstorming prescribes in a
+form of its own, so whether the clause reaches them is itself a reading.
+(Basis: measured, by one reader.)
 
 ### Process notes
 
@@ -311,9 +345,38 @@ kind of a feature here, I think". (Basis: judgment, accepted by the
 maintainer, for building no store; the maintainer's preference, for the
 loss.)
 
-The rule costs 141 words, 851 characters, in text every session loads. Whether
-controllers make and offer notes shows only in later sessions
-(`docs/backlog/skill-rewrite-reaudit.md`). (Basis: measured, for the words.)
+The rule costs 141 words, 851 characters, in text every session loads.
+(Basis: measured, for the words.)
+
+The read of 2026-11-30 (its scope and limits in
+`docs/decisions/fix-verification-and-merge.md` § Blind verification)
+rebuilt the notes from the transcripts. Each of the 16 code features
+with a workspace kept them, 213 notes, as did each of crucible's own 7,
+50 notes. They were written as the work went in 12 code features, in one
+batch at the end in 3, all very-small lanes, and at provisioning in one,
+while one feature wrote none during an eight-hour build. By the reader's
+classification 102 of the 213 were the controller's own slips, and rule
+gaps and seats' remarks relayed 26 each. Every code close named something
+in its line; a hunch was named as one 5 times and a recurring note as
+recurring 8, and the word "material" appeared in no line, 2 of 11 notes
+recording an expected but large cost reaching one, both as counts. The
+rest was offered 19 times and taken none. No controller read the
+reference holding the full list's form, so no draft issue was offered,
+and two told the operator the offer had lapsed with the workspace Finish
+deleted. The operator engaged with a line's content 5 times, and three
+lines led to work: crucible's report-file exception, the deny list for
+review seats, and a feature of the project's own. Of 112 remarks
+seats made in their replies, a floor found by keyword, 39 reached the
+notes, 12 of them verbatim, 30 of 63 before rc.3 and 9 of 49 after; most
+of the rest were small tool frictions. No operator asked for a process
+report outside the line, against one request in 18 sessions before.
+Given the readout, the maintainer wrote: "On process notes, given what
+was highlighted (various flavours of oops, which are on priors
+unfruitful to fight), I wasn't inclined to look further, maybe I should
+eventually", and has ruled on none of it
+(`docs/backlog/skill-rewrite-reaudit.md`). (Basis: measured, by one
+reader, the classes and what reached the notes that reader's judgment;
+the maintainer's words, quoted.)
 
 ## Rejected
 
@@ -366,6 +429,7 @@ invite the agent's own preferences and remarks on their steering.
 
 ## Changes
 
+- 2026-12-01: the outcomes of the read of 2026-11-30 are recorded: 174 asks, 32% housekeeping in a unit unlike the earlier counts, 3 of them leaks of the narrowed test; 24 of 103 calls made alone judged the operator's, none of which the operator said should have been asked; the case against given in 119 of 174 asks; and what process notes did, their offer never taken, with the maintainer's words on them. No position changes.
 - 2026-11-23: the re-audit's outcomes are recorded: four features where an approval later met a misunderstanding, with no digest run to compare, and another reader's estimate of the decisions put to the operator beside the counts the 2026-11-19 positions rest on. No position changes.
 - 2026-11-23: the closing line on process notes says what in them deserves the operator's attention, a hunch named as one and a routine note once it has recurred or its cost is material, with an offer of the rest, and a feature's close says so when nothing does; the count and the main note go; because three features' closes reported six to nine mostly routine notes as a count, which the maintainer found uninformative and endless.
 - 2026-11-22: every seat says what was off in its instructions or tools, a seat the controller composes itself through the dispatch composition's return contract, which copies the template's sentence, the maintainer's answer to a question the build left open; and the statement that no notes were made is part of the one line, so an operator's instructions can silence it, owed in a feature's close readout only; because read literally an operator who asked for no process notes still saw it.

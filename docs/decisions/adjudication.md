@@ -193,6 +193,17 @@ those options, to which the maintainer answered "Agreed, unlikely to miss
 anything substantive", read by the controller as choosing it; the two
 cases' present wording the controller's, in the spec campaign.)
 
+In the read of 2026-11-30 (its scope and limits in
+`docs/decisions/fix-verification-and-merge.md` § Blind verification) no
+adjudicator ran. Controllers ruled on 28 literal-reading findings, 22 in
+the task loop and 6 in the branch review, and none was reversed by a
+later pass or the operator, who confirmed three explicitly and met the
+rest, listed in close readouts, with blanket answers. That counts
+controllers' rulings on literal readings, the earlier figure
+adjudicators' rulings on any dispute. In the campaigns every finding
+framed as a literal reading of binding text was applied, not ruled on.
+(Basis: measured.)
+
 ## Rejected
 
 - **Adjudicating only at the cap**, upstream's rule: a wrong finding cost
@@ -219,6 +230,7 @@ cases' present wording the controller's, in the spec campaign.)
 
 ## Changes
 
+- 2026-12-01: the outcome of the read of 2026-11-30 is recorded: controllers ruled on 28 literal-reading findings with no adjudicator running, and none was reversed. No position changes.
 - 2026-11-23: the counts behind the literal-reading rule are qualified: the read of 2026-11-19 counted adjudicator seats on a partial index, and the re-audit, counting every seat, found 21 seats and 24 rulings, 18 of them dismissals, without recounting the literal-reading split; the rule stands. The retired pre-flight scan's target conflicts were all caught inside the task loop in the re-audit's runs.
 - 2026-11-19: a literal-reading finding is the controller's to rule on, with its evidence and through the containment test; a fresh adjudicator rules on one only on a diff the controller wrote or where the controller concludes the binding text itself must change; because in a read of sixteen sessions of one code project, 13 of 16 adjudicator seats ruled on such a finding and 11 of those 13 dismissed it.
 - 2026-11-03: the copied statement of what binds is the shared seat reference's one core section, § What binds, into which § What binds in a document and § What binds in a range merged.
