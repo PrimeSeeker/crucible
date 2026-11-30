@@ -430,7 +430,11 @@ crucible's own repository in the same days, 40 seats, with one operator
 throughout. Six reader seats on the default role read it, one question
 each, so each figure is one reader's and each classification that
 reader's judgment. A seat on another host recounted the branch-review
-passes and their severities and matched the reader's totals; the
+passes and matched the reader's counts of passes and of BLOCKERs and
+MAJORs; it counted 90 minors against the reader's 83, taking in minors
+the passes carried from the ledger, and judged three staked MINORs
+possibly understated, which nobody checked. Severities throughout are as
+the reviewers staked them. The
 controller checked the table sums behind the headline figures of four of
 the six reports, and three single claims against the transcripts or the
 seats' own reports. Half the code project's sessions ran their controller

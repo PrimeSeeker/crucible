@@ -25,9 +25,9 @@
   0.38.0-rc.1 to rc.3 (`docs/decisions/spec-campaign.md` § Stop rule and
   cap), two reached the cap, each after the terminal pass showed its
   round-3 stop resting on the controller's wrong judgment that the round
-  re-shaped nothing; each fourth round found 1 MAJOR. No stop was called
-  against a seat's forecast of an overturn, so again no round ran past a
-  valid stop. No overturn after code was found in the task reviews or in
+  re-shaped nothing; each fourth round found 1 MAJOR. Again no round ran
+  past a valid stop, by the same inference: each round after the first
+  followed a wave that changed a mechanism or a flagged stop. No overturn after code was found in the task reviews or in
   the six spec amendments made during execution, all ruled contained; the
   branch reviews were not read for it.
 

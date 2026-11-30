@@ -238,9 +238,10 @@ judgment, the controller's proposal, accepted by the maintainer.)
 In the read of 2026-11-30 (§ An iterative loop with a floor and a cap)
 controllers made 10 such corrections in 8 of 14 features. Five went
 beyond the rule's letter, reaching reference documents, adding what a
-document omitted or correcting a feature's own readout; three
-controllers told the operator the rule seemed narrower than its reason,
-and one close named only part of its corrections. One reached a
+document omitted or correcting a feature's own readout; at three closes
+the controller told the operator it had gone beyond the rule, at one of
+them that the rule may be narrower than it should be, and one close
+named only part of its corrections. One reached a
 document that binds work: a corrected open item was a later feature's
 incoming document, whose brainstorm found it contradicting the umbrella
 and asked the operator; two others corrected an item a reviewer had
@@ -304,9 +305,9 @@ maintainer.) Since 2026-11-24 the reviewer runs the goal check only on the
 very-small lane, its 85 checks in the re-audit of 2026-11-23 having raised
 nothing (`docs/decisions/evidence-and-findings.md`). In the read of
 2026-11-30 (§ An iterative loop with a floor and a cap) three defects
-every pass of one feature had missed were found after the passes by the
-controller's own runs on real data, at a process boundary the test
-suite mocks, which no reviewer may run. (Basis: measured.)
+the passes before them had missed in one feature were found by the
+controller's own runs on real data, which no reviewer may make, two of
+them at a process boundary the test suite mocks. (Basis: measured.)
 
 Leads carry what task reviewers and implementers voice to the one seat
 that sees every task. The trace question comes from the umbrella-specs
@@ -373,8 +374,9 @@ In the read of 2026-11-30 (§ An iterative loop with a floor and a cap)
 two landings on 0.38.0-rc.3 carried conflicts the controller had
 resolved by hand in a rebase after the last full-scope pass, and landed
 with no pass after them: both rebases ran inside finishing, after the
-Finish step that states the rule. The runs predate 2026-11-28, since
-when Finish brings a moved base in before its suite
+Finish step that states the rule. Both ran on rc.3, which predates the
+change of 2026-11-28, since when Finish brings a moved base in before
+its suite
 (`docs/decisions/records-and-workspace.md` § Finish). In a third
 feature a later pass read four such conflicts, by the controller's
 choice. (Basis: measured.)

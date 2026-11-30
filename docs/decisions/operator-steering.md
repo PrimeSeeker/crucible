@@ -191,16 +191,16 @@ instruction file or a host notice, 25 of them landings; of the 7 no
 skill prescribed, 3 were choices the test leaves to the controller. The
 operator departed from the recommendation or raised something new on 22
 of 119 substantive asks and 2 of the 55, against 45 of 217 and 4 of 121
-before. Of 103 calls the controllers made alone and stated, every one in
-the messages read in full, the reader judged 24 the operator's by the
-test: a prescribed ask replaced by an assumption or by an inference from
+before. Of 103 stated calls or bundles of them that controllers made
+alone, every one in the messages read in full, the reader judged 24 the
+operator's by the test, 13 of them borderline: a prescribed ask replaced by an assumption or by an inference from
 another answer (6), among them "Your call here", given on three
 decisions, read as a go-ahead for a landing; a change against an
 approval made first and asked or caught later (6); a product or scope
 change stated, mostly with a veto (8); money spent outside the session
 (3); and a required step set aside, stated (1). No operator message said
 they should have been asked; the operator reversed or questioned 3
-choices made alone, and seats and passes caught four others. Controllers
+choices made alone, and seats and passes caught five others. Controllers
 on the alternate role's model put 113 asks, 27% of them housekeeping,
 and those on the default role's 61, 39%; the default role's sessions
 held most of the lanes and the batch selections, whose asks are mostly
@@ -429,7 +429,7 @@ invite the agent's own preferences and remarks on their steering.
 
 ## Changes
 
-- 2026-12-01: the outcomes of the read of 2026-11-30 are recorded: 174 asks, 32% housekeeping in a unit unlike the earlier counts, 3 of them leaks of the narrowed test; 24 of 103 calls made alone judged the operator's, none of which the operator said should have been asked; the case against given in 119 of 174 asks; and what process notes did, their offer never taken, with the maintainer's words on them. No position changes.
+- 2026-12-01: the outcomes of the read of 2026-11-30 are recorded: 174 asks, 32% housekeeping in a unit unlike the earlier counts, 3 of them leaks of the narrowed test; 24 of 103 stated calls or bundles made alone judged the operator's, 13 of them borderline, none of which the operator said should have been asked; the case against given in 119 of 174 asks; and what process notes did, their offer never taken, with the maintainer's words on them. No position changes.
 - 2026-11-23: the re-audit's outcomes are recorded: four features where an approval later met a misunderstanding, with no digest run to compare, and another reader's estimate of the decisions put to the operator beside the counts the 2026-11-19 positions rest on. No position changes.
 - 2026-11-23: the closing line on process notes says what in them deserves the operator's attention, a hunch named as one and a routine note once it has recurred or its cost is material, with an offer of the rest, and a feature's close says so when nothing does; the count and the main note go; because three features' closes reported six to nine mostly routine notes as a count, which the maintainer found uninformative and endless.
 - 2026-11-22: every seat says what was off in its instructions or tools, a seat the controller composes itself through the dispatch composition's return contract, which copies the template's sentence, the maintainer's answer to a question the build left open; and the statement that no notes were made is part of the one line, so an operator's instructions can silence it, owed in a feature's close readout only; because read literally an operator who asked for no process notes still saw it.

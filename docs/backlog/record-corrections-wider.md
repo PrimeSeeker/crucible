@@ -11,8 +11,9 @@
   controllers on one code project made 10 such corrections in 8 of 14
   features. 5 went beyond the rule's letter: they reached reference
   documents, added what a document omitted or corrected a feature's own
-  readout. Three controllers told the operator that the rule seemed
-  narrower than its reason, one noting that a false clause in a reference
+  readout. At three closes the controller told the operator it had gone
+  beyond the rule, at one of them that the rule may be narrower than it
+  should be; that controller's notes say a false clause in a reference
   document otherwise costs a whole wave or a backlog item for two words.
 - One correction reached a document that binds work: an open item that a
   later feature took as its incoming document, whose brainstorm found the

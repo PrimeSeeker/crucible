@@ -48,7 +48,17 @@
     lane, and 4 of their 17 full-scope reads raised a MAJOR, in 2 of
     them; one, forecast to overturn nothing, re-shaped the landing's
     merge, which every route builds on, while every reviewer answered the
-    overturn question no.
+    overturn question no. Still unanswered: what the folded feature's
+    spec campaign found that a branch review would have missed, and
+    whether the overturn question
+    (`skills/subagent-driven-development/references/review-terms.md`
+    § The arrangement questions), which asks how likely an overturn is,
+    should also weigh what one costs where the branch is text.
+  - Whether a reviewer who finds a lane note excluding something asked
+    for raises it as a premise finding, which the lane passage's
+    "mismatch" implies and the definition in
+    `skills/redteaming/references/premise-asks.md` does not name: no
+    reviewer found one in the second read's 29 lane passes.
   - A plan phase meeting a ruling between its readout and its terminal
     pass, which has no stated path: none in 6 plan phases, the readout
     going out with or after the pass in 4.
@@ -82,9 +92,9 @@
     lacking an ask the operator was sent
     (`docs/decisions/fix-verification-and-merge.md` § Readouts and the
     trace).
-  - Three defects of one feature were found after every pass by the
-    controller's own runs on real data, at a process boundary the tests
-    mock and no reviewer may run.
+  - Three defects of one feature that the passes before them had missed
+    were found by the controller's own runs on real data, which no
+    reviewer may make, two of them at a process boundary the tests mock.
   - Seats' recurring tool frictions (a scratch script's import path,
     shell heredocs, duplicate waiters on one test run, a search tool
     finding nothing in the ignored workspace) mostly never reached a

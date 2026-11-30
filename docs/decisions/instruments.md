@@ -376,8 +376,9 @@ the exception: the controller requires the file, as it outlives the
 controller's context. § Report file required went, covered by it; the
 host map states the host's rule as a bar. Whether this reduces clash
 reports or misses was untested then. (Basis: observed, the run's notes
-and the quoted host text; the maintainer's wording of the reason, the
-verb left to the controller.) In the read of 2026-11-30 (its scope and
+and the quoted host text; the maintainer's wording of the reason, given
+with "strongly prefers" and "or something like that", the controller
+choosing "requires".) In the read of 2026-11-30 (its scope and
 limits in `docs/decisions/fix-verification-and-merge.md` § Blind
 verification), seats' replies on the code project named the clash in 18
 of 275 seats before the change and 10 of 255 after it, six of the ten
