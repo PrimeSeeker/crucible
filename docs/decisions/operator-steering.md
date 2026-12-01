@@ -373,8 +373,9 @@ report outside the line, against one request in 18 sessions before.
 Given the readout, the maintainer wrote: "On process notes, given what
 was highlighted (various flavours of oops, which are on priors
 unfruitful to fight), I wasn't inclined to look further, maybe I should
-eventually", which the controller read as no ruling on cutting the
-unused parts, a reading it put to the maintainer, unanswered
+eventually", and, asked whether that ruled on cutting the unused parts:
+"For now I'm unsure if "unused" in notes means in principle or
+incidentally". So nothing is ruled
 (`docs/backlog/skill-rewrite-reaudit.md`). (Basis: measured, by one
 reader, the classes and what reached the notes that reader's judgment;
 the maintainer's words, quoted.)

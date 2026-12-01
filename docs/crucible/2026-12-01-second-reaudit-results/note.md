@@ -45,8 +45,9 @@ Premise, measured: the read covered the transcripts of 12 sessions of one
 code project between 2026-11-23 and 2026-11-29, 530 dispatched seats, all
 on crucible 0.38.0-rc.1 to rc.3, and five sessions on crucible's own
 repository in the same days, 40 seats, by six reader seats on the default
-role; a seat on another host recounted the branch-review passes and their
-severities and matched the reader's totals. Half the code project's
+role; a seat on another host recounted the branch-review passes and
+matched the reader's counts of passes, BLOCKERs and MAJORs, not of
+minors. Half the code project's
 sessions ran a controller on the alternate role's model, and the readers
 split their figures by it; the earlier read's sessions ran both models
 too, and its figures were not split. The controller checked the table sums

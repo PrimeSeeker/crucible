@@ -19,7 +19,7 @@
     relied on earlier passes for the rest.
   - The terminal pass's wait (`docs/decisions/spec-campaign.md` § Stop
     rule and cap): held in 6 of 10 campaigns, 31 hours in all, mostly
-    overnight or across a session's exit; two of its six answers changed
+    with the operator absent; two of its six answers changed
     nothing in the artifact.
   - The ledger's questions (`docs/decisions/branch-review.md` § The
     ledger's questions): the condition reopening the exclusion's removal
@@ -33,7 +33,9 @@
     recommended cutting the unused parts; the maintainer: "On process
     notes, given what was highlighted (various flavours of oops, which
     are on priors unfruitful to fight), I wasn't inclined to look
-    further, maybe I should eventually".
+    further, maybe I should eventually"; and, asked whether that was a
+    ruling: "For now I'm unsure if "unused" in notes means in principle
+    or incidentally". No ruling.
   - Record corrections: widening them is agreed in principle and has an
     item of its own (`record-corrections-wider.md`).
   - The calibrations (below).

@@ -409,8 +409,9 @@ for its reach to an earlier round's asks and the end on a deferring
 answer.)
 
 In the read of 2026-11-30 (above), 6 of the 10 campaigns that reached a
-terminal pass waited, 31 hours in all: four waits ran 3 to 10 hours,
-overnight or across a session's exit, and the shortest under five
+terminal pass waited, 31 hours in all: four waits ran 3 to 10 hours with
+the operator absent, two of them across a session's exit, and the
+shortest under five
 minutes, the operator present. The answers were three delegations, two
 acceptances of the recommendation and one choice, and two of the six
 changed nothing in the artifact. The other four campaigns held no ask

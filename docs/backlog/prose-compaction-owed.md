@@ -14,9 +14,10 @@
   `skills/using-crucible/references/process-notes.md`, which holds the
   full list's form and its draft issue, and no offer of the list was
   taken (`docs/decisions/operator-steering.md` § Process notes). The
-  controller recommended cutting them and read the maintainer's answer
-  (`docs/backlog/skill-rewrite-reaudit.md`) as no ruling, a reading put
-  to the maintainer, unanswered; they are no candidate without a ruling.
+  controller recommended cutting them; the maintainer: "For now I'm
+  unsure if "unused" in notes means in principle or incidentally"
+  (`docs/backlog/skill-rewrite-reaudit.md`). They are no candidate
+  without a ruling.
 
 ## Follow-up
 

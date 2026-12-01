@@ -247,7 +247,9 @@ named only part of its corrections. One reached a
 document that binds work: a corrected open item was a later feature's
 incoming document, whose brainstorm found it contradicting the umbrella
 and asked the operator; two others corrected an item a reviewer had
-called a follow-up's only brief. No later pass read a correction except
+called a follow-up's only brief, and one more added a measuring method
+to an open item, which the reader judged to instruct later work. No
+later pass read a correction except
 in one feature, where it raised nothing on them. The maintainer agreed in principle to widening the rule, "OK with
 widening, I guess"; nothing is built
 (`docs/backlog/record-corrections-wider.md`). (Basis: measured, whether

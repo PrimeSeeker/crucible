@@ -18,7 +18,9 @@
 - One correction reached a document that binds work: an open item that a
   later feature took as its incoming document, whose brainstorm found the
   corrected item contradicting the umbrella and asked the operator. Two
-  others corrected an item a reviewer had called a follow-up's only brief.
+  others corrected an item a reviewer had called a follow-up's only brief,
+  and one more added a measuring method to an open item, which the reader
+  judged to instruct later work.
   No later pass read the corrections except in one feature, where it
   raised nothing on them.
 - The controller's recommendation in its readout of that read: "Widen

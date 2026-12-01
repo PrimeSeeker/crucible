@@ -500,7 +500,8 @@ committed note's binding text: three left the note and recorded a
 departure, and one edited the note's Intent after the handoff to
 execution, crediting its choice of a word to an operator's "your call"
 the operator never wrote. One of crucible's own lanes outgrew the lane,
-by the reader's judgment: six passes and five waves on one ruling, its
+by the reader's judgment: six passes and five waves, with three MAJORs
+on one ruling, its
 fix growing into a change to the landing on every route, which the
 controller met with decision asks offering exits and never the move to
 the standard route, and no reviewer raised the shape. (Basis: measured,
