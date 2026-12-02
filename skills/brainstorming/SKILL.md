@@ -35,7 +35,7 @@ Explore the project state: files, docs, recent commits, existing specs and plans
 
 ## The dialogue
 
-- One question per message. Where neither request nor context states its purpose, ask for it first, open-ended, with no options; then multiple choice where it fits. Break a topic that needs more exploration into successive questions.
+- One question per message. Where neither request nor context states the purpose, ask for it first, open-ended, with no options; then multiple choice where it fits. Break a topic that needs more exploration into successive questions.
 - Scope-decomposition check, early: if the request spans multiple independent subsystems, flag it before refining details, help decompose it into sub-features (the independent pieces, how they relate, their order), then brainstorm the first. Each sub-feature gets its own spec → campaign → plan cycle; where § Umbrellas' criterion holds, brainstorm the umbrella first.
 - Focus on understanding: purpose, constraints, success criteria.
 
