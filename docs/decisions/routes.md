@@ -66,6 +66,9 @@ every seat to read them all, standard the rest. File, line and task counts are n
   Where overturning a major mechanism of the change is reasonably
   expected now that it is coded, the upgrade hatch puts staying on the
   lane or moving to the standard route to the operator.
+  The rest of `crucible:subagent-driven-development` holds on the lane
+  except where the lane's reference says otherwise (that skill's
+  § The very-small lane).
 
 **The origin question.** A feature with non-trivial impact may skip
 review before code where the overturn question answers no at
@@ -360,6 +363,16 @@ whose entry comes before any artifact is written. The note and the
 lane's ledger carry a `Lane: very-small` line. (Basis: judgment,
 accepted by the maintainer.)
 
+The lane's reference states only the lane's differences from the rest
+of `crucible:subagent-driven-development`, whose other rules hold on the
+lane. Until 2026-12-02 the skill's opening said the opposite, that the
+rest applied to the lane only where the lane's section said so; read
+that way, every rule the reference does not repeat, such as the
+narration line and the dispatch composition, would lapse on the lane,
+though the reference is written as a list of exceptions to those rules.
+Whether a controller acted on that reading was not looked for. (Basis:
+judgment, accepted by the maintainer.)
+
 Nothing checked the lane's goal premise, whether the note's Intent is
 what was asked. The maintainer found it "especially concerning for the
 very-small, where we don't have independent review of the premises, but
@@ -555,6 +568,7 @@ small preset or the waiver for its work.
 
 ## Changes
 
+- 2026-12-02: the rest of SDD holds on the very-small lane unless the lane's reference says otherwise, and the skill's opening no longer says it applies only where the lane's section says so; because two of the skill's three statements and the reference's own text already took that default, and the narrow reading would drop every rule the reference does not repeat.
 - 2026-12-01: the outcomes of the read of 2026-11-30 are recorded: the lane's share and its branch-review findings; lane notes written without being shown departing from the approved design in 3 of 12, each disclosed, none called a mismatch by a goal check; no exclusion of something asked for found; a controller editing a committed note's Intent alone; and one lane outgrowing itself, unraised. No position changes.
 - 2026-11-24: the very-small lane gets no check for a change outgrowing it, its reasons recorded, no position changing: the boundary is judgment, and in the re-audit's two sightings the signals that mattered belonged to other mechanisms, a fresh look's sign and a test that ran before any review. The origin question's answer notes that the branch reviewer checks the goal on this lane alone (`docs/decisions/evidence-and-findings.md`).
 - 2026-11-23: a lane note with a plan is rejected, no longer waiting on a check, on an agent's recommendation the maintainer accepted; because a reader of the five settled-change campaigns judged that of their 15 round-1 MAJORs 3 would have been built in silently and 6 could not be placed, against 5 a later stage would plausibly have met, while the campaigns took about a third of those features' seat output.
