@@ -4,7 +4,7 @@
 
 Where the spec's preamble carries an `Umbrella:` line, first take the receiving step of `skills/brainstorming/references/umbrella-children.md` § Under an umbrella, so a binding change it takes in falls before BASE. Record BASE (`git rev-parse HEAD`), where the task's review range starts (a `plan changed` line's re-run keeps the BASE that line names, and names to its reviewer any merge the receiving step took), then dispatch instrument `implementer`, its card filled.
 
-As soon as the dispatch reports the implementer's agent identity, record `Task <N>: implementer <agent id>` in the ledger: fix waves resume it.
+As soon as the dispatch reports the implementer's agent identity, record `Task <N>: implementer <agent id>` in the ledger.
 
 ### 2. Handle the report
 
@@ -42,9 +42,9 @@ Snapshot or golden output changed under a behavior-preservation claim is blessed
 
 ### 5. The fix loop
 
-MINOR findings never enter the loop: as each arrives, append `Task <N>: minor (deferred): <one-liner>` under `## Deferred minors`, for the branch review to triage.
+MINOR findings never enter the loop: as each arrives, append `Task <N>: minor (deferred): <one-liner>` under `## Deferred minors`.
 
-Report caught errors, your own included, in the flat register of any finding (`crucible:redteaming § Operating stance`): they are the loop working, not a verdict on the author.
+Report caught errors, your own included, in the flat register of any finding (`crucible:redteaming § Operating stance`).
 
 A **fix wave** is one fix dispatch plus its scoped re-review; one whose fix dispatch only disputes still counts. Each wave resumes the recorded implementer with the open findings verbatim, never a new agent in place of a live one; where your dispatch reference says the host exposes no resume operation, each wave dispatches a fresh instrument `implementer`, its card filled by its fix-only rules. Any wave that starts a fresh seat records `Task <N>: fix wave <W>: implementer <agent id>`.
 

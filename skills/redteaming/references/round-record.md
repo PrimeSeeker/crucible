@@ -1,6 +1,6 @@
 # Round record reference
 
-Each round has a directory under the feature workspace's `campaigns/`. Field lists are binding unless their section says otherwise; file and directory names are fixed: consumers depend on them.
+Each round has a directory under the feature workspace's `campaigns/`. Field lists are binding unless their section says otherwise; file and directory names are fixed.
 
 Per-round directory contents:
 

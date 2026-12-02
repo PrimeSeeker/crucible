@@ -7,7 +7,7 @@ description: Use when executing an implementation plan or a very-small-lane note
 
 Execute a plan by dispatching a fresh implementer subagent per task and one fresh-context reviewer after each, unless the plan routes that task's review to the branch review. The one route with no plan is the operator-confirmed very-small lane: § The very-small lane executes its lane note, and the rest of this skill applies to it only where that section says so.
 
-Between tool calls, narrate at most one short line; the ledger and tool results carry the record. Never ask "should I continue?" or pause between tasks to check in with the operator; stop only for a BLOCKED status you cannot resolve, a stop-and-ask trigger, a decision ask that genuinely needs the operator, or all tasks complete.
+Between tool calls, narrate at most one short line. Never ask "should I continue?" or pause between tasks to check in with the operator; stop only for a BLOCKED status you cannot resolve, a stop-and-ask trigger, a decision ask that genuinely needs the operator, or all tasks complete.
 
 **Dispatch references:** when this skill starts and after compaction, read `skills/subagent-driven-development/references/dispatch-composition.md` and your adapter's `skills/using-crucible/references/<runtime>-dispatch.md`; both bind as if written here.
 

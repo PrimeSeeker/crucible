@@ -14,13 +14,13 @@ Panel size tracks both artifact maturity and artifact size, never a fixed number
 
 Rotate lenses across rounds and mix them per artifact; add a lens for whatever this artifact makes load-bearing, its one-line description in the lens slot as for a roster lens.
 
-**Round 1's swap:** in a spec campaign's round 1 with two or more seats on this host, the seat you judge most architecture-heavy runs on the alternate role instead of the default; a seat on another host never counts toward those two and is never the swapped one, so a default-role seat always sits beside the swap; name it in the campaign shape you state as brainstorming's design presentation closes. A replacement for a lost swapped seat keeps the alternate role. No swap in a one-seat round 1 or the plan phase.
+**Round 1's swap:** in a spec campaign's round 1 with two or more seats on this host, the seat you judge most architecture-heavy runs on the alternate role instead of the default; a seat on another host never counts toward those two and is never the swapped one; name it in the campaign shape you state as brainstorming's design presentation closes. A replacement for a lost swapped seat keeps the alternate role. No swap in a one-seat round 1 or the plan phase.
 
 **Launch:** read the campaign shape from the campaign-gate entry in the workspace's `brainstorm-decisions.md`, announce it in the campaign-start readout, naming any departure from that entry, and proceed without waiting for approval.
 
 Dispatch each seat as instrument `redteam-seat` from its slot card; its report `seat-<id>.md` feeds your merge. Seats never see each other's reports, and a round's seats are independent: start every seat the host admits before waiting for any of them, and the rest as capacity frees. Record the roster (seat id, model, effort where set, lens) in the round record before or at dispatch, and each seat's identity in it before relying on continuation: an in-flight seat resumes by that identity rather than being re-dispatched.
 
-**Quorum and degraded rounds:** record every lost or crashed seat, and what happened, in the round record's quorum block (cap arithmetic and the stop rule read it). A round that lost any dispatched seat, a seat on another host aside (below), is either topped back up (the lost seat re-dispatched) or explicitly recorded as degraded. A round 1 recorded degraded hands on what no returned seat ran, the goal check, the outside-the-frame lens or the swap: the next round runs it as round 1 would, and hands it on the same way if recorded degraded.
+**Quorum and degraded rounds:** record every lost or crashed seat, and what happened, in the round record's quorum block. A round that lost any dispatched seat, a seat on another host aside (below), is either topped back up (the lost seat re-dispatched) or explicitly recorded as degraded. A round 1 recorded degraded hands on what no returned seat ran, the goal check, the outside-the-frame lens or the swap: the next round runs it as round 1 would, and hands it on the same way if recorded degraded.
 
 **Topping up** follows `skills/subagent-driven-development/references/dispatch-composition.md` § Shared-tree rules. The replacement takes a fresh id and writes its own `seat-<id>.md`, never the lost seat's file. A 1-seat round that loses its seat is degraded by definition: a crashed seat is never read as a clean pass.
 
@@ -36,4 +36,4 @@ The plan phase's mechanical pre-pass's:
 >
 > **Set census:** for each set the plan adds a member to (an enumeration value, a case a dispatch or table handles, an item of a list spelled out in several places), list every place that enumerates the set, and that place's consumers, searching tracked files only (`git grep`), never the feature workspace. A place where the new member belongs that the plan's file census leaves out is a finding.
 >
-> **`## Worksheet`**, in your report between `## Index` and `## Findings`, holds your worked liveness, ownership-closure and overlap arithmetic and set census; tables, lists and sub-headings are fine. Enter each finding the work turns up under `## Findings`, not here.
+> **`## Worksheet`**, in your report between `## Index` and `## Findings`, holds your worked liveness, ownership-closure and overlap arithmetic and set census. Enter each finding the work turns up under `## Findings`, not here.
