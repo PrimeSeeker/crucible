@@ -134,14 +134,23 @@ lane that added it, with no findings where that lane's branch review
 found a binding line left uncorrected. That does not justify
 proposing the seat to everyone, and the audit is why each finding is
 checked before it merges. It is an extra seat so that a usage limit, an
-expected trade-off on the other host, costs the round nothing. Its
-sandbox enforces read-only where a prompt cannot, at the price of
-probes that write files. The readout names a lost seat so that a broken
-setup cannot silently turn the operator's instruction into nothing.
-The README's recommendation is the maintainer's own and is labelled
-anecdotal. (Basis: measured, on thin data, for the yield; judgment, an
-agent's proposal accepted by the maintainer, for the form; the
-maintainer's preference, for the recommendation.)
+expected trade-off on the other host, costs the round nothing. It
+follows the read-only rule every seat follows, under the same status
+check (`docs/decisions/shared-tree.md`); its sandbox and approvals are
+whatever the operator's Codex config sets. Its dispatch once forced a
+read-only sandbox, stricter than that rule, since it also refused the
+scratch probes other seats run, and the sandbox did not hold: under a
+Codex config with the automatic approvals reviewer, sessions on
+codex-cli 0.172.0 requested escalation and had their writes approved.
+Pinning the approval policy would have held it; the maintainer chose
+the rule every seat follows, expecting few problems in practice. The
+readout names a lost seat so that a broken setup cannot silently turn
+the operator's instruction into nothing. The README's recommendation is
+the maintainer's own and is labelled anecdotal. (Basis: measured, on
+thin data, for the yield; judgment, an agent's proposal accepted by the
+maintainer, for the form; measured, for the sandbox's bypass; the
+maintainer's preference, for the recommendation and the seat's
+sandbox.)
 
 The run on that lane, from Claude Code with crucible enabled on Codex,
 took about 2 minutes and 101k tokens. Its session recorded medium, the
@@ -529,6 +538,7 @@ maintainer in its round readouts, for the question kind and the line.)
 
 ## Changes
 
+- 2026-12-02: the seat on another host follows the read-only rule and status check every seat does, its sandbox and approvals left to the operator's Codex config, no longer a forced read-only sandbox; because that sandbox did not hold under a config with the automatic approvals reviewer, and was stricter than the rule, refusing the scratch probes other seats run.
 - 2026-12-02: the terminal pass's wait stays, the question the read of 2026-11-30 reopened closed by the maintainer's ruling; because four of the six answers it waited for changed the artifact, so four passes would otherwise have read text about to change.
 - 2026-12-01: the outcomes of the read of 2026-11-30 are recorded: 13 campaigns on real code, their rounds and seats, the terminal pass flagging 3 of 10 stop bases, each a controller's judgment that the stop round re-shaped nothing where every seat forecast no overturn, and no overturn after code found; and the terminal pass's wait, held in 6 of 10 campaigns for 31 hours, two of its answers changing nothing. No position changes.
 - 2026-11-23: the first campaigns on real code under the overturn question are recorded, the terminal pass flagging 4 of 21 stop bases and whether any stop was overturned after code undetermined, with the round-1 yield of the outside-the-frame lens and of a seat on another host; the operating stance's figure is the recount's (`docs/decisions/terminal-pass.md`). No position changes.
