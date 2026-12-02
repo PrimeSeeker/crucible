@@ -13,7 +13,7 @@ Dispatch a whole-branch reviewer: a fresh seat handed precisely crafted context,
 
 The range is MERGE_BASE..HEAD, MERGE_BASE = `git merge-base main HEAD` or the recorded branch point; once the base has been merged into the branch, `git merge-base` alone: from the branch point, the range would carry every change that merge brought in. The reviewer builds the diff itself; it never enters your context.
 
-Dispatch instrument `branch-reviewer` from its card, [code-reviewer.slots.md](code-reviewer.slots.md) (template [code-reviewer.md](code-reviewer.md)), on the role the card names. Every deferred minor and lead in the ledger reaches it: its triage is the last stage that reads them.
+Dispatch instrument `branch-reviewer` from its card, [code-reviewer.slots.md](code-reviewer.slots.md) (template [code-reviewer.md](code-reviewer.md)), on the role the card names. Every deferred minor and lead in the ledger reaches it.
 
 Confirm each seat's report file as the dispatch composition's item 5 states. Its § Shared-tree rules bind every seat this review dispatches, the status check every review seat (in standalone mode, its `tree-check.txt` in the host's temporary directory).
 
@@ -21,7 +21,7 @@ Confirm each seat's report file as the dispatch composition's item 5 states. Its
 
 Severities: BLOCKER / MAJOR / MINOR.
 
-Where the spec's preamble (on the lane, the note's) carries an `Umbrella:` line, take the receiving step of `skills/brainstorming/references/umbrella-children.md` § Under an umbrella before each full-scope pass builds its range and before each fix wave records FIX_BASE, so a binding change it takes in falls outside the range reviewed.
+Where the spec's preamble (on the lane, the note's) carries an `Umbrella:` line, take the receiving step of `skills/brainstorming/references/umbrella-children.md` § Under an umbrella before each full-scope pass builds its range and before each fix wave records FIX_BASE.
 
 1. **A full-scope pass** reads the whole branch. One that leaves no open or new BLOCKER or MAJOR ends the review; one that raises one opens a fix wave. A premise finding or an `unstated break` (below) is a decision ask, not an open BLOCKER or MAJOR (`skills/redteaming/references/premise-asks.md` § Premise findings): a pass leaving only those open ends the review too. The pass that ends it is **the branch review's terminal pass**, a `branch-reviewer` dispatch, never the campaign's terminal-pass instrument; earlier passes are not terminal.
 2. **A fix wave**, one fix dispatch plus its scoped re-review, takes what a pass left open. Record FIX_BASE (`git rev-parse HEAD`) as it opens. Dispatch one fresh instrument `implementer` with the complete findings list, its card `skills/subagent-driven-development/implementer-prompt.slots.md` filled by its branch-review fix-wave rules: never per-finding fixers, and off the very-small lane never your own fixes. It answers each finding fixed or NOT CONFIRMED, and each labelled change applied or declined.
@@ -75,7 +75,7 @@ When the review ends, return to `crucible:subagent-driven-development § Finish`
 For a branch with no SDD run: no ledger, no workspace, no wave loop, no cap.
 
 1. Dispatch the branch reviewer as above, its card filled by its standalone-mode rules. It returns its report as its final message, the record of everything it raises, questions included.
-2. Handle the findings yourself, under `crucible:receiving-review`: you are not an SDD controller. Fix the BLOCKER and MAJOR findings you confirm, and after substantial fixes run this mode again. A premise finding or an `unstated break` goes to the operator as a decision ask, never to a fix on your own. The operator decides what remains open.
+2. Handle the findings yourself, under `crucible:receiving-review`. Fix the BLOCKER and MAJOR findings you confirm, and after substantial fixes run this mode again. A premise finding or an `unstated break` goes to the operator as a decision ask, never to a fix on your own. The operator decides what remains open.
 
 ## Common Rationalizations
 

@@ -1,15 +1,15 @@
 # Word count per skill directory: whitespace-separated tokens in its hand-edited *.md files,
 # every one but a template tools/instrument_agents.py renders from its source.
 # Read by tests/test_prose_budget.py; AGENTS.md (the prose budget) says when to change a line.
-brainstorming 5555
+brainstorming 5540
 dispatching-parallel-agents 409
 finishing-a-development-branch 1335
 receiving-review 508
 redteaming 11993
-requesting-code-review 3571
+requesting-code-review 3545
 subagent-driven-development 15304
 systematic-debugging 1898
-using-crucible 2409
+using-crucible 2403
 using-git-worktrees 957
 writing-plans 1344
 writing-skills 2122
