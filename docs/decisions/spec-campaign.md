@@ -419,6 +419,18 @@ and dispatched within seconds; six times the pass went out 5 to 10
 seconds before the readout it follows was delivered, no ask pending. No
 figure from before the wait exists. (Basis: measured.)
 
+On 2026-12-02 the maintainer kept the wait, closing the question that read
+reopened. The case for keeping it: four of the six answers changed the
+artifact, so four passes would otherwise have read text about to change,
+and before the wait three campaigns each found their own way to bring a
+late ruling in. The case against: the 31 hours fell mostly while the
+operator was away, who came back to the work stopped short of the plan,
+and five of the six answers took the controller's recommendation or left
+the call to it. The alternative put was dispatching the pass at once, a
+later answer reaching the artifact by the path any ruling after a close
+takes. (Basis: measured, for the figures; judgment, the controller's
+proposal, accepted by the maintainer.)
+
 The arrangements spec, as approved at its digest gate, made the stop a
 downshift for the operator to confirm, never the controller's alone;
 that feature's round-0 fixes made the stop the controller's judgment,
@@ -493,7 +505,8 @@ maintainer in its round readouts, for the question kind and the line.)
   campaigns (§ Why).
 - **Dispatching the terminal pass without waiting for the open asks**,
   a late ruling always applied after it: offered beside the wait and
-  declined (§ Why).
+  declined, and declined again on 2026-12-02 after the wait's first
+  measured use (§ Why).
 - **Severity and the structural judgment as the stop trigger**, alone
   or beside the overturn question: a round repairing its predecessor's
   drift kept the campaign going (§ Why).
@@ -516,6 +529,7 @@ maintainer in its round readouts, for the question kind and the line.)
 
 ## Changes
 
+- 2026-12-02: the terminal pass's wait stays, the question the read of 2026-11-30 reopened closed by the maintainer's ruling; because four of the six answers it waited for changed the artifact, so four passes would otherwise have read text about to change.
 - 2026-12-01: the outcomes of the read of 2026-11-30 are recorded: 13 campaigns on real code, their rounds and seats, the terminal pass flagging 3 of 10 stop bases, each a controller's judgment that the stop round re-shaped nothing where every seat forecast no overturn, and no overturn after code found; and the terminal pass's wait, held in 6 of 10 campaigns for 31 hours, two of its answers changing nothing. No position changes.
 - 2026-11-23: the first campaigns on real code under the overturn question are recorded, the terminal pass flagging 4 of 21 stop bases and whether any stop was overturned after code undetermined, with the round-1 yield of the outside-the-frame lens and of a seat on another host; the operating stance's figure is the recount's (`docs/decisions/terminal-pass.md`). No position changes.
 - 2026-11-20: before dispatching the terminal pass the controller waits for an answer, a deferral included, to each decision ask whose answer it judges could change the artifact, a premise ask aside, and a premise ruling's change takes the path any ruling's takes (`skills/redteaming/references/round-readout.md`); because a pass run before the answer reads text about to change, and three controllers met a ruling after the last numbered round with no stated path (`docs/decisions/fix-verification-and-merge.md`).
