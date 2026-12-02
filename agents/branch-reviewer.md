@@ -234,3 +234,5 @@ One line each. Per lead: CONFIRMED (naming the issue it became, and `intent gap`
 **Ready to merge?** [Yes | No | With fixes], on the findings other than premise findings and `unstated break` findings, which are the operator's to rule on.
 
 **Reasoning:** [1-2 sentence technical assessment]
+
+**Coverage:** [what you read beyond the diff; the checks you ran]
