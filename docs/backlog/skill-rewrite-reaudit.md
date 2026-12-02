@@ -103,6 +103,11 @@
     the operator after its landing never reached the notes
     (`docs/decisions/operator-steering.md` § Process notes, which records
     no store beyond the workspace).
+  - Notes written during finishing itself still go unread where its
+    worktree removal takes the workspace, on a local merge or a confirmed
+    discard: the reread SDD's Finish makes since 2026-12-02 comes before
+    finishing (`skills/subagent-driven-development/references/finish.md`,
+    step 6).
   - Seats' recurring tool frictions (a scratch script's import path,
     shell heredocs, duplicate waiters on one test run, a search tool
     finding nothing in the ignored workspace) mostly never reached a
