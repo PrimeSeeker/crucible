@@ -22,8 +22,8 @@ route's review (`crucible:brainstorming § Context gathering (before any
 question)`). `crucible:writing-plans` takes only a spec that has closed
 its campaign, with any foreign plan kept beside it, and no route runs a foreign plan as written.
 
-**Questions** come one per message: a purpose the request leaves
-unstated is asked first, open-ended; after it, multiple choice where it
+**Questions** come one per message: a purpose neither the request nor
+the context gathered states is asked first, open-ended; after it, multiple choice where it
 fits and open-ended otherwise (`crucible:brainstorming § The dialogue`).
 
 **No visual companion.** Upstream's is not carried; a lighter form is
@@ -139,6 +139,7 @@ ask for a foreign plan to run as written, or set how questions are asked.
 
 ## Changes
 
+- 2026-12-02: the purpose question is asked only where neither the request nor the context gathered states the purpose, so a backlog item or umbrella entry that states it is not asked again (branch review).
 - 2026-12-02: the purpose question's external basis adds v7.0.1's 28 of 33 and says each figure compares whole skills, so the basis does not read stronger than it is (branch review).
 - 2026-12-02: the rejected rule against multiple-choice questions is the general one, since the purpose question is now the exception, resting on evidence rather than preference (branch review).
 - 2026-12-02: a purpose the request leaves unstated is asked first, open-ended (v7.0.2 review): upstream's evals, and the two purpose questions of the 0.38 runs, both menus, answered outside their options.
