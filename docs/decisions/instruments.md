@@ -399,15 +399,15 @@ they had no write tool, which their recorded tool lists contradict. One
 controller recorded a verifier report file that was never written, and
 nothing later noticed. (Basis: measured.)
 
-On 2026-12-02 the maintainer accepted those misses, closing the item that
-counted them. The fix it proposed, the report path given absolute in the
-card, was already in place: a blind verifier's report path is the
-workspace's absolute path with the file beneath it. Of the four
-bounded-role blind verifiers of that read whose transcripts show no write
-of their file, three said they had no usable Write tool, and none of the
-three called Write in its run, which lasted 4 to 10 tool calls; the
-fourth was the verifier above that took the host's rule to govern. Every
-miss of that read was met by the controller's resume or marked save, and
+On 2026-12-02 the maintainer accepted the misses of both reads, closing
+the item that counted them. The fix it proposed, the report path given
+absolute in the card, was already in place: a blind verifier's report
+path is the workspace's absolute path with the file beneath it. Of the
+four bounded-role blind verifiers of the read of 2026-11-30 whose
+transcripts show no write of their file, three said they had no usable
+Write tool, and none of the three called Write in its run, which lasted 4
+to 10 tool calls; the fourth was the verifier above that took the host's
+rule to govern. Every miss of the read of 2026-11-30 was met by the controller's resume or marked save, and
 no report was lost; where the controller's check does not run, as once in
 the re-audit, a miss goes unnoticed. The alternative put was running the blind verifier on the default
 role, where no re-reviewer had missed (0 of 37 in the re-audit of

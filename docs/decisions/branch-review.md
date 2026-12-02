@@ -139,9 +139,11 @@ On 2026-12-02 the maintainer kept the pass after every wave, closing the
 question that read reopened. The case for keeping it: no wave introduced
 any of the four later MAJORs of the two reads, three of them on the branch
 at the first pass and the fourth partly so, so a later pass works as a
-second opinion, whatever the wave before it took; a skip after
-a wave that changes no rule and a test by a wave's size were both tried
-and rejected (Rejected); and controllers' flags of a full pass after a
+second opinion, whatever the wave before it took; a wave can itself
+bring a MAJOR that only a full pass sees, as one that added a rule did
+(§ A wave that changes no rule), so the pass follows each wave rather
+than running once; a skip after a wave that changes no rule and a test by
+a wave's size were both tried and rejected (Rejected); and controllers' flags of a full pass after a
 small change fell from about 15 to 5. The case against: 1 in 24 is a low
 rate at a mean of 39 thousand output tokens a pass, and on the largest branch the
 later passes already read only part of the diff. The alternatives put were
@@ -509,7 +511,7 @@ accepted by the maintainer.)
 - **Dropping the full-scope pass after a wave that took only minors**, put to the maintainer on 2026-11-19 and not chosen: in the re-audit's runs 2 of 51 later passes raised a MAJOR earlier passes had missed, each after a wave no BLOCKER or MAJOR had opened, so the pass works as a second opinion on the branch, and narrowing what the cleanup wave takes removes waves without it (§ Why).
 - **Skipping the full-scope pass after a wave that changes no rule**: it took six conditions, each pass found another hole, and it would rarely apply (§ Why).
 - **A wave's size as the test for its full pass**, in files, lines or tasks: a wave of small changes that added a rule produced a MAJOR (§ Why).
-- **At most one later full pass**, waves after it ending on their scoped re-review, put to the maintainer on 2026-12-02 and not chosen: a later pass is a second opinion on the branch, no wave having introduced any of the four later MAJORs the two reads traced (§ Why).
+- **At most one later full pass**, waves after it ending on their scoped re-review, put to the maintainer on 2026-12-02 and not chosen: a wave can itself bring a MAJOR that only a full pass sees, as one that added a rule did (§ Why).
 - **Later passes relying on earlier ones for files no wave touched**, what the largest branch's later passes did unasked, put to the maintainer on 2026-12-02 beside the above and not chosen: a second opinion reads the whole branch (§ Why).
 - **A file of their own for the ledger's questions**, so that no pass reads an earlier pass's questions: the threat is anchoring, with no effect on record, and the maintainer wanted no machinery for it without one (§ Why, The ledger's questions).
 - **A review-package script**: 173 lines for what a reviewer with a shell
@@ -520,7 +522,7 @@ accepted by the maintainer.)
 
 ## Changes
 
-- 2026-12-02: the full-scope pass after every wave and the ledger's `## Questions` read by later passes both stay, the questions the read of 2026-11-30 reopened closed by the maintainer's rulings; because no wave introduced any of the four later MAJORs the two reads traced, so a later pass is a second opinion, and because the questions' threat is anchoring, with no effect on record and nothing actionable without a randomized trial. At most one later pass, later passes relying on earlier ones for files no wave touched, and a file of the questions' own are rejected.
+- 2026-12-02: the full-scope pass after every wave and the ledger's `## Questions` read by later passes both stay, the questions the read of 2026-11-30 reopened closed by the maintainer's rulings; because no wave introduced any of the four later MAJORs the two reads traced, so a later pass is a second opinion, and a wave can itself bring a MAJOR only a full pass sees, so the pass follows each wave; and because the questions' threat is anchoring, with no effect on record, in the maintainer's judgment probably not actionable without a randomized trial. At most one later pass, later passes relying on earlier ones for files no wave touched, and a file of the questions' own are rejected.
 - 2026-12-02: record corrections reach any document that instructs no agent, a decision record or documentation that binds no work or an open item no feature in flight has taken as its incoming document, and add nothing beyond the finding; because half the corrections of the read of 2026-11-30 went beyond the old letter, four to reference documents, and "binds no work" had failed once as a judgment on an open item.
 - 2026-12-02: a record correction lands only once the tests and checks that read its document pass on it, one that cannot be made to pass staying a deferred minor; because a correction committed with no check run broke the suite, caught only at Finish at the cost of a wave.
 - 2026-12-01: the outcomes of the read of 2026-11-30 are recorded: 38 full-scope passes, 1 of 24 later ones raising a MAJOR present at the first pass, and passes on the largest branch reading part of its diff; record corrections, half beyond the rule's letter and one reaching a document that binds work, with the maintainer's agreement in principle to widening, not built; the condition reopening the ledger's questions met, unruled; and two hand-resolved conflicts landing unread, before Finish brought a moved base in first. No position changes.
