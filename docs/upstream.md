@@ -25,6 +25,12 @@ where a disposition does. A piece taken from a later release on its own
 is listed above, apart from the reviewed version, because the rest of that
 release was not reviewed.
 
+Before a review recommends adopting or declining a change, it checks the
+change against what crucible's own runs have shown in its area: the
+decision record that covers it and the transcript audits' results
+(`docs/crucible/2026-11-23-reaudit-results/note.md`,
+`docs/crucible/2026-12-01-second-reaudit-results/note.md`).
+
 A row's reason is one recorded when the file was dropped or one the
 maintainer confirmed. A drop with neither is listed in a section "Not
 carried, decision pending", recreated when needed, with what is open and
