@@ -257,7 +257,8 @@ a document binds work a reader's judgment; the maintainer's words,
 quoted.)
 
 Since 2026-12-02 a correction lands only once the tests and checks that
-read its document pass on it; one they fail stays a deferred minor. On
+read its document pass on it; one that cannot be made to pass stays a
+deferred minor. On
 crucible itself that day a correction committed with none run cited a
 section by a bare file name, which the anchor-citation check could not
 resolve, and the suite went red only at Finish's merge gate, costing a
@@ -463,7 +464,7 @@ accepted by the maintainer.)
 
 ## Changes
 
-- 2026-12-02: a record correction lands only once the tests and checks that read its document pass on it, one they fail staying a deferred minor; because a correction committed with no check run broke the suite, caught only at Finish at the cost of a wave.
+- 2026-12-02: a record correction lands only once the tests and checks that read its document pass on it, one that cannot be made to pass staying a deferred minor; because a correction committed with no check run broke the suite, caught only at Finish at the cost of a wave.
 - 2026-12-01: the outcomes of the read of 2026-11-30 are recorded: 38 full-scope passes, 1 of 24 later ones raising a MAJOR present at the first pass, and passes on the largest branch reading part of its diff; record corrections, half beyond the rule's letter and one reaching a document that binds work, with the maintainer's agreement in principle to widening, not built; the condition reopening the ledger's questions met, unruled; and two hand-resolved conflicts landing unread, before Finish brought a moved base in first. No position changes.
 - 2026-11-24: off the very-small lane the branch reviewer no longer runs the goal check (`docs/decisions/evidence-and-findings.md`); a marked task's concerns reach it as leads (`docs/decisions/task-loop.md`); its read scoping no longer excludes the ledger's `## Questions`, because a seat told to read a file reads all of it, three reviewers having read the section with no effect on record, accepted as tentative until a read finds passes re-raising earlier passes' questions; and a conflict the controller resolves by hand, in a rebase or at the merge, takes a full-scope pass on the result before landing, because one landing carried six hand-merged rebase conflicts no reviewer read.
 
