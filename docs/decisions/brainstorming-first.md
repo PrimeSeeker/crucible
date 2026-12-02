@@ -117,8 +117,10 @@ form.)
   (§ Why).
 - **writing-plans taking a requirements document or issue directly**:
   it would rebuild brainstorming's output without its review (§ Why).
-- **A rule against multiple-choice questions in the skill**: one
-  person's preference (§ Why).
+- **A general rule against multiple-choice questions in the skill**:
+  one person's preference; the purpose question's exception rests on
+  upstream's evals and the two cases from crucible's runs instead
+  (§ Why).
 - **Upstream's companion as it is**: a Node server with a usage ping
   (§ Why).
 - **A just-in-time mockup offer, for now**: likely to grow in scope
@@ -135,6 +137,7 @@ ask for a foreign plan to run as written, or set how questions are asked.
 
 ## Changes
 
+- 2026-12-02: the rejected rule against multiple-choice questions is the general one, since the purpose question is now the exception, resting on evidence rather than preference (branch review).
 - 2026-12-02: a purpose the request leaves unstated is asked first, open-ended (v7.0.2 review): upstream's evals, and the two purpose questions of the 0.38 runs, both menus, answered outside their options.
 - 2026-11-04: the postponement's reasons say whose each is, and what was searched, since only scope growth was the maintainer's.
 - 2026-11-04: the lighter visual companion is postponed indefinitely rather than open, and the README says crucible has none; the maintainer's ruling.
