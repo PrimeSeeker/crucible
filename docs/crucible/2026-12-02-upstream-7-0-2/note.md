@@ -50,7 +50,9 @@ that works today stops working.
 
 1. `python -m pytest tests/` passes.
 2. `git diff --name-only master...HEAD` lists the five files of the
-   change list and this note, and nothing else.
+   change list, this note, and the two the operator's cap ruling of
+   2026-12-02 adds (`tests/test_prose_budget.py`'s `TOTAL_CAP` to
+   47,399, `docs/decisions/authoring-crucible.md`), and nothing else.
 3. For the reviewer: brainstorming's dialogue asks an unstated purpose
    first, open-ended and with no options, and keeps multiple choice where
    it fits for the questions after it; the decision record's Decision,
