@@ -45,7 +45,10 @@ what more they see, or that they see none
 `skills/using-crucible/references/process-notes.md`;
 `skills/subagent-driven-development/references/seat-rules.md` § Report
 file; `skills/subagent-driven-development/references/dispatch-composition.md`,
-item 5). Notes nobody takes are deleted with the workspace.
+item 5). Notes nobody takes are deleted with the workspace. Before SDD's
+Finish uses finishing, whose worktree removal can take the workspace, the
+controller rereads the notes written since the close readout
+(`skills/subagent-driven-development/references/finish.md`, step 6).
 
 ## Why
 
@@ -380,6 +383,20 @@ incidentally". So nothing is ruled
 reader, the classes and what reached the notes that reader's judgment;
 the maintainer's words, quoted.)
 
+Since 2026-12-02 SDD's Finish rereads the notes written since the close
+readout before it uses finishing. Finish deletes the workspace after
+finishing, but on a local merge or a confirmed discard finishing's
+worktree removal takes it first, so notes the suite or bringing a moved
+base in had prompted went unread on the clean path; on the loop path
+Finish restarts and the next readout carries them. The read above saw
+what the deletion costs: the two controllers telling the operator the
+offer had lapsed. The reread was the controller's proposal, over
+accepting the loss and saying so, which the maintainer accepted; the
+clause leaves the router's Process notes paragraph and its reference as
+they are, since the maintainer has not ruled on their unused parts.
+(Basis: judgment, accepted by the maintainer, for the reread; the
+maintainer's preference, for leaving the process-notes text alone.)
+
 ## Rejected
 
 - **An independent read of the controller's records before each round
@@ -431,6 +448,7 @@ invite the agent's own preferences and remarks on their steering.
 
 ## Changes
 
+- 2026-12-02: SDD's Finish rereads the notes written since the close readout before it uses finishing, giving the operator the line on them where one deserves it; because on a local merge or a confirmed discard finishing's worktree removal took the workspace first, and notes written after the readout went unread.
 - 2026-12-01: the outcomes of the read of 2026-11-30 are recorded: 174 asks, 32% housekeeping in a unit unlike the earlier counts, 3 of them leaks of the narrowed test; 24 of 103 stated calls or bundles made alone judged the operator's, 13 of them borderline, none of which the operator said should have been asked; the case against given in 119 of 174 asks; and what process notes did, their offer never taken, with the maintainer's words on them. No position changes.
 - 2026-11-23: the re-audit's outcomes are recorded: four features where an approval later met a misunderstanding, with no digest run to compare, and another reader's estimate of the decisions put to the operator beside the counts the 2026-11-19 positions rest on. No position changes.
 - 2026-11-23: the closing line on process notes says what in them deserves the operator's attention, a hunch named as one and a routine note once it has recurred or its cost is material, with an offer of the rest, and a feature's close says so when nothing does; the count and the main note go; because three features' closes reported six to nine mostly routine notes as a count, which the maintainer found uninformative and endless.
