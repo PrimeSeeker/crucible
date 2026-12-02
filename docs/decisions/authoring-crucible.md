@@ -442,7 +442,7 @@ landed by 0.25.0; the three releases after it added 0.2% to the words. From
 words, 10% over the 43,079 the compaction left, with 45,382 in the skills
 when it was set. On 2026-11-28 the maintainer raised it by 31 words, to
 47,418, for a clause in SDD's Finish that the 13 words then left could not
-hold, the compaction to follow as separate work. On 2026-12-02, that compaction run, the maintainer set it back to 47,387, with 47,308 words in the skills. The test can't stop such a commit; the rule in `AGENTS.md`
+hold, the compaction to follow as separate work. On 2026-12-02, that compaction run, the maintainer set it back to 47,387, with 47,308 words in the skills. The same day the maintainer raised it by 12 words, to 47,399, for brainstorming's purpose question, which the 4 words then left could not hold. The test can't stop such a commit; the rule in `AGENTS.md`
 and the branch reviewer's check do. The cap sits in the test because agents raise
 the lines of `tests/prose-budget.txt` routinely. Reaching it asks the operator
 to compact or raise it. The compaction's record ranked a per-route token cap first.
@@ -633,6 +633,7 @@ the build-history rule included (`skills/using-crucible/SKILL.md`).
 
 ## Changes
 
+- 2026-12-02: `TOTAL_CAP` is 47,399, raised by 12 words on the maintainer's ruling for brainstorming's purpose question (the v7.0.2 review); because the skills stood 4 words under the cap and the question took 16, and the shorter wording would have dropped "offering no options", the clause against the menus seen in the 0.38 runs.
 - 2026-12-02: `TOTAL_CAP` is 47,387 again, on the maintainer's ruling at the compaction's landing; because the compaction the 31-word raise was given against has run, leaving 47,308 words in the skills.
 - 2026-12-02: the compaction the cap's raise left owed is recorded: a line edit of the twelve most regrown files, every rule kept, cut 119 words, and with two waiting fixes the skills went from 47,405 to 47,308 words, short of the aim of 400 net; so room for new text now comes from retiring rules or the operator's ruling on the cap, not from a line edit. No position changes.
 - 2026-11-28: `TOTAL_CAP` is 47,418, raised by 31 words on the maintainer's ruling for a clause in SDD's Finish, the compaction left to separate work; because the skills stood 13 words under the cap and the clause took 31.
