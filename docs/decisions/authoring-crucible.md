@@ -463,11 +463,11 @@ finding came with it, because that rule otherwise reaches only readers of
 The compaction the raise of 2026-11-28 left owed ran on 2026-12-02. The twelve files that had regrown most
 since the compaction of 2026-11-03, 14,101 words, went through
 `skills/writing-skills/compacting.md` by line edit, keeping every rule,
-and gave up 119 words, every cut a reason clause or a pointer their
-inventories rated support; four of the twelve gave up none. With the two
-fixes that had waited on words, one taking 9 out and one putting 20 in,
-the skills went from 47,405 words to 47,297: past the floor of 31 net,
-292 short of the aim of 400. Text written since 2026-11-03 holds almost
+and gave up 119 words, every cut a reason clause, a pointer or a format
+permission their inventories rated support; four of the twelve gave up none. With the two
+fixes that had waited on words, one putting 2 in and the other 20,
+the skills went from 47,405 words to 47,308: past the floor of 31 net,
+303 short of the aim of 400. Text written since 2026-11-03 holds almost
 only items a reader needs, so a line edit no longer makes room; room now
 comes from retiring rules or from the operator's ruling on the cap. The
 procedure's 24 inventory and critic runs, 9 blind checks and its writer
@@ -633,7 +633,7 @@ the build-history rule included (`skills/using-crucible/SKILL.md`).
 
 ## Changes
 
-- 2026-12-02: the compaction the cap's raise left owed is recorded: a line edit of the twelve most regrown files, every rule kept, cut 119 words, and with two waiting fixes the skills went from 47,405 to 47,297 words, short of the aim of 400 net; so room for new text now comes from retiring rules or the operator's ruling on the cap, not from a line edit. No position changes.
+- 2026-12-02: the compaction the cap's raise left owed is recorded: a line edit of the twelve most regrown files, every rule kept, cut 119 words, and with two waiting fixes the skills went from 47,405 to 47,308 words, short of the aim of 400 net; so room for new text now comes from retiring rules or the operator's ruling on the cap, not from a line edit. No position changes.
 - 2026-11-28: `TOTAL_CAP` is 47,418, raised by 31 words on the maintainer's ruling for a clause in SDD's Finish, the compaction left to separate work; because the skills stood 13 words under the cap and the clause took 31.
 - 2026-11-24: features run after a compaction with no skill invoked again, and skills announced without the call, take no new rule, on the maintainer's ruling: the router already requires the call. No position changes.
 - 2026-11-23: the compaction re-read is measured on a code project: in 43 compactions no skill came back cut short, and at 18 of the 22 with a step in flight the controller re-read that step's reference before acting, the 4 others showing no consequence. No position changes.
