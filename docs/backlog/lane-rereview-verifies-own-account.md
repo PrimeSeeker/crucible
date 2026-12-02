@@ -14,8 +14,10 @@
   quoted runs. The next full-scope pass found a new defect in that wave's
   fix. The wave-2 and wave-3 re-reviewers ran on the default role, told by
   the controller to check the changed text against the code and to run the
-  covering tests themselves; the wave-2 one found a defect in the
-  controller's one-sentence fix that the controller had missed.
+  covering tests themselves; each found a new defect in the controller's
+  one-sentence fix that the controller had missed. A fourth wave, opened
+  past the cap by the operator, ran the same way, and its re-reviewer again
+  found one.
 - The full-scope pass that follows every wave catches what a re-review
   misses, so this costs passes rather than leaving a hole: a defect the
   re-review lets through costs one more full-scope pass and a wave.
