@@ -26,8 +26,8 @@ only about the rest; the result gets its route's review
 `crucible:writing-plans` takes only a spec that has closed its campaign, with any foreign plan kept beside it, and no route runs a foreign plan as written.
 
 **Questions** come one per message: a purpose neither the request nor
-the context gathered states is asked first, open-ended, an open item's
-purpose counting as unstated; after it, multiple choice where it
+the context gathered states is asked first, open-ended, a purpose an
+open item only records counting as unstated; after it, multiple choice where it
 fits and open-ended otherwise (`crucible:brainstorming § The dialogue`).
 
 **No visual companion.** Upstream's is not carried; a lighter form is
@@ -77,8 +77,8 @@ assumed was required; asked, the maintainer did not hold it as a
 requirement. The maintainer reported the pattern had fired many times
 before, in this repository and in a code project's runs, first caught
 then. In a micro-test, five fresh agents given the earlier line took the
-item's framing as the goal and all five recommended restoring the
-guarantee, while five given the present line asked the purpose first, as
+item's framing as the goal and all five recommended adding the
+flag, while five given the present line asked the purpose first, as
 did two given the item rewritten to state its purpose outright; three
 given the present line and the item quoting a ruling held the ruling
 settled and asked no purpose question. (Basis: one observed case
@@ -168,7 +168,7 @@ ask for a foreign plan to run as written, or set how questions are asked.
 
 ## Changes
 
-- 2026-12-02: an incoming document settles what its making settled, requirements the operator or requester approved as content and design its route reviewed, until evidence overturns it; what it only records, an open item's observation and follow-up among it, is evidence, a purpose stated or assumed there counting as unstated, so the purpose question fires on an open item that states one; because an open item read as settled made its follow-up's assumption the requirement, a pattern the maintainer reports fired many times before it was caught.
+- 2026-12-02: an incoming document settles what its making settled, requirements the operator or requester approved as content and design its route reviewed, until evidence overturns it; what it only records, an open item's observation and follow-up among it, is evidence, a purpose stated or assumed there counting as unstated, so the purpose question fires on an open item that states one it does not quote from a ruling; because an open item read as settled made its follow-up's assumption the requirement, a pattern the maintainer reports fired many times before it was caught.
 - 2026-12-02: the purpose question is asked only where neither the request nor the context gathered states the purpose, so a backlog item or umbrella entry that states it is not asked again (branch review).
 - 2026-12-02: the purpose question's external basis adds v7.0.1's 28 of 33 and says each figure compares whole skills, so the basis does not read stronger than it is (branch review).
 - 2026-12-02: the rejected rule against multiple-choice questions is the general one, since the purpose question is now the exception, resting on evidence rather than preference (branch review).
