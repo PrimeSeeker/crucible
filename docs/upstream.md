@@ -12,9 +12,10 @@ fully reviewed version.
 ## Base and review state
 
 - **Fork base:** v6.2.0, tag commit `3dcbd5c`.
-- **Last fully reviewed version:** v7.0.1, reviewed 2026-10-27. Each
+- **Last fully reviewed version:** v7.0.2, reviewed 2026-12-02. Each
   change's disposition, and the maintainer's rulings, are in
-  `docs/crucible/2026-10-27-upstream-review/dispositions.md`.
+  `docs/crucible/2026-10-27-upstream-review/dispositions.md` (to v7.0.1)
+  and `docs/crucible/2026-12-02-upstream-7-0-2/dispositions.md` (v7.0.2).
 
 ## Upkeep
 
@@ -76,7 +77,8 @@ the backlog item that decides it.
 | verification-before-completion's Common Failures table and its agent-delegation check (`superpowers/skills/verification-before-completion/SKILL.md`) | the router's evidence line, the implementer's quoted run, the task reviewer's verdicts, SDD Finish | Each claim it lists has a check at the site that makes it, dispatching-parallel-agents' check of each agent's diff included. |
 | the visual companion: `superpowers/skills/brainstorming/scripts/`, `superpowers/skills/brainstorming/visual-companion.md`, `superpowers/tests/brainstorm-server/` | — | The maintainer did not use it, and upstream's form is a Node server with a usage ping to strip; restoring a lighter form is postponed indefinitely (`docs/backlog/visual-companion.md`). |
 | `superpowers/skills/brainstorming/spec-document-reviewer-prompt.md`, `superpowers/skills/writing-plans/plan-document-reviewer-prompt.md` (both removed upstream by v7.0.1), and `superpowers/skills/brainstorming/builder-check-prompt.md`, which replaced the first | the spec campaign; the plan phase | Replaced by crucible's own review. |
-| SDD's other scripts, `superpowers/skills/subagent-driven-development/scripts/review-package` and `superpowers/skills/subagent-driven-development/scripts/task-brief` | reviewers build their own diff; the plan pointer | Replaced. |
-| systematic-debugging's `superpowers/skills/systematic-debugging/CREATION-LOG.md` and its pressure and academic tests (`superpowers/skills/systematic-debugging/test-pressure-1.md` to `superpowers/skills/systematic-debugging/test-pressure-3.md`, `superpowers/skills/systematic-debugging/test-academic.md`) | — | Upstream's skill-development record, read by no workflow step. |
+| SDD's other scripts, `superpowers/skills/subagent-driven-development/scripts/review-package`, `superpowers/skills/subagent-driven-development/scripts/task-brief` and their shared `superpowers/skills/subagent-driven-development/scripts/sdd-repo`, with `superpowers/tests/sdd-helper-paths/` | reviewers build their own diff; the plan pointer | Replaced. |
+| systematic-debugging's `CREATION-LOG.md` and its pressure and academic tests, moved by v7.0.2 from the skill to `superpowers/tests/systematic-debugging/pressure-scenarios/` | — | Upstream's skill-development record, read by no workflow step. |
+| `superpowers/tests/skill-layout/` | — | It keeps upstream's development files out of its skills; crucible carries none of them. |
 | writing-skills' reference files other than `superpowers/skills/writing-skills/references/graphviz-conventions.dot` (the rest of `superpowers/skills/writing-skills/references/`, and `superpowers/skills/writing-skills/render-graphs.js`) | the hosts' own skill tooling and guidance | writing-skills routes to each host's own tooling. |
 | the code reviewer's Recommendations section (`superpowers/skills/requesting-code-review/code-reviewer.md`) | a reviewer's `Questions` section (`skills/subagent-driven-development/references/seat-rules.md` § Questions) | An improvement is no finding, so it opens no fix wave; it goes in `Questions` beside doubts, and one the controller adopts rides the next fix wave (`docs/decisions/evidence-and-findings.md`). |

@@ -22,8 +22,9 @@ route's review (`crucible:brainstorming § Context gathering (before any
 question)`). `crucible:writing-plans` takes only a spec that has closed
 its campaign, with any foreign plan kept beside it, and no route runs a foreign plan as written.
 
-**Questions** come one per message, multiple choice where it fits and
-open-ended otherwise (`crucible:brainstorming § The dialogue`).
+**Questions** come one per message: a purpose the request leaves
+unstated is asked first, open-ended; after it, multiple choice where it
+fits and open-ended otherwise (`crucible:brainstorming § The dialogue`).
 
 **No visual companion.** Upstream's is not carried; a lighter form is
 postponed indefinitely (`docs/backlog/visual-companion.md`), and the
@@ -76,6 +77,20 @@ preference: a preference of that kind belongs in that person's
 instruction files, not in a skill every user runs. (Basis: judgment,
 accepted by the maintainer.)
 
+The purpose question went open-ended on 2026-12-02, at the v7.0.2 review
+(`docs/crucible/2026-12-02-upstream-7-0-2/dispositions.md`). Upstream's
+v7.0.2 brainstorming asks first for the reason behind a request, with no
+example answers, and its release notes report from its own blind-graded
+evals that the reason came out before any approach in 33 of 33
+conversations, against 19 of 33 with v6.4.2's brainstorming. In
+crucible's runs on 0.38 (the transcript read of 2026-11-30), the two
+dialogue questions asking what drove the work were both menus, and in
+neither did the operator answer from the options: they gave the actual
+driver or reconsidered the premise. Options shape an answer once the
+purpose is known; before it, they guess at what only the operator holds.
+(Basis: external, for upstream's evals; measured, by that read, for the
+two cases; judgment, accepted by the maintainer.)
+
 ### The visual companion
 
 The port dropped it because the maintainer did not use it. Upstream's
@@ -120,6 +135,7 @@ ask for a foreign plan to run as written, or set how questions are asked.
 
 ## Changes
 
+- 2026-12-02: a purpose the request leaves unstated is asked first, open-ended (v7.0.2 review): upstream's evals, and the two purpose questions of the 0.38 runs, both menus, answered outside their options.
 - 2026-11-04: the postponement's reasons say whose each is, and what was searched, since only scope growth was the maintainer's.
 - 2026-11-04: the lighter visual companion is postponed indefinitely rather than open, and the README says crucible has none; the maintainer's ruling.
 - 2026-10-27: a throwaway probe answering a question is context
