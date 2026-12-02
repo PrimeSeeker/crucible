@@ -16,7 +16,7 @@
 
 **Rulings in execution.** A premise ruling the operator gives during the task loop lands as a plan change at the next task boundary; one given at the branch review or its close readout opens a branch-review wave, counted against the cap, and SDD's Finish restarts after it. Work the operator's close-readout answer asks for opens a wave the same way where the spec and plan already require it or the readout listed it; other work is new scope, a feature of its own (`skills/redteaming/references/premise-asks.md` § Premise findings; `crucible:subagent-driven-development § Plan changes mid-execution`; `crucible:requesting-code-review § The branch-review loop`).
 
-**Minors.** A minor rides a wave something else opened, and never opens one by itself. A minor that rode no wave becomes a ledger line listed for the operator in the close readout, with no ruling per minor, never chased by the controller. One exception: once the review has ended, the controller may itself correct a statement that a pass's MINOR found false or misattributed in a decision record or an open item that binds no work, with no wave and no further pass, the close readout naming each correction (`skills/requesting-code-review/SKILL.md` § The branch-review loop; `skills/subagent-driven-development/references/finish.md`).
+**Minors.** A minor rides a wave something else opened, and never opens one by itself. A minor that rode no wave becomes a ledger line listed for the operator in the close readout, with no ruling per minor, never chased by the controller. One exception: once the review has ended, the controller may itself correct a statement that a pass's MINOR found false or misattributed in a decision record or an open item that binds no work, with no wave and no further pass, once the tests and checks that read that document pass on it, the close readout naming each correction (`skills/requesting-code-review/SKILL.md` § The branch-review loop; `skills/subagent-driven-development/references/finish.md`).
 
 **The cleanup wave.** Once the review has ended with no BLOCKER or MAJOR open and a wave remains under the cap, the controller may open one cleanup wave per branch of the minors, and of the leads the reviewer ruled CONFIRMED or RECOMMENDED, that it judges worth fixing, a wave of improvements alone included; it takes none whose fix only rewords or reformats one of the project's own working documents and leaves what it states unchanged. It runs as any wave, counted against the cap (`crucible:requesting-code-review § The branch-review loop`), and the close readout says why each minor and lead it left was left (`skills/subagent-driven-development/references/finish.md`).
 
@@ -256,6 +256,16 @@ widening, I guess"; nothing is built
 a document binds work a reader's judgment; the maintainer's words,
 quoted.)
 
+Since 2026-12-02 a correction lands only once the tests and checks that
+read its document pass on it; one they fail stays a deferred minor. On
+crucible itself that day a correction committed with none run cited a
+section by a bare file name, which the anchor-citation check could not
+resolve, and the suite went red only at Finish's merge gate, costing a
+fix wave, its re-review and a full-scope pass. The checks that read a
+document are the ones the very-small lane runs for a change to documents
+only, so the cost is small. (Basis: a single incident; judgment, the
+controller's proposal, accepted by the maintainer.)
+
 ### The feature folder's files are not shipped history
 
 The branch reviewer flags build history (task numbers, wave names,
@@ -453,6 +463,7 @@ accepted by the maintainer.)
 
 ## Changes
 
+- 2026-12-02: a record correction lands only once the tests and checks that read its document pass on it, one they fail staying a deferred minor; because a correction committed with no check run broke the suite, caught only at Finish at the cost of a wave.
 - 2026-12-01: the outcomes of the read of 2026-11-30 are recorded: 38 full-scope passes, 1 of 24 later ones raising a MAJOR present at the first pass, and passes on the largest branch reading part of its diff; record corrections, half beyond the rule's letter and one reaching a document that binds work, with the maintainer's agreement in principle to widening, not built; the condition reopening the ledger's questions met, unruled; and two hand-resolved conflicts landing unread, before Finish brought a moved base in first. No position changes.
 - 2026-11-24: off the very-small lane the branch reviewer no longer runs the goal check (`docs/decisions/evidence-and-findings.md`); a marked task's concerns reach it as leads (`docs/decisions/task-loop.md`); its read scoping no longer excludes the ledger's `## Questions`, because a seat told to read a file reads all of it, three reviewers having read the section with no effect on record, accepted as tentative until a read finds passes re-raising earlier passes' questions; and a conflict the controller resolves by hand, in a rebase or at the merge, takes a full-scope pass on the result before landing, because one landing carried six hand-merged rebase conflicts no reviewer read.
 
