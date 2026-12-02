@@ -107,7 +107,9 @@
     worktree removal takes the workspace, on a local merge or a confirmed
     discard: the reread SDD's Finish makes since 2026-12-02 comes before
     finishing (`skills/subagent-driven-development/references/finish.md`,
-    step 6).
+    step 6). On a local merge that reread's own line reaches the operator
+    with no wait before the worktree goes, so its offer of the rest of the
+    notes lapses in the same turn.
   - Seats' recurring tool frictions (a scratch script's import path,
     shell heredocs, duplicate waiters on one test run, a search tool
     finding nothing in the ignored workspace) mostly never reached a
