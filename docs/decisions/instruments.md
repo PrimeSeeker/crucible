@@ -386,8 +386,22 @@ verification), seats' replies on the code project named the clash in 18
 of 275 seats before the change and 10 of 255 after it, six of the ten
 saying they followed the stated exception, and after it no seat skipped
 the file for the host's rule. Blind verifiers on the bounded role still
-returned without the file, for other reasons
-(`docs/backlog/review-seat-report-write.md`). (Basis: measured.)
+returned without the file, for other reasons. (Basis: measured.)
+
+On 2026-12-02 the maintainer accepted those misses, closing the item that
+counted them. The fix it proposed, the report path given absolute in the
+card, was already in place: a blind verifier's report path is the
+workspace's absolute path with the file beneath it. Of the four
+bounded-role blind verifiers of that read whose transcripts show no write
+of their file, three said they had no usable Write tool, and none of the
+three called Write in its run, which lasted 4 to 10 tool calls; the
+fourth was the verifier above that took the host's rule to govern. Every
+miss was met by the controller's resume or marked save, and no report was
+lost. The alternative put was running the blind verifier on the default
+role, where no re-reviewer had missed (0 of 37 in the re-audit of
+2026-11-23), at a model-role change for a miss that costs one resume or a
+save. (Basis: measured, from the four seats' transcripts; judgment, the
+controller's proposal, accepted by the maintainer.)
 
 ### The plugin root
 
@@ -490,8 +504,7 @@ judgment, accepted by the maintainer.)
   check and one resume cover it. From 2026-11-04 to 2026-11-26 the
   verifier's and the re-reviewer's templates also said the report file is
   required even where the host advises returning findings as text, a
-  targeted fix for the two seats whose misses persisted
-  (`docs/backlog/review-seat-report-write.md`); a verifier skipped its
+  targeted fix for the two seats whose misses persisted; a verifier skipped its
   file under it, and § Report file's framing replaced it
   (§ Why › Report files). Since 2026-11-04 those two
   seats' cards also have the controller name the host's file-writing
@@ -506,6 +519,9 @@ judgment, accepted by the maintainer.)
   next, on the same lane and role on 2026-11-06, ended its run without the
   Write call and wrote on one resume, so the misses have not stopped, and
   no verifier has run since.
+- **The blind verifier on the default role, to stop its report-file
+  misses**: a miss costs one resume or a save and loses nothing, and the
+  maintainer accepted the misses (§ Why › Report files).
 - **Passing a fix wave's findings by reference** (2026-11-05), the raising
   report's path and finding ids in place of the verbatim copy. Over the
   latest 23 re-reviews the findings came to a median of 2,280 characters,
@@ -525,6 +541,7 @@ judgment, accepted by the maintainer.)
 
 ## Changes
 
+- 2026-12-02: the blind verifiers' report-file misses are accepted and no longer counted, their resume or marked save losing nothing; because the fix the count proposed, an absolute report path, was already in place, and the three seats of the read of 2026-11-30 that said they had no usable Write tool never called it. The verifier on the default role is rejected.
 - 2026-12-02: the deny list seen in force is recorded: the generated branch-reviewer and re-reviewer launched with it on Claude Code 2.1.334, the agent list showing their tools without the four artifact tools; whether the host refuses such a call stays untested. No position changes.
 - 2026-12-01: the outcome of the read of 2026-11-30 for the report-file exception is recorded: seats naming the clash fell from 18 of 275 to 10 of 255, most of the ten saying they followed the exception, and none skipped the file for the host's rule. No position changes.
 - 2026-11-26: § Report file frames the file as the exception to a host rule against report files, the controller requiring it as it outlives the controller's context, in place of the reason that the controller reads the file and not the reply; § Report file required retired; a composed seat is given the exception with the reason; the host map calls the host's note a bar, not advice. Because the clash reports went on under the reason, a verifier skipped its file under § Report file required citing the host's "Do NOT", and the host's note, quoted word for word, is a prohibition.
