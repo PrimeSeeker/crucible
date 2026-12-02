@@ -399,7 +399,7 @@ they had no write tool, which their recorded tool lists contradict. One
 controller recorded a verifier report file that was never written, and
 nothing later noticed. (Basis: measured.)
 
-On 2026-12-02 the maintainer accepted the misses of both reads, closing
+On 2026-12-02 the maintainer accepted the blind verifiers' misses, closing
 the item that counted them. The fix it proposed, the report path given
 absolute in the card, was already in place: a blind verifier's report
 path is the workspace's absolute path with the file beneath it. Of the
