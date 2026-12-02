@@ -26,7 +26,7 @@ to install it: `README.md`; the layout: `docs/dual-runtime.md`.
   open items, the work a feature or an umbrella leaves open. Copy the
   shape of an existing item: title, observation, follow-up, and a link to
   the GitHub issue where one exists. An item states the current state,
-  not a progress log. An item is a record, not a ruling: only what it
+  not a progress log. An item is a record, not a ruling: only a ruling it
   quotes from the maintainer is settled. A resolved item is deleted; a
   partly resolved one keeps only what remains open. An open item joins
   the item it belongs to, or takes a file of its own; before committing

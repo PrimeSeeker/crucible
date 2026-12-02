@@ -15,18 +15,19 @@ answers a question is context gathering, not implementation, and is
 never committed (`crucible:brainstorming § Context gathering (before
 any question)`).
 
-**A document from outside is its input.** A requirements document, an
+**An incoming document is its input.** A requirements document, an
 issue, an open item or a plan crucible did not write goes to
 brainstorming, which keeps what its making settled (requirements the
 operator or requester approved as its content, design its route
 reviewed) until evidence overturns it, takes what it only records as
-evidence, a purpose it assumes counting as unstated, and asks only about
-the rest; the result gets its route's review (`crucible:brainstorming § Context gathering (before any
-question)`). `crucible:writing-plans` takes only a spec that has closed
-its campaign, with any foreign plan kept beside it, and no route runs a foreign plan as written.
+evidence, a purpose it states or assumes counting as unstated, and asks
+only about the rest; the result gets its route's review
+(`crucible:brainstorming § Context gathering (before any question)`).
+`crucible:writing-plans` takes only a spec that has closed its campaign, with any foreign plan kept beside it, and no route runs a foreign plan as written.
 
 **Questions** come one per message: a purpose neither the request nor
-the context gathered states is asked first, open-ended; after it, multiple choice where it
+the context gathered states is asked first, open-ended, an open item's
+purpose counting as unstated; after it, multiple choice where it
 fits and open-ended otherwise (`crucible:brainstorming § The dialogue`).
 
 **No visual companion.** Upstream's is not carried; a lighter form is
