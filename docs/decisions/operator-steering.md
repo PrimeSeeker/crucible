@@ -394,8 +394,7 @@ offer had lapsed. The reread was the controller's proposal, over
 accepting the loss and saying so, which the maintainer accepted; the
 clause leaves the router's Process notes paragraph and its reference as
 they are, since the maintainer has not ruled on their unused parts.
-(Basis: judgment, accepted by the maintainer, for the reread; the
-maintainer's preference, for leaving the process-notes text alone.)
+(Basis: judgment, accepted by the maintainer.)
 
 ## Rejected
 
