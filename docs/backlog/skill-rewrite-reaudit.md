@@ -97,6 +97,12 @@
   - Three defects of one feature that the passes before them had missed
     were found by the controller's own runs on real data, which no
     reviewer may make, two of them at a process boundary the tests mock.
+  - Process notes outlived their workspace in ways the rule does not
+    provide for: the notes of four workspaces, and of one of crucible's
+    own lanes, were copied outside them, and an item one controller gave
+    the operator after its landing never reached the notes
+    (`docs/decisions/operator-steering.md` § Process notes, which records
+    no store beyond the workspace).
   - Seats' recurring tool frictions (a scratch script's import path,
     shell heredocs, duplicate waiters on one test run, a search tool
     finding nothing in the ignored workspace) mostly never reached a
