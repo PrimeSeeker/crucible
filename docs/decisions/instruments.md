@@ -182,8 +182,10 @@ it and leaves every other tool. It reaches only the generated agents:
 template-path and controller-composed seats keep the tools
 (`docs/backlog/seat-artifact-tools.md`). An agent whose deny list names
 tools absent from the session still launches (Claude Code 2.1.330, a
-project agent); whether the host honours the list for a plugin's agents is
-unverified until a session after an install update. The list adds a
+project agent). On 2026-12-02 (Claude Code 2.1.334) the generated
+branch-reviewer and re-reviewer launched with the list, the session's
+agent list showing each instrument's tools as all but the four artifact
+tools; whether the host refuses such a call from one was not tested. The list adds a
 difference between hosts only in the Claude Code agent files, which Codex
 does not read; no skill text changes. An agent's proposal, which the
 maintainer accepted, noting the divergence. (Basis: measured, for the
@@ -523,6 +525,7 @@ judgment, accepted by the maintainer.)
 
 ## Changes
 
+- 2026-12-02: the deny list seen in force is recorded: the generated branch-reviewer and re-reviewer launched with it on Claude Code 2.1.334, the agent list showing their tools without the four artifact tools; whether the host refuses such a call stays untested. No position changes.
 - 2026-12-01: the outcome of the read of 2026-11-30 for the report-file exception is recorded: seats naming the clash fell from 18 of 275 to 10 of 255, most of the ten saying they followed the exception, and none skipped the file for the host's rule. No position changes.
 - 2026-11-26: § Report file frames the file as the exception to a host rule against report files, the controller requiring it as it outlives the controller's context, in place of the reason that the controller reads the file and not the reply; § Report file required retired; a composed seat is given the exception with the reason; the host map calls the host's note a bar, not advice. Because the clash reports went on under the reason, a verifier skipped its file under § Report file required citing the host's "Do NOT", and the host's note, quoted word for word, is a prohibition.
 - 2026-11-24: the branch reviewer takes § The goal check, and its report's `### Goal Check` section, only where its card's `lane` selector is `very-small`, since off that lane it no longer runs the goal check (`docs/decisions/evidence-and-findings.md`).
