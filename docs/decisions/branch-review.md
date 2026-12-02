@@ -16,7 +16,7 @@
 
 **Rulings in execution.** A premise ruling the operator gives during the task loop lands as a plan change at the next task boundary; one given at the branch review or its close readout opens a branch-review wave, counted against the cap, and SDD's Finish restarts after it. Work the operator's close-readout answer asks for opens a wave the same way where the spec and plan already require it or the readout listed it; other work is new scope, a feature of its own (`skills/redteaming/references/premise-asks.md` § Premise findings; `crucible:subagent-driven-development § Plan changes mid-execution`; `crucible:requesting-code-review § The branch-review loop`).
 
-**Minors.** A minor rides a wave something else opened, and never opens one by itself. A minor that rode no wave becomes a ledger line listed for the operator in the close readout, with no ruling per minor, never chased by the controller. One exception: once the review has ended, the controller may itself correct a statement that a pass's MINOR found false or misattributed in a decision record or an open item that binds no work, with no wave and no further pass, once the tests and checks that read that document pass on it, the close readout naming each correction (`skills/requesting-code-review/SKILL.md` § The branch-review loop; `skills/subagent-driven-development/references/finish.md`).
+**Minors.** A minor rides a wave something else opened, and never opens one by itself. A minor that rode no wave becomes a ledger line listed for the operator in the close readout, with no ruling per minor, never chased by the controller. One exception: once the review has ended, the controller may itself correct a statement that a pass's MINOR found false or misattributed in a document that instructs no agent (a decision record or documentation that binds no work, or an open item no feature has yet taken as its incoming document), applying only what the finding states, with no wave and no further pass, once the tests and checks that read that document pass on it, the close readout naming each correction (`skills/requesting-code-review/SKILL.md` § The branch-review loop; `skills/subagent-driven-development/references/finish.md`).
 
 **The cleanup wave.** Once the review has ended with no BLOCKER or MAJOR open and a wave remains under the cap, the controller may open one cleanup wave per branch of the minors, and of the leads the reviewer ruled CONFIRMED or RECOMMENDED, that it judges worth fixing, a wave of improvements alone included; it takes none whose fix only rewords or reformats one of the project's own working documents and leaves what it states unchanged. It runs as any wave, counted against the cap (`crucible:requesting-code-review § The branch-review loop`), and the close readout says why each minor and lead it left was left (`skills/subagent-driven-development/references/finish.md`).
 
@@ -224,7 +224,7 @@ meanwhile.
 Since 2026-11-23 the controller may make such a correction itself once the
 review has ended. It is no wave, so the two rejections of a lighter pass
 after a wave stand (§ An iterative loop with a floor and a cap; § A wave
-that changes no rule): it reaches only a
+that changes no rule): it then reached only a
 decision record or an open item that binds no work, and it applies what a
 reviewer's finding states. This repository's records state positions and
 bind nothing; a project whose records bind work keeps them out of the
@@ -251,10 +251,32 @@ called a follow-up's only brief, and one more added a measuring method
 to an open item, which the reader judged to instruct later work. No
 later pass read a correction except
 in one feature, where it raised nothing on them. The maintainer agreed in principle to widening the rule, "OK with
-widening, I guess"; nothing is built
-(`docs/backlog/record-corrections-wider.md`). (Basis: measured, whether
+widening, I guess". (Basis: measured, whether
 a document binds work a reader's judgment; the maintainer's words,
 quoted.)
+
+Since 2026-12-02 the rule reaches any document that instructs no agent:
+a committed decision record or documentation that binds no work, or an
+open item in the project's home that no feature has yet taken as its
+incoming document. Four of the five corrections beyond the old letter
+had reached reference documents, which state positions as records do. A
+document that an instruction file or skill points agents to as rules
+instructs them and stays out, as text that instructs agents takes a wave
+and its review; so do a feature folder's files, which bind their
+feature. For an open item, "binds no work" was a judgment that had
+failed once; whether a feature has taken the item is a fact the
+controller can check. Before that, a correction is no less reviewed than
+Finish's own writing of the item, and the feature that takes the item
+reviews it as input, as the brainstorm in the incident did; after it, a
+change goes through that feature. A correction applies what the finding
+states and adds nothing, since an addition is new text nobody reviews;
+a readout stays out, being neither a decision record nor documentation
+but the record of what the operator was sent. The alternatives put were documents a project lists by name or no
+wider reach, and for open items excluding them entirely or keeping the
+judgment. (Basis: measured, for the overreaches; judgment, the
+controller's proposal, which the maintainer approved over those
+alternatives; the controller's calls, for documents pointed to as rules
+and for a feature folder's files.)
 
 Since 2026-12-02 a correction lands only once the tests and checks that
 read its document pass on it; one that cannot be made to pass stays a
@@ -464,6 +486,7 @@ accepted by the maintainer.)
 
 ## Changes
 
+- 2026-12-02: record corrections reach any document that instructs no agent, a decision record or documentation that binds no work or an open item no feature has yet taken as its incoming document, and add nothing beyond the finding; because half the corrections of the read of 2026-11-30 went beyond the old letter, four to reference documents, and "binds no work" had failed once as a judgment on an open item.
 - 2026-12-02: a record correction lands only once the tests and checks that read its document pass on it, one that cannot be made to pass staying a deferred minor; because a correction committed with no check run broke the suite, caught only at Finish at the cost of a wave.
 - 2026-12-01: the outcomes of the read of 2026-11-30 are recorded: 38 full-scope passes, 1 of 24 later ones raising a MAJOR present at the first pass, and passes on the largest branch reading part of its diff; record corrections, half beyond the rule's letter and one reaching a document that binds work, with the maintainer's agreement in principle to widening, not built; the condition reopening the ledger's questions met, unruled; and two hand-resolved conflicts landing unread, before Finish brought a moved base in first. No position changes.
 - 2026-11-24: off the very-small lane the branch reviewer no longer runs the goal check (`docs/decisions/evidence-and-findings.md`); a marked task's concerns reach it as leads (`docs/decisions/task-loop.md`); its read scoping no longer excludes the ledger's `## Questions`, because a seat told to read a file reads all of it, three reviewers having read the section with no effect on record, accepted as tentative until a read finds passes re-raising earlier passes' questions; and a conflict the controller resolves by hand, in a rebase or at the merge, takes a full-scope pass on the result before landing, because one landing carried six hand-merged rebase conflicts no reviewer read.

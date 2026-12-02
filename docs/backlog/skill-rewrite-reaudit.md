@@ -36,8 +36,6 @@
     further, maybe I should eventually"; and, asked whether that was a
     ruling: "For now I'm unsure if "unused" in notes means in principle
     or incidentally". No ruling.
-  - Record corrections: widening them is agreed in principle and has an
-    item of its own (`record-corrections-wider.md`).
   - The calibrations (below).
 - Neither read reached:
   - The routes on prose-only branches. Two such features of similar size
