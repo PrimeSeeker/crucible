@@ -30,7 +30,8 @@ Every dispatch names its model.
 **The seats.** The implementer runs on the default role, and a clearly
 bounded task may drop to the bounded role. The task reviewer runs on the
 default role, every task it reviews; re-reviewers run on the bounded role or
-better. The adjudicator, the
+better, and on the very-small lane on the default role
+(`docs/decisions/routes.md` § The very-small lane). The adjudicator, the
 redteam panel seats and passes, and the branch reviewer run on the
 default role, never lowered to save cost; the blind verifier runs on the
 bounded role, never lower; the snapshot-blessing agent runs on the
@@ -467,6 +468,7 @@ operator's config key.
 
 ## Changes
 
+- 2026-12-02: the very-small lane's re-reviewer runs on the default role, its reasons recorded in `docs/decisions/routes.md`; because on the lane it checks the controller's own fix.
 - 2026-12-01: the outcome of the read of 2026-11-30 for fresh looks is recorded: 9 ran, three re-shaping a design, and controllers' notes found them late after their sign in five features. No position changes.
 - 2026-11-27: Codex's roles stay for now on the models read on codex-cli 0.164.0, an exception to the floor now that Codex labels two of them previous generation; because the maintainer deems the line that replaced them inadequate for a review-driven loop on the first reports, pending further evidence, and a seat started from Claude Code takes the default role's model.
 - 2026-11-24: fresh looks firing at a passage's third patch, a round after the router's sign of a second, stay a matter of the router's signs, not a trigger, its reason recorded; no position changes.

@@ -58,6 +58,10 @@ every seat to read them all, standard the rest. File, line and task counts are n
   (`skills/requesting-code-review/very-small-lane-review.md`),
   and rules on a dispatched implementer's concerns, questions and
   proposals, which the controller transcribes to the ledger as leads.
+  The scoped re-reviews of its fix waves, which the controller applies
+  itself, run on the default role and check the fix itself, not only
+  the controller's report of it
+  (`skills/subagent-driven-development/re-review-prompt.slots.md`).
   Its NEEDS_CONTEXT or BLOCKED takes the task loop's handling of context
   and reasoning, stated in the lane's own text, and a change too big for
   one implementer takes the upgrade hatch's ask to move to the standard
@@ -521,6 +525,29 @@ the standard route, and no reviewer raised the shape. (Basis: measured,
 by one reader, the departures and the outgrowing that reader's
 judgment.)
 
+Since 2026-12-02 the lane's scoped re-reviewer runs on the default role,
+runs the covering tests the fix report names and reads the files the
+changed lines name or call. The controller applies each wave's fixes and
+writes the fix report, so a re-reviewer taking the report's quoted runs
+and reading only the diff checks the author's account of the author's
+own fix. In one lane run on crucible itself, every wave fixing prose,
+the wave-1 re-reviewer, on the bounded role, passed its wave after two
+tool calls, and the next full-scope pass found a new defect in that
+wave's fix. The re-reviewers of the next two waves and of a fourth the
+operator opened past the cap ran on the default role, told by the
+controller to check the changed text against what it describes and to
+run the covering tests, and each found a defect in the controller's fix
+that the controller had missed. A prose fix's covering tests are
+structural, so those catches came from reading. A defect a re-review
+lets through costs a full-scope pass and a wave, more than a
+default-role re-review. Dropping the lane's re-review for the full-scope
+pass alone was the other option, and a second run could have told the
+role from the instructions and from chance; the maintainer chose the
+default role and the tests on the agent's recommendation, and the
+reading past the template's read scope on its further one. The role and
+the reading are not told apart. (Basis: a single incident; judgment,
+accepted by the maintainer.)
+
 ### The waiver
 
 A trivial change is a typo, a comment or wording the operator dictated;
@@ -568,6 +595,7 @@ small preset or the waiver for its work.
 
 ## Changes
 
+- 2026-12-02: the very-small lane's scoped re-reviewer runs on the default role, runs the covering tests the fix report names and reads the files the changed lines name or call, on the agent's recommendation the maintainer accepted; because on the lane the fix report is the controller's account of its own fix, and in one run a bounded-role re-reviewer taking it as given missed a defect while default-role ones told to check found one in each later wave.
 - 2026-12-02: the rest of SDD holds on the very-small lane unless the lane's reference says otherwise, and the skill's opening no longer says it applies only where the lane's section says so; because the lane's reference and `crucible:subagent-driven-development` § The very-small lane already took that default, the reference being written as a list of exceptions, and the narrow reading would drop every rule the reference does not repeat.
 - 2026-12-01: the outcomes of the read of 2026-11-30 are recorded: the lane's share and its branch-review findings; lane notes written without being shown departing from the approved design in 3 of 12, each disclosed, none called a mismatch by a goal check; no exclusion of something asked for found; a controller editing a committed note's Intent alone; and one lane outgrowing itself, unraised. No position changes.
 - 2026-11-24: the very-small lane gets no check for a change outgrowing it, its reasons recorded, no position changing: the boundary is judgment, and in the re-audit's two sightings the signals that mattered belonged to other mechanisms, a fresh look's sign and a test that ran before any review. The origin question's answer notes that the branch reviewer checks the goal on this lane alone (`docs/decisions/evidence-and-findings.md`).

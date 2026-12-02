@@ -17,10 +17,10 @@
 ## Selectors
 
 - lane: very-small | off
-  - very-small: the lane passage under Requirements; every re-review on that lane
+  - very-small: the lane passages under Requirements and Tests; every re-review on that lane
   - off: none; every other re-review
 
 ## Dispatch
 
 - Description: `Re-review Task <N> fix wave <W>` or `Re-review branch wave <n>`.
-- Model: the bounded role or better, even for a small fix diff.
+- Model: the bounded role or better, even for a small fix diff; on the very-small lane, the default role.

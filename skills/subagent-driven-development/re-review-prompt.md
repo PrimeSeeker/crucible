@@ -102,6 +102,9 @@ Formatting no repository tool enforces (wrap width, line length, whitespace) is 
 ## Tests
 
 Verify every claim in the fix report against the diff; for each finding it answers fixed, also confirm it names the covering tests with their command and output, and the defect pattern's sibling instances in the diff the findings were raised against, or states there were none.
+[[when lane = very-small]]
+On this lane the fix report is your controller's account of its own fix: for each finding it answers fixed, run the covering tests it names, within § Suite bound, instead of taking its quoted runs, and read the files the changed lines name or call, past § Read Scoping, to check the fix holds against them.
+[[end]]
 
 ## Review evidence
 
