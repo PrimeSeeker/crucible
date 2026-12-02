@@ -82,7 +82,9 @@ The purpose question went open-ended on 2026-12-02, at the v7.0.2 review
 v7.0.2 brainstorming asks first for the reason behind a request, with no
 example answers, and its release notes report from its own blind-graded
 evals that the reason came out before any approach in 33 of 33
-conversations, against 19 of 33 with v6.4.2's brainstorming. In
+conversations, against 28 of 33 with v7.0.1's brainstorming and 19 of 33
+with v6.4.2's, each a comparison of the whole skill, not of this question
+alone. In
 crucible's runs on 0.38 (the transcript read of 2026-11-30), the two
 dialogue questions asking what drove the work were both menus, and in
 neither did the operator answer from the options: they gave the actual
@@ -137,6 +139,7 @@ ask for a foreign plan to run as written, or set how questions are asked.
 
 ## Changes
 
+- 2026-12-02: the purpose question's external basis adds v7.0.1's 28 of 33 and says each figure compares whole skills, so the basis does not read stronger than it is (branch review).
 - 2026-12-02: the rejected rule against multiple-choice questions is the general one, since the purpose question is now the exception, resting on evidence rather than preference (branch review).
 - 2026-12-02: a purpose the request leaves unstated is asked first, open-ended (v7.0.2 review): upstream's evals, and the two purpose questions of the 0.38 runs, both menus, answered outside their options.
 - 2026-11-04: the postponement's reasons say whose each is, and what was searched, since only scope growth was the maintainer's.
