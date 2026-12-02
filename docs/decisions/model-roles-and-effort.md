@@ -133,9 +133,9 @@ default role's model
 alternate's model, of the line before 6.1, stays too: the new line's
 other model was not run, and in the maintainer's words "the alternate is
 dormant for now, as it isn't invoked from CC", a seat started from Claude
-Code taking the default role alone. The host map's own text is unchanged, so its sentence that every model it
-names qualifies no longer holds by Codex's labels
-(`docs/backlog/codex-host-unmaintained.md`). The further evidence would
+Code taking the default role alone. Since 2026-12-02 the host map's
+sentence that every model it names qualifies states the exception. The
+further evidence would
 be a review seat run on both lines
 (`docs/backlog/codex-seat-model-trial.md`); what crucible does when Codex
 retires the two models is open. (Basis: measured; external, for the

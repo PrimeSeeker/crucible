@@ -24,4 +24,4 @@ Read on codex-cli 0.164.0.
 - **Bounded** — `gpt-6.1-terra`.
 - **Alternate** — `gpt-6-astra`.
 
-Never a weak, fast or mini tier, Luna-class included, nor a model this host lists as previous, older or legacy (on 0.164.0, `gpt-6-sol` and the 5.x models). Every model named here qualifies.
+Never a weak, fast or mini tier, Luna-class included, nor a model this host lists as previous, older or legacy (on 0.164.0, `gpt-6-sol` and the 5.x models). Every model named here qualifies but for one standing exception: on 0.172.0 this host lists the default's and the alternate's as previous, and both stay.

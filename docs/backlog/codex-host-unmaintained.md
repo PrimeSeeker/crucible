@@ -14,9 +14,9 @@
   under. The seat on another host needs part of this whatever is decided:
   it reads the same templates, and takes its model from the Codex host
   map.
-- The Codex host map says every model it names meets the floor. By
-  Codex's labels on codex-cli 0.172.0 two of the three no longer do, and
-  they are kept (`docs/decisions/model-roles-and-effort.md`).
+- By Codex's labels on codex-cli 0.172.0 two of the three models the
+  Codex host map names are previous generation; they stay as a standing
+  exception the host map states (`docs/decisions/model-roles-and-effort.md`).
 - Two items wait on a Codex-hosted run, which nothing now schedules:
   `docs/backlog/codex-template-path-live-run.md` and
   `docs/backlog/codex-wait-cadence.md`.
@@ -28,4 +28,4 @@ host map's default-role model or a newer line passes the design-gate check
 (`docs/codex.md` § Status), whichever comes first. Removing keeps what the
 seat on another host needs and closes the two waiting items; reviving
 starts from that check on the line current then. Either way the host
-map's floor sentence is corrected or goes.
+map's exception is resolved or goes.
