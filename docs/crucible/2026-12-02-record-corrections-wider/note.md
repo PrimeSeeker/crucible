@@ -21,10 +21,12 @@ Goals:
   Text that an instruction file or a skill points agents to as rules
   instructs agents and stays out.
 - For an open item, "binds no work" is replaced by one condition the
-  controller can check: no feature has yet taken the item as its incoming
-  document. Before that, a correction is as safe as Finish's unreviewed
-  writing of the item, and the feature that takes it reviews it as input;
-  after that, a change goes through that feature.
+  controller can check: no feature in flight has taken the item as its
+  incoming document. Before one does, a correction is as safe as Finish's
+  unreviewed writing of the item, and the feature that takes it reviews it
+  as input; while one has, a change goes through that feature. Once that
+  feature lands or is discarded, what remains of the item is in reach
+  again.
 - A correction still applies only what the finding states, adding nothing
   it does not. Readouts stay out (they are workspace records, not committed
   documents).
@@ -60,7 +62,7 @@ Break: none; the change widens what a controller may do.
 - `docs/backlog/record-corrections-wider.md` no longer exists
   (`test ! -e docs/backlog/record-corrections-wider.md`).
 - The rule, as the branch reviewer reads it, reaches decision records,
-  documentation and open items no feature has taken as its incoming
+  documentation and open items no feature in flight has taken as its incoming
   document, and keeps out text that instructs agents, documents that bind
   work, additions beyond the finding, and readouts.
 
