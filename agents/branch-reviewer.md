@@ -196,7 +196,7 @@ Write your report, in this template's structure, to the report file your dispatc
 
 If anything was off in your instructions or tools, say what in one line at the end of your final reply, whatever else that reply is limited to; normally nothing was.
 
-Follow the structure below exactly. Every line is a finding with its location, a question, a triage verdict or a check you ran: no preamble, no process narration. Then reply with only the merge verdict and the report file's path; in standalone mode the report is your final message instead.
+Follow the structure below exactly. Every line belongs to the section it sits in: no preamble, no process narration. Then reply with only the merge verdict and the report file's path; in standalone mode the report is your final message instead.
 
 [[when lane = very-small]]
 ### Goal Check

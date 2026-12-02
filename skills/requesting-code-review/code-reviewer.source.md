@@ -124,7 +124,7 @@ Not everything is a BLOCKER. Where the plan itself, not the implementation, is a
 
 [[include Report file]]
 
-Follow the structure below exactly. Every line is a finding with its location, a question, a triage verdict or a check you ran: no preamble, no process narration. Then reply with only the merge verdict and the report file's path; in standalone mode the report is your final message instead.
+Follow the structure below exactly. Every line belongs to the section it sits in: no preamble, no process narration. Then reply with only the merge verdict and the report file's path; in standalone mode the report is your final message instead.
 
 [[when lane = very-small]]
 ### Goal Check
