@@ -378,8 +378,9 @@ was highlighted (various flavours of oops, which are on priors
 unfruitful to fight), I wasn't inclined to look further, maybe I should
 eventually", and, asked whether that ruled on cutting the unused parts:
 "For now I'm unsure if "unused" in notes means in principle or
-incidentally". So nothing is ruled
-(`docs/backlog/skill-rewrite-reaudit.md`). (Basis: measured, by one
+incidentally". So nothing is ruled; on 2026-12-02 the maintainer gave the
+question an item of its own, to look at the notes further
+(`docs/backlog/process-notes-unused-parts.md`). (Basis: measured, by one
 reader, the classes and what reached the notes that reader's judgment;
 the maintainer's words, quoted.)
 

@@ -13,7 +13,7 @@
     belong to the reviewer; about 35 words.
   - The parts of the process-notes rule that the read of 2026-11-30 found
     unused wait on the maintainer's ruling
-    (`docs/backlog/skill-rewrite-reaudit.md`).
+    (`docs/backlog/process-notes-unused-parts.md`).
 - The rationalization table of `crucible:finishing-a-development-branch`
   is no candidate: its rows are the destructive-action guards the
   compaction of 2026-11-03 kept

@@ -9,34 +9,12 @@
   and limits are in `docs/decisions/fix-verification-and-merge.md`
   § Blind verification: one project, one operator, one reader a question,
   and classifications that are a reader's judgment.
-- The second read reopens questions the maintainer has not ruled on:
-  - The full-scope pass after every wave (`docs/decisions/branch-review.md`
-    § An iterative loop with a floor and a cap): 1 of 24 later passes
-    raised a MAJOR, one the first pass had missed; controllers flagged a
-    full pass or round after a small change as costly 5 times, the
-    operator once skipping the pass after a wave past the cap; and on the
-    largest branch the third to sixth passes read part of the diff and
-    relied on earlier passes for the rest.
-  - The terminal pass's wait (`docs/decisions/spec-campaign.md` § Stop
-    rule and cap): held in 6 of 10 campaigns, 31 hours in all, mostly
-    with the operator absent; two of its six answers changed
-    nothing in the artifact.
-  - The ledger's questions (`docs/decisions/branch-review.md` § The
-    ledger's questions): the condition reopening the exclusion's removal
-    was met, later passes restating earlier passes' questions in 4
-    features; the two that said so restated questions still open, and
-    carried them to a disposition.
-  - Process notes (`docs/decisions/operator-steering.md` § Process notes):
-    the offer of the full list was taken none of the 19 times made, the
-    reference behind it was never read, so no draft issue was offered,
-    and most seats' remarks never reached the notes. The controller
-    recommended cutting the unused parts; the maintainer: "On process
-    notes, given what was highlighted (various flavours of oops, which
-    are on priors unfruitful to fight), I wasn't inclined to look
-    further, maybe I should eventually"; and, asked whether that was a
-    ruling: "For now I'm unsure if "unused" in notes means in principle
-    or incidentally". No ruling.
-  - The calibrations (below).
+- Of the questions the second read reopened, the calibrations (below)
+  wait on the maintainer's ruling. The full-scope pass after every wave,
+  the terminal pass's wait and the ledger's questions were ruled on
+  2026-12-02 (`docs/decisions/branch-review.md`,
+  `docs/decisions/spec-campaign.md`); process notes have an item of their
+  own (`docs/backlog/process-notes-unused-parts.md`).
 - Neither read reached:
   - The routes on prose-only branches. Two such features of similar size
     were built back to back on crucible itself: the folded route took 27
@@ -71,47 +49,6 @@
     and whether their loss reached a later stage was not read.
   - Whether a stop was overturned after code
     (`campaign-early-stop-investigation.md`).
-- The second read saw these, and nobody has ruled on them:
-  - Controllers ruled alone on a committed lane note's binding text four
-    times, and one edited the Intent after the handoff to execution
-    (`docs/decisions/routes.md` § The very-small lane).
-  - Controllers read answers as covering more than they said: engagement
-    with a side question as a design's approval, and "Your call here",
-    given on three decisions, as a go-ahead for a landing, which the
-    controller then made; and in three sessions the confirmation that an
-    umbrella's next child is not in flight elsewhere, which a skill
-    prescribes asking for, was stated instead of asked.
-  - The same `CONCLUSION-CHANGING` stop correction was met two ways, one
-    controller running the further round without the decision ask the
-    correction is (`docs/decisions/terminal-pass.md` § What the pass
-    reports).
-  - A rulings list that re-shaped a major mechanism passed its verifier,
-    which checks landing; only the terminal pass saw the re-shape.
-  - Recorded readouts were fuller than what the operator received in 5
-    of 68, three of them never sent, and a second read passed a close
-    lacking an ask the operator was sent
-    (`docs/decisions/fix-verification-and-merge.md` § Readouts and the
-    trace).
-  - Three defects of one feature that the passes before them had missed
-    were found by the controller's own runs on real data, which no
-    reviewer may make, two of them at a process boundary the tests mock.
-  - Process notes outlived their workspace in ways the rule does not
-    provide for: the notes of four workspaces, and of one of crucible's
-    own lanes, were copied outside them, and an item one controller gave
-    the operator after its landing never reached the notes
-    (`docs/decisions/operator-steering.md` § Process notes, which records
-    no store beyond the workspace).
-  - Notes written during finishing itself still go unread where its
-    worktree removal takes the workspace, on a local merge or a confirmed
-    discard: the reread SDD's Finish makes since 2026-12-02 comes before
-    finishing (`skills/subagent-driven-development/references/finish.md`,
-    step 6). On a local merge that reread's own line reaches the operator
-    with no wait before the worktree goes, so its offer of the rest of the
-    notes lapses in the same turn.
-  - Seats' recurring tool frictions (a scratch script's import path,
-    shell heredocs, duplicate waiters on one test run, a search tool
-    finding nothing in the ignored workspace) mostly never reached a
-    note.
 - Crucible's calibrations (four or five seats in a large new spec's first
   round, the cap of four rounds, plan sizes) come from one project, and
   were meant to be re-derived before reuse elsewhere; the README says where
@@ -132,8 +69,8 @@
 
 ## Follow-up
 
-- Each reopened question waits on the maintainer's ruling; record each
-  ruling in the record that holds the question.
+- The calibrations wait on the maintainer's ruling; record it in the
+  record that holds each.
 - Once runs reach what these did not, read them for those threads. Count
   seats from the transcripts themselves; take a seat's reply from the
   host's hand-back call, not the seat file's last message, and an
