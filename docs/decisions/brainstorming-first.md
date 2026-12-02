@@ -77,10 +77,11 @@ assumed was required; asked, the maintainer did not hold it as a
 requirement. The maintainer reported the pattern had fired many times
 before, in this repository and in a code project's runs, first caught
 then. In a micro-test, five fresh agents given the earlier line took the
-item's framing as the goal and four recommended restoring the
-guarantee, while five given the present line asked the purpose first;
-three given the present line and the same item quoting a ruling held the
-ruling settled and asked no purpose question. (Basis: one observed case
+item's framing as the goal and all five recommended restoring the
+guarantee, while five given the present line asked the purpose first, as
+did two given the item rewritten to state its purpose outright; three
+given the present line and the item quoting a ruling held the ruling
+settled and asked no purpose question. (Basis: one observed case
 and the maintainer's report; measured, by the micro-test; judgment,
 accepted by the maintainer.)
 
