@@ -70,6 +70,52 @@ severity now decides whether a fix list takes a finding. (Basis:
 judgment, accepted by the maintainer, for the rule; judgment, an agent's
 call the maintainer has not ruled on: round 0 stakes severities.)
 
+A read of 2026-12-03 took every spec round-0 pre-pass in both re-audits of
+one code project, 36 of them (crucible 0.33.1 and the 0.38 pre-releases;
+standard and folded routes; one to four rounds), and their 118 BLOCKER or
+MAJOR findings, each judged by one of five readers. Had round 0 not run,
+round 1's panel would have met 103 (26 observed, a round-1 seat raising
+the same defect anyway; 77 judged, an upper bound, since round 1 read the
+corrected artifact), a later round or the terminal pass 2 and nobody in
+the campaign 7; 6 were undetermined. Had the whole campaign been skipped:
+the implementer 48, the task reviewer 2, the branch reviewer plausibly 11,
+the plan phase 7, nobody 41 (22 with a cost by the readers' own cost
+column, 19 reasons or attributions no code reads), undetermined 9. Round
+1 met round 0's unverified fixes: three readers found 7 of 17, 9 of 19
+and 10 of 18 later wrong, incomplete or drifted, a fourth named 6 of 28,
+and in one campaign 7 of round 1's 10 MAJORs sat on text round 0 had
+added. The 36 pre-passes took 2.37 million seat output tokens, about 66
+thousand each. The in-campaign verdicts had no second reading; one reader
+re-judging an earlier read's five campaigns (`docs/decisions/routes.md`)
+blind agreed on 13 of 17 after-code verdicts. (Basis: measured, each
+verdict a reader's judgment.)
+
+A replay the same day took four campaigns rich in round-0 findings. Each
+one's round-1 panel on the controller's host (14 seats in all; same
+models; the current seat template; lenses cut back where they carried
+round-0 knowledge; no seat on the other host) read the artifact as it
+stood before round 0, against the code of that date, and two scorers
+compared the reports with round 0's and with the round 1 that ran. Of
+round 0's 31 MAJORs the panels raised 28 as the same defect, 17 at MAJOR
+and 11 at MINOR only, 2 more in part, and missed 1; the 28 drew 62 seat
+mentions, about 2.2 each. BLOCKER and MAJOR findings of round 0's classes
+came to 34 mentions over 19 defects, against 15 over 13 in the round
+that ran; design findings to 20 over 14, against 24 over 16, though the
+round that ran also judged round 0's fixes. Seat output matched the round
+that ran, and the replay raised two factual MAJORs on claims round 0 had
+marked true. (Basis: measured, on one project.)
+
+So panels would meet nearly every round-0 MAJOR, mostly several seats at
+once: the pass saves duplicate work at the merge more than it finds what
+panels miss. That is the maintainer's reading of its purpose: without it,
+round-1 seats would raise the same false factual claims, a correlated
+load to deduplicate that could crowd out their attention to the design.
+Whether it does is untested: at about 2.5 design MAJORs a seat, detecting
+a fall of half needs about 20 seats per arm, a fall of a fifth about 140.
+Round 0 stays as it is, and no such test is scheduled. (Basis: the
+maintainer's preference, for the purpose; judgment, accepted by the
+maintainer on 2026-12-03, for closing the question unchanged.)
+
 ### Panels and lenses
 
 From the transcript study: in a round, the third to fifth seats
@@ -561,6 +607,9 @@ maintainer in its round readouts, for the question kind and the line.)
   replacement confirmed by the maintainer afterwards (§ Why).
 - **A verifier for round 0's fixes**: the next dispatch is a full-scope
   panel (§ Why).
+- **Dropping round 0 for round 1's panel to meet its findings**: the
+  panel would meet nearly all of them, several seats each, the load at
+  the merge the pass exists to take off it (§ Why).
 - **A round-1 seat in place of round 0 where there is no code
   baseline**: two rules where one serves (§ Why).
 - **A mechanical growth gate**, a token counter or a hard cap on
@@ -575,6 +624,7 @@ maintainer in its round readouts, for the question kind and the line.)
 
 ## Changes
 
+- 2026-12-03: what round 0 buys is recorded, from a read of all 36 spec round-0 pre-passes in both re-audits and a replay of round 1 without it: panels would meet nearly every round-0 MAJOR, so the pass saves duplicate work at the merge, and whether that load crowds out design findings is left untested; dropping round 0 joins Rejected. No position changes; the backlog item that held these figures is closed.
 - 2026-12-03: whether any stop of the two reads on real code was overturned after code is recorded: of 31 campaigns that went to code, one borderline overturn after code began, a carried decision a run settled, two undetermined, and three overturns between the close and the code, three of the four resolving a decision the close had left open, and a further round judged unlikely to have caught the after-code overturn. No position changes.
 - 2026-12-02: the seat on another host follows the read-only rule and status check every seat does, its sandbox and approvals left to the operator's Codex config, no longer a forced read-only sandbox; because that sandbox did not hold under a config with the automatic approvals reviewer, and was stricter than the rule, refusing the scratch probes other seats run.
 - 2026-12-02: the terminal pass's wait stays, the question the read of 2026-11-30 reopened closed by the maintainer's ruling; because four of the six answers it waited for changed the artifact, so four passes would otherwise have read text about to change.

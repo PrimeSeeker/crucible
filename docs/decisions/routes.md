@@ -168,7 +168,8 @@ product's output. For 6 the reader could not tell, 3 of them leaning
 silent, and for one the build would have been the same either way. Of the 17 the
 round-0 pre-pass staked, 1 BLOCKER and 16 MAJORs, 12 would have met the
 implementer, 1 the task reviewer and 3, plausibly, the branch reviewer,
-with 1 undetermined (`docs/backlog/pre-pass-on-settled-changes.md`). None
+with 1 undetermined; a blind re-judging and a read of every round 0 since
+are in `docs/decisions/spec-campaign.md`. None
 of the 32 would have overturned something other tasks built on; three meant
 about a task's rework. In those features the 12 branch-review passes raised
 no BLOCKER or MAJOR, and the task reviews 4 MAJORs, all on documents or
