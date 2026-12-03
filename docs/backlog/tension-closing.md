@@ -52,7 +52,7 @@
   recurring classes, whose real fixes the lane's controller had written. A
   fresh implementer on today's dispatch reproduced neither failure, in ten
   samples of ten, and the rule moved no fix toward a rewrite; on one case
-  three of five samples with the rule left open a sibling site that all
+  four of five samples with the rule left open a sibling site that all
   five without it had fixed
   (`docs/decisions/fix-verification-and-merge.md` § Repeat hits).
 

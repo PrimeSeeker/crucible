@@ -354,8 +354,8 @@ without the rule, was built and not run.
   member, refused it.
 - In the second the real fix had corrected one of two sites comparing the
   same values, and the next re-review found the other. All five samples on
-  today's dispatch covered both sites. Two of the five with the rule did;
-  the other three named the second site as a sibling and left it open.
+  today's dispatch covered both sites. One of the five with the rule did;
+  the other four named the second site as a sibling and left it open.
   None of the ten replaced the comparisons with one.
 
 So today's dispatch reproduced neither failure, and the rule moved no fix
@@ -363,8 +363,8 @@ toward a rewrite. The second case's difference is a direction on five
 samples an arm, not a rate, and no reply says the rule's capability clause
 caused it. A blind scorer on the default role scored the replies' code
 from a rubric; the controller ran the first case's probes, read the
-changed functions of every second-case reply and corrected one of the
-scorer's 20 rows. The limits: one project and one lane; samples that ran
+changed functions of every second-case reply and corrected two of the
+scorer's 20 rows, which it had swapped. The limits: one project and one lane; samples that ran
 no test; two findings a sample, not a wave's whole list; and each finding
 came with a remedy, which named the general property in the first case
 and the special case in the second. The real fixes were the lane
