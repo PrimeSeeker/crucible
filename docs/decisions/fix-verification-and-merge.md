@@ -314,50 +314,53 @@ wave-written text, an upper bound that does not show repeats missed.
 ### What a fix adds
 
 No read so far had said what kind of fix wrote the text later rounds found
-fault with. A read of 2026-12-03 took the 39 findings the read of
-2026-11-30 had classed as introduced by a fix wave (§ Small fix lists) and
-traced each to the fix-list item that wrote the passage it hit: 32 distinct
-items. Two readers worked apart from one brief, one on the default role and
-one on the alternate.
+fault with. A read of 2026-12-03 took the 39 findings the read of 2026-11-30
+had classed as introduced by a fix wave (§ Small fix lists) and traced each
+to the fix-list item that wrote the passage it hit: 32 distinct items. Two
+readers worked apart from one brief, one on the default role and one on the
+alternate.
 
-The reader on the alternate role classed every item of those campaigns' fix
-lists, 249. A later round staked a BLOCKER or MAJOR on the text of 15 of
-the 37 items that added a mechanism, 11 of the 127 that patched an existing
-rule, 5 of the 46 that rewrote a passage, 1 of the 11 removals and none of
-the 27 with no design content; no item naming a single site drew one, of
-47. The other reader, on every third item, found the same direction:
-adding a mechanism was 11 of the 32 introducing items against 18 of the 76
-sampled items with design content, a patch 15 against 37, a rewrite 6
-against 19. The readers gave the introducing item the same class for 24 of
-the 39 findings, and agreed for 37 on whether the text hit was a patch.
-Most of the rest turns on a fix that replaced one mechanism with another,
-behind 10 findings, which the brief's classes did not place; counted as
-rewrites, the count over all 249 becomes 9 of 30 for an added mechanism, 11
-of 53 for a rewrite and 11 of 127 for a patch.
+The reader on the alternate role classed every item those campaigns' fix
+lists applied from round 1 on, each campaign's last list aside, 249. A later
+round staked a BLOCKER or MAJOR on the text of 15 of the 37 items that added
+a mechanism, 11 of the 127 that patched an existing rule, 5 of the 46 that
+rewrote a passage, 1 of the 11 removals and none of the 27 with no design
+content; no item naming a single site drew one, of 47. The other reader, on
+every third item, found the same direction: adding a mechanism was 11 of the
+32 introducing items against 18 of the 76 sampled items with design content,
+a patch 15 against 37, a rewrite 6 against 19. The readers gave the
+introducing item the same class for 24 of the 39 findings, and agreed for 34
+on whether it was a patch, for 37 where the second class is that of the text
+hit and not of the whole item. Six of the 15 they classed apart turn on a
+fix that replaced one mechanism with another, a shape the brief's classes
+did not place and the reader on the alternate role found behind 10 findings;
+counted as rewrites, the count over the 249 becomes 9 of 30 for an added
+mechanism, 11 of 53 for a rewrite and 11 of 127 for a patch.
 
-Both readers classed 18 of the 39 later findings as the fix's text
-contradicting or breaking something else in the artifact or the code. A
-further case of the same kind that the fix had left uncovered was 6 by one
-reader and 9 by the other, 3 of them on patched text by each. By the readers'
-judgement the smallest change answering the original finding would
-plausibly have avoided the later one in 11 and 19 of the 39, naming the
-same finding 8 times; a rule covering both cases was available when the fix
-was written, and would have avoided it, in 6 and 9, the same finding twice.
-The introducing item followed a remedy a seat had suggested in 20 and 25 of
-the 39, and the text hit was the controller's own addition or wording in 17
-and 15. Of eight chains of repeated fixes to one passage, the readers put
-three to five as ending on a removal or a rewrite from the passage's
-purpose with nothing above MINOR staked after, two or three on patches in
-the last round, and one or two with the operator. Two campaigns adopted a
-fresh look's re-shape between rounds, and the next round staked two MAJORs
-on each.
+Each reader classed 18 of the 39 later findings, 15 of them the same, as the
+fix's text contradicting or breaking something else in the artifact or the
+code. A further case of the same kind that the fix had left uncovered was 6
+by one reader and 9 by the other, 3 of them on patched text by each. By the
+readers' judgement the smallest change answering the original finding would
+plausibly have avoided the later one in 11 and 19 of the 39, naming the same
+finding 8 times; a rule covering both cases was available when the fix was
+written, and would have avoided it, in 6 and 9, the same finding twice. The
+introducing item followed a remedy a seat had suggested in 20 and 25 of the
+39, and the text hit was the controller's own addition or wording in 17 and
+15. Each reader traced eight chains of repeated fixes to one passage, not
+the same eight, and they put three to five as ending on a removal or a
+rewrite from the passage's purpose with nothing above MINOR staked after,
+two or three on patches in the last round, and one or two with the operator.
+Two campaigns adopted a fresh look's re-shape between rounds, and the next
+round staked two MAJORs on each.
 
-So in those campaigns the defects a fix wave introduced came mostly from
-fixes that built more than their finding needed, an added mechanism above
-all, and seldom from a patch that left the next case uncovered. The read
-covers one code project's 13 campaigns on the release candidates of one
-version, and counts only a BLOCKER or MAJOR of rounds 2 to 4, so what a
-jagged rule costs after its campaign is not in it
+So in those campaigns a fix that added a mechanism drew a later BLOCKER or
+MAJOR more often than a fix of any other shape; by the readers' judgement a
+narrower fix would have avoided most of the later findings each could
+decide, 11 of 18 and 19 of 34; and a patch seldom left the next case
+uncovered. The read covers one code project's 13 campaigns on the release
+candidates of one version, and counts only a BLOCKER or MAJOR of rounds 2 to
+4, so what a jagged rule costs after its campaign is not in it
 (`docs/backlog/tension-closing.md`). An item adding a mechanism usually
 answers a larger finding and writes more text than a patch, and the counts
 do not separate shape from size; items of a late round had fewer rounds to
@@ -377,26 +380,29 @@ the artifact as the panel read it, the merged finding and its findings from
 the seats on this host, and writing the fix-list item and the text it
 changes: five samples for each case and reference, 30 in all. A separate
 seat scored them without knowing which reference a sample had, and the
-controller checked five of its rows against the samples.
+controller checked seven of its rows against the samples.
 
 In the case whose finding carried a rule a seat had suggested, which one
 reader judged the fix to have followed and the other to have generalised,
-all five samples on today's reference and all five with the sentence wrote
-a rule of that kind, the kind the later finding hit. In the two cases whose
+all five samples on today's reference and all five with the sentence wrote a
+rule of that kind, the kind the later finding hit. In the two cases whose
 later finding hit the controller's own addition, no sample wrote that
-addition, under either reference. The changed text was shorter with the
-sentence in one case, a median of 778 words (752 to 966) against 1,105
-(944 to 1,222), and little shorter in the other two, 918 against 988 and
-510 against 562. So no rule
-was written: where today's reference does not show a failure a rule has
-nothing to fix (`crucible:writing-skills` § Micro-test wording first), and
-the sentence did not move the one case that showed it. Each sample saw one
-finding in a clean context, where the three campaigns' controllers wrote 13
-to 15 items in the same wave, so the test does not show how those additions
-arose; it had three cases, one model and five samples to an arm.
-Its prompts and replies hold the project's content and are not committed.
-(Basis: measured, for the test; judgment, the controller's call under a
-condition the maintainer had approved, for writing no rule.)
+addition, under either reference; in one of the two the scorer marked five
+of the ten samples close calls, for a fallback or an order inside the one
+bound that another reader could count as a second rule. The changed text was
+shorter with the sentence in one case, a median of 778 words (752 to 966)
+against 1,105 (944 to 1,222), and little shorter in the other two, 918
+against 988 and 510 against 562. So no rule was written: where today's
+reference does not show a failure a rule has nothing to fix
+(`crucible:writing-skills` § Micro-test wording first), and the sentence did
+not move the one case that showed it. Each sample saw one finding in a clean
+context, where the three campaigns' controllers wrote 13 to 15 items in the
+same wave, so the test does not show how those additions arose; it had three
+cases, one model and five samples to an arm. Its prompts and replies hold
+the project's content and are not committed. (Basis: measured, for the test;
+judgment, an agent's call the maintainer has not ruled on, for writing no
+rule: the maintainer had approved writing none where today's reference did
+not over-build, which held for two of the three cases.)
 
 ### Blind verification
 
@@ -696,16 +702,15 @@ judgment.)
   every finding and invites inflated scope (2026-11-06). (Basis:
   judgment, accepted by the maintainer.)
 - **A bound on what a fix adds, written where the controller authors the
-  fix**: under test today's reference did not reproduce the additions it
-  was to prevent, and the sentence did not move the case that showed one
-  (§ What a fix adds). It returns with a failure a test reproduces, such
+  fix**: under test today's reference did not reproduce, on two of three
+  cases, the additions it was to prevent, and the sentence did not move
+  the third (§ What a fix adds). It returns with a failure a test reproduces, such
   as one from a controller writing a whole fix list. (Basis: measured;
-  judgment, the controller's call under a condition the maintainer had
-  approved.)
+  judgment, an agent's call the maintainer has not ruled on.)
 
 ## Changes
 
-- 2026-12-03: a read of what kind of fix introduced later rounds' findings and a wording test of a bound on what a fix adds are recorded, the bound listed as rejected; because in one code project's campaigns an added mechanism, not a narrow patch, stood behind most such findings, and under test today's reference did not reproduce the additions the bound was to prevent.
+- 2026-12-03: a read of what kind of fix introduced later rounds' findings and a wording test of a bound on what a fix adds are recorded, the bound listed as rejected; because in one code project's campaigns a fix adding a mechanism drew a later finding more often than a fix of any other shape and a patch seldom left the next case uncovered, and under test today's reference did not reproduce the additions the bound was to prevent on two of three cases, the bound changing nothing on the third.
 - 2026-12-03: in the plan phase, a ruling arriving after its round closed waits for the phase's close, whose readout names it, and is made before the handoff as a change after the close; because the late-ruling path covered the spec campaign alone, and the same gap there had made three controllers improvise three procedures.
 - 2026-12-01: the outcomes of the read of 2026-11-30 are recorded, its scope and limits stated once in § Blind verification: 62 verifier runs, 9 changing the artifact; every late ruling in a spec campaign taking the rulings list or needing none, one list passed by its verifier though it re-shaped a mechanism; 68 recorded readouts against the messages delivered, the shortened record once and the reverse five times; and 39 of 48 later-round MAJORs introduced by a fix wave. No position changes.
 - 2026-11-23: the verifier stays, no longer for now, on an agent's recommendation the maintainer accepted; because on 72 runs over 36 features of one code project it repaired unlanded fixes, breakage the wave brought and false claims at little cost, every catch with a full read coming and 60 runs changing nothing. What the same read showed of retired merge conservation, deferred minors and repeat hits is recorded, and changes no position.

@@ -21,13 +21,14 @@
   from 20 branch-review fix files held 29 that added a condition, special
   case or guard, 5 restructures, 4 deletions and 37 other corrections. The
   classification is one reader's.
-- Inside campaigns that is not shown to cost. A read of 2026-12-03 traced
-  the later-round findings a fix wave had introduced to the fixes behind
-  them: a patch seldom left the next case uncovered, and the fixes that
-  most often drew a later BLOCKER or MAJOR were those adding a mechanism. A
-  bound on what a fix adds, written where the controller authors the fix,
-  was then tested and not written: today's reference did not reproduce the
-  additions it was to prevent
+- Inside campaigns a fix that adds a distinction to a rule is not shown to
+  be what costs. A read of 2026-12-03 traced the later-round findings a fix
+  wave had introduced to the fixes behind them: a patch seldom left the next
+  case uncovered, and the fixes that most often drew a later BLOCKER or
+  MAJOR were those adding a mechanism. A bound on what a fix adds, written
+  where the controller authors the fix, was then tested and not written: on
+  two of three cases today's reference did not reproduce the additions it
+  was to prevent, and on the third the bound changed nothing
   (`docs/decisions/fix-verification-and-merge.md` § What a fix adds).
 - Outside campaigns each fix closes the case in front of it, and the next
   read meets a further one:
