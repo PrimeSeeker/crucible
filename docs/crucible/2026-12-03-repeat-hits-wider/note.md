@@ -27,7 +27,7 @@ The premise, and what of it was measured:
   the default role, two cases rebuilt from one of those features) did not
   support writing the rule there: with today's fix dispatch every sample
   avoided the failure the real fix had made, in both cases, and with the rule
-  added three of five samples on one case left open the sibling site that
+  added four of five samples on one case left open the sibling site that
   every sample without it had fixed.
 
 So the lane writes two rules and records a third as tested and not written:
