@@ -532,16 +532,16 @@ back on crucible itself, took 27 seat runs on the folded route and 6 on
 the lane, and none of the lane's three full-scope passes raised a
 BLOCKER or MAJOR; one pair settles nothing, and the folded feature
 changed review mechanics on every route while the lane's replaced no
-mechanism. Of crucible's 17 full-scope passes above, one raised a MAJOR
-that re-shaped the landing's merge, which every route builds on, in a
-feature forecast to overturn nothing, every reviewer having answered the
-overturn question no. What the folded feature's spec campaign found that
-a branch review would have missed, and whether the overturn question
-should also weigh what an overturn costs where the branch is text, would
-take a controlled comparison of the routes on like changes; on
-2026-12-03 the maintainer judged that too costly, and the overturn
-question stays as it is. (Basis: one pair and one read, measured;
-judgment, the maintainer's.)
+mechanism. Of the 2 features above whose passes raised a MAJOR, one,
+forecast to overturn nothing, re-shaped the landing's merge, which every
+route builds on, while every reviewer answered the overturn question no.
+What the folded feature's spec campaign found that a branch review would
+have missed, and whether the overturn question should also weigh what an
+overturn costs where the branch is text, stay unsettled: on 2026-12-03
+the maintainer was unsure how they could be settled without a controlled
+comparison of the routes on like changes, which is expensive, and left
+them so. The overturn question stays as it is. (Basis: one pair and one
+read, measured; the maintainer's ruling.)
 
 Since 2026-12-02 the lane's scoped re-reviewer runs on the default role,
 runs the focused tests covering each fix and reads the files the
@@ -628,7 +628,7 @@ small preset or the waiver for its work.
 
 ## Changes
 
-- 2026-12-03: whether the lane or the folded route better serves a change to text alone is recorded as unsettled, with its figures, and the overturn question stays as it is; because settling it would take a controlled comparison of the routes, which the maintainer judged too costly. No position changes.
+- 2026-12-03: whether the lane or the folded route better serves a change to text alone is recorded as unsettled, with its figures, and the overturn question stays as it is; because the maintainer was unsure how it could be settled without a controlled comparison of the routes, which is expensive. No position changes.
 - 2026-12-03: the very-small lane's re-reviewer runs the focused tests covering each fix, the report's or, where it names only a package-wide run, those exercising or reading the changed files, and the lane's fix report names focused tests apart from the gate run; because a report naming only the full suite left the re-reviewer a run the suite bound forbids, in one run.
 - 2026-12-02: the very-small lane's scoped re-reviewer runs on the default role, runs the covering tests the fix report names and reads the files the changed lines name or call, on the agent's recommendation the maintainer accepted; because on the lane the fix report is the controller's account of its own fix, and in one run a bounded-role re-reviewer taking it as given missed a defect while default-role ones told to check found one in each later wave.
 - 2026-12-02: the rest of SDD holds on the very-small lane unless the lane's reference says otherwise, and the skill's opening no longer says it applies only where the lane's section says so; because the lane's reference and `crucible:subagent-driven-development` § The very-small lane already took that default, the reference being written as a list of exceptions, and the narrow reading would drop every rule the reference does not repeat.
