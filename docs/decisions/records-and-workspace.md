@@ -139,7 +139,8 @@ rulings the code contradicts. The plan phase takes the rule too, a
 successor plan's phase writing the same `round-01/`.
 
 What tells an earlier campaign's records from the current one's is the
-file their headers name. Every route to a second campaign the skills
+file their headers name, read in the phase's own directory only, since a
+plan phase's artifact is never the spec campaign's. Every route to a second campaign the skills
 define reviews another file (a supersede's `design-2.md` or `plan-2.md`,
 an unfold's `design.md`, an early split's `umbrella.md`), while a
 continuation, after compaction, in a new session or after an
