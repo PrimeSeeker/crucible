@@ -44,7 +44,7 @@ Keep the split visible: mark advisory content as advisory; keep binding sections
 Four fields, all required:
 
 - **Why** — one paragraph: the task's role in the design and the rationale it inherits.
-- **Files** — the touch list, matching this task's census row. Every existing consumer of what the task changes or deletes, as the consumer sweep (`crucible:brainstorming` § Spec self-review) finds them, lands here or in the census, or the task is not yet scoped. A task writing or editing a decision record names `.crucible/<feature-slug>/brainstorm-decisions.md` among its inputs; its implementer attributes, and its task reviewer (or the branch reviewer, for a marked task without one) checks, each position's basis from its entry's proposer and status.
+- **Files** — the touch list, matching this task's census row. Every existing consumer of what the task changes or deletes, as the consumer sweep (`crucible:brainstorming` § Spec self-review) finds them, lands here or in the census, or the task is not yet scoped. A task writing or editing a decision record names `.crucible/<feature-slug>/brainstorm-decisions.md` among its inputs.
 - **Contract** — interfaces consumed and produced as signatures, not bodies; the spec decisions enacted, by id; the spec deferral markers owned (§ Deferring detail).
 - **Acceptance** — observable behaviors, plus test scenarios by category (happy / edge / error / integration) as descriptions, not test code. Edge and error scenarios name the inputs the spec implies but never names (an empty file, a missing directory, a second run).
 
@@ -78,4 +78,4 @@ Before the plan phase, re-read the plan once and fix what turns up, so the phase
 
 ## Exit
 
-A finished plan never goes straight to execution: invoke `crucible:redteaming` to run the plan's review phase; on its close, invoke `crucible:subagent-driven-development`, as the close readout states (`crucible:redteaming` § Exit).
+A finished plan never goes straight to execution: invoke `crucible:redteaming` to run the plan's review phase.

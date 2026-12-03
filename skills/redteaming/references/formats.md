@@ -71,7 +71,6 @@ A round directory's contents and record: `skills/redteaming/references/round-rec
 
 - **Birth** (brainstorming, on first writing the spec): list `<root>`; if no directory matches, create `<root>/<today>-<feature-slug>/` (local date). If one does, refuse and tell the operator: a new feature never resolves into a finished feature's folder, and takes a new slug.
 - **Resolve** (every other consumer: a resumed brainstorm, the plan, a successor spec, dispatches): find the one matching directory, creating nothing; report none or several to the operator.
-- Nothing but the birth creates a feature folder.
 
 ## Open items
 

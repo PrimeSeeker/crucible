@@ -1,6 +1,6 @@
 ### Umbrellas
 
-An **umbrella** holds an effort too large for one feature: what its parts share, what each delivers, in what order, and which have landed, readable in its current state from one file. When to propose one: `crucible:brainstorming` § Umbrellas; sub-features that fail its test are separate features.
+An **umbrella** holds an effort too large for one feature: what its parts share, what each delivers, in what order, and which have landed, readable in its current state from one file.
 
 #### Shape
 

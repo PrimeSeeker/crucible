@@ -40,7 +40,7 @@ You run on Claude Code.
 
 No other seat finding or question is an input, and none feeds the re-read.
 
-**Read scoping (binding):** read only these inputs, the binding content (§ What binds) and the files a claim in the artifact cites, scoping every search you run to them; write only your own report path.
+**Read scoping (binding):** read only these inputs, the binding content (§ What binds) and the files a claim in the artifact cites, scoping every search you run to them.
 
 **Your mandate:** both mandates below, delivered in a verbatim-ready report.
 
@@ -78,7 +78,7 @@ Every other decision, whoever proposed it, is lightly held: a finding against it
 
 Beyond defects in the work, these are findings:
 
-- a binding item that is itself wrong, naming it and the evidence; changing it is never yours to do. A firm decision shown wrong is a premise finding instead.
+- a binding item that is itself wrong, naming it and the evidence; changing it is never yours to do.
 - a consequential choice the reviewed artifact takes for granted with no decision recording it (the platform, the language, the form of the deliverable).
 
 ## Location

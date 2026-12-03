@@ -19,8 +19,3 @@ Choose the preset by the overturn question (`skills/subagent-driven-development/
 - An umbrella's review goes by its content (`crucible:brainstorming` § Umbrellas): it has no code of its own to review after.
 
 As you close the design presentation, state the preset you choose by name, with the overturn answer and its reason and, for a campaign preset, the reason the fold fits or does not; where a spec campaign follows, state its shape too: its seats with their lenses and models, and its expected rounds, sized per `crucible:redteaming` § Panels. A departure you expect only later ("most tasks will likely be branch review only") is a heads-up, not part of the call: per-task review is the plan's call, reported at the close of the phase that reviews the plan, and execution is chosen per task.
-
-Route-specific:
-
-- Folded: `crucible:redteaming` § The folded lane carries the campaign, deferral, exit and unfolding rules.
-- Very-small: once the operator approves the design that proposes the lane, write the lane note from it (`crucible:brainstorming` § The very-small lane).

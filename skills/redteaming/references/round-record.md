@@ -24,7 +24,7 @@ terminal-pass/ # the spec campaign's terminal pass
 
 ## Round record format
 
-Stop-rule inputs, cap arithmetic, parked and deferred minors and quorum status are computed from the round records. A record's field layout and section titles are guidance; the process rules its fields state bind. Fields 1–2 are the preamble, before the first `##` heading; each later field is a `##` section under its title. Any record may add `## Rulings and corrections`: dated operator rulings on its decision asks and corrections to the record, entered after the round closed, and in a spec campaign any rulings list (`round-readout.md`) with its field-7 contents and any ask it raises, the state line unchanged.
+A record's field layout and section titles are guidance; the process rules its fields state bind. Fields 1–2 are the preamble, before the first `##` heading; each later field is a `##` section under its title. Any record may add `## Rulings and corrections`: dated operator rulings on its decision asks and corrections to the record, entered after the round closed, and in a spec campaign any rulings list (`round-readout.md`) with its field-7 contents and any ask it raises, the state line unchanged.
 
 Fields, in order:
 
@@ -34,7 +34,7 @@ Fields, in order:
 
 `dispatched → returned → merged → fix-applied → verified → readout`
 
-The plan record alone appends `confirmed`. States advance strictly in order, each written only after its phase's outputs are on disk. Numbered rounds (`round-01..NN`) skip none; a special record (below) skips the states of steps it does not run.
+The plan record alone appends `confirmed`. States advance strictly in order. Numbered rounds (`round-01..NN`) skip none; a special record (below) skips the states of steps it does not run.
 - `dispatched`: seats launched, roster recorded.
 - `returned`: every dispatched seat's report on disk, or its loss recorded and resolved (field 3).
 - `merged`: the merged finding list, with dispositions, written.
@@ -53,7 +53,7 @@ The plan record alone appends `confirmed`. States advance strictly in order, eac
 
 **`## Question dispositions`**, after the merged list, part of field 5: every question a seat report raises, by its id `<seat-id>-q<n>`, is answered (with the answer), carried to readout (in this round's readout), rejected (with a ruling) or adopted (an improvement riding this round's fix wave, with the fix item carrying it).
 
-**6. `## Fix list`** (what it takes, the propagation sweep and the trace: `crucible:redteaming` § Fix application and blind verification): enumerated items, each naming the finding id(s) it resolves or the question id of the adopted improvement it carries. It is the blind verifier's sole mandate input: fix list + diff, never rationale. **Restating sites** (binding): each item also names every other artifact site its sweep and any trace find.
+**6. `## Fix list`** (what it takes, the propagation sweep and the trace: `crucible:redteaming` § Fix application and blind verification): enumerated items, each naming the finding id(s) it resolves or the question id of the adopted improvement it carries. **Restating sites** (binding): each item also names every other artifact site its sweep and any trace find.
 
 **7. `## Verifier block`**: a pointer to `verifier.md` and any `verifier-recheck.md`; a landed/not-landed verdict per fix item; the nothing-outside-the-list-moved verdict, with what became of each untraced hunk; a verdict per delta claim, TRUE or FALSE with evidence, or not checked with the reason; for each claim not checked, your own check and its outcome; and each repair, with its re-check's verdict or the decision ask it became.
 
@@ -62,6 +62,6 @@ The plan record alone appends `confirmed`. States advance strictly in order, eac
 
 **Special records:**
 
-- **Round 0** (`round-00/record.md`): fields 1, 2, 6 and 8 plus `## Claim table` (claim → TRUE/FALSE with evidence). Its fix list holds its findings and the fixes applied before round 1; each finding the list does not take is named after the items, with its disposition. It runs no blind verifier, and with no merge has no question dispositions: its agent's questions are answered in its readout.
-- **Terminal pass** (`terminal-pass/record.md`): fields 1, 2, 6, 7 and 8, a pointer to `pass.md` in its preamble, and `## Deferred minors`, the pass's `deferred-minor` findings (a second read's included), each with its disposition. Fields 6 and 7 appear only when the pass's findings trigger the at-most-one further fix wave. Field 8, the close, is recorded before any second read and delivered after it, its corrections recorded first. Here `verified` means `second-read.md` is on disk, with field 7 written where that wave ran, and where a second read runs `readout` follows it, at delivery.
+- **Round 0** (`round-00/record.md`): fields 1, 2, 6 and 8 plus `## Claim table` (claim → TRUE/FALSE with evidence). Its fix list holds its findings and the fixes applied before round 1; each finding the list does not take is named after the items, with its disposition.
+- **Terminal pass** (`terminal-pass/record.md`): fields 1, 2, 6, 7 and 8, a pointer to `pass.md` in its preamble, and `## Deferred minors`, the pass's `deferred-minor` findings (a second read's included), each with its disposition. Fields 6 and 7 appear only when the pass's findings trigger the at-most-one further fix wave. Here `verified` means `second-read.md` is on disk, with field 7 written where that wave ran, and where a second read runs `readout` follows it, at delivery.
 - **Plan phase** (`campaigns/plan/round-01/record.md`), the phase's only record: no `round-00`, no `terminal-pass/`; its terminal pass's reports go in `round-01/`, beside the pre-pass's `seat-p0.md`, a seat report for every purpose. Fields 1–8 plus `## Terminal pass`: the pass's `Record corrections: <N>` outcome and any line on a misleading record, any repair of the pass's findings, the close delivered after the pass, any second read and the pass's `deferred-minor` findings. The quorum block is kept for lost seats; no cap arithmetic applies. That repair re-advances the record through `fix-applied` → `verified`; `confirmed` is written last. A flagged correction, or that line, is a decision ask to the operator.

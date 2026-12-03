@@ -479,6 +479,8 @@ given up 48 words, the maintainer leaving that call to the agent.
 from the subagents' usage, for the tokens; judgment, accepted by the
 maintainer.)
 
+On 2026-12-04 a pass cut statements whose reader loses nothing without them: a restatement of what the same reader has loaded at that moment, controller text restating a seat's template where the controller does not act on it, and text no reader acts on. Three read-only searches of the whole skill tree, about 820,000 subagent tokens, proposed 137 removals, 2,035 words by their own count; 46 were kept after each passage and the site said to keep its content were read, the rest staying for the reasons `docs/crucible/2026-12-04-duplicate-cuts/cuts.md` lists, such as a second site adding a condition, case or actor, or a repeat at the point of action for a rule with an incident behind it. The 46 took the skills from 47,750 words to 47,068. No rule was retired: `crucible:requesting-code-review`'s one-row rationalization table, which two raises above declined to retire, went as a restatement of the body sentence keeping the diff out of the controller's context. So restatements still make room where a line edit no longer does. `TOTAL_CAP` stays at 47,750 so that the 682 words cut become room under it: an agent's proposal, which the maintainer accepted ("Thanks, agreed"). (Basis: measured, by the prose budget test's count, for the words, and from the subagents' usage, for the tokens; judgment, accepted by the maintainer.)
+
 ### Build history
 
 On 2026-08-29 the maintainer directed that code comments carry no
@@ -633,6 +635,7 @@ the build-history rule included (`skills/using-crucible/SKILL.md`).
 
 ## Changes
 
+- 2026-12-04: the pass cutting duplicates and other superfluous text is recorded: 46 removals of the 137 three searches proposed took the skills from 47,750 words to 47,068, no rule retired, and `TOTAL_CAP` stays at 47,750 on the maintainer's ruling; because the skills stood at the cap, and room can still come from restatements, not only from retiring rules or raising the cap.
 - 2026-12-03: `TOTAL_CAP` is 47,750, raised by 62 words on the maintainer's ruling for the Repeat hits rewrite in a scoped amendment and the wave a change adopted from a fresh look opens (`docs/decisions/fix-verification-and-merge.md` § Repeat hits; `docs/decisions/branch-review.md` § Changes that ride a wave); because the skills stood at the cap.
 - 2026-12-03: `TOTAL_CAP` is 47,688, raised by 143 words on the maintainer's ruling for setting an earlier campaign's records aside (`docs/decisions/records-and-workspace.md` § The workspace), the maintainer again choosing the raise over retiring `crucible:requesting-code-review`'s one-row rationalization table, its redundancy left to separate work; because the skills stood at the cap. The same commit records the three raises below, which landed without their lines.
 - 2026-12-03: `TOTAL_CAP` is 47,545, raised by 27 words on the maintainer's ruling for the lane re-review's focused tests (`docs/decisions/routes.md`); because the skills stood at the cap.

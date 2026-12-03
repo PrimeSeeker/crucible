@@ -28,7 +28,7 @@ Never ignore an escalation or make the same model retry without changes. Whateve
 
 ### 3. Review the task
 
-One fresh-context reviewer per task, a task completed branch review only aside (step 2): never skip it; implementer self-review never replaces it. Dispatch instrument `task-reviewer`, its card filled, its base the BASE you recorded; the status check applies (`crucible:subagent-driven-development § Rules every route shares`). Its template ([task-reviewer-prompt.md](../task-reviewer-prompt.md)) requires all four verdicts: intent, scope, deviation audit (ruling on each concern the implementer reported), quality. Never accept a review missing a verdict (`crucible:subagent-driven-development § Rules every route shares`); an unruled concern is one.
+One fresh-context reviewer per task, a task completed branch review only aside (step 2): never skip it; implementer self-review never replaces it. Dispatch instrument `task-reviewer`, its card filled, its base the BASE you recorded. Its template ([task-reviewer-prompt.md](../task-reviewer-prompt.md)) requires all four verdicts: intent, scope, deviation audit (ruling on each concern the implementer reported), quality. An unruled concern is a missing verdict.
 
 Severities: BLOCKER / MAJOR / MINOR. A failed intent, scope or deviation-audit verdict enters the fix loop whatever the finding's severity label; quality findings enter by severity: BLOCKER/MAJOR in, MINOR to the ledger.
 

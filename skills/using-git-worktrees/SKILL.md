@@ -40,7 +40,7 @@ Create a worktree only on the operator's explicit request. Their approval of a m
 
 ### 1a. Native Worktree Tools (preferred)
 
-The user has asked for an isolated workspace (Step 0 consent). If you have a native way to create a worktree (a tool named like `EnterWorktree` or `WorktreeCreate`, a `/worktree` command, a `--worktree` flag), use it and skip to Step 2.
+If you have a native way to create a worktree (a tool named like `EnterWorktree` or `WorktreeCreate`, a `/worktree` command, a `--worktree` flag), use it and skip to Step 2.
 
 Go to Step 1b only if you have no native worktree tool, if brainstorming starts a feature inside another feature's worktree, or if your instructions declare a worktree directory.
 
@@ -63,4 +63,3 @@ Run the project's own test command (`npm test`, `cargo test`, `pytest`, `go test
 | "`git worktree add` is quicker than hunting for a native tool" | Bypassing a native tool (e.g. `EnterWorktree`) outside Step 1a's last-line cases is the #1 mistake: it creates phantom state the harness can't see or manage. |
 | "The worktree directory is surely ignored" | Run `git check-ignore`: an unignored worktree directory gets committed into the repo. |
 | "I checked `.worktrees/` — close enough" | Check the directory you selected: `worktrees/` and `.worktrees/` have different `.gitignore` entries. |
-| "The trailing slash is cosmetic" | Without it, Git reports an ignored directory that does not exist yet as not ignored. |

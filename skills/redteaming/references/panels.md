@@ -12,7 +12,7 @@ Panel size tracks both artifact maturity and artifact size, never a fixed number
 - **abstraction-level** — for specs (mechanism detail creeping into binding sections is a finding).
 - **outside-the-frame** (does the design solve the request's problem, for a child with its umbrella's Intent and entry, or would another framing, or no change, serve better) — one seat of every spec campaign's round 1 only (a degraded one: below), beside general in a one-seat round 1.
 
-Rotate lenses across rounds and mix them per artifact; add a lens for whatever this artifact makes load-bearing, its one-line description in the lens slot as for a roster lens.
+Rotate lenses across rounds and mix them per artifact; add a lens for whatever this artifact makes load-bearing.
 
 **Round 1's swap:** in a spec campaign's round 1 with two or more seats on this host, the seat you judge most architecture-heavy runs on the alternate role instead of the default; a seat on another host never counts toward those two and is never the swapped one; name it in the campaign shape you state as brainstorming's design presentation closes. A replacement for a lost swapped seat keeps the alternate role. No swap in a one-seat round 1 or the plan phase.
 

@@ -38,7 +38,7 @@ async function waitFor<T>(
 - Always set a timeout with a clear error; without one, an unmet condition loops forever.
 - Call the getter inside the loop; state cached before the loop is stale.
 
-`condition-based-waiting-example.ts` in this directory holds a complete implementation with domain helpers (`waitForEvent`, `waitForEventCount`, `waitForEventMatch`): copy its pattern into your project's test helpers, adapting the types. It is not a runnable script, so it carries no platform requirement.
+`condition-based-waiting-example.ts` in this directory holds a complete implementation with domain helpers (`waitForEvent`, `waitForEventCount`, `waitForEventMatch`): copy its pattern into your project's test helpers, adapting the types.
 
 ## When Arbitrary Timeout IS Correct
 

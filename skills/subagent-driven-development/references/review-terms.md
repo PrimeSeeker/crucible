@@ -1,6 +1,6 @@
 # Review terms
 
-A section cited but not held here is in `seat-rules.md`. Each site applying an arrangement question says what its answer decides there.
+A section cited but not held here is in `seat-rules.md`.
 
 ## What binds in a spec
 

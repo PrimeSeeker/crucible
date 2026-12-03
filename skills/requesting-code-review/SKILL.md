@@ -13,7 +13,7 @@ Dispatch a whole-branch reviewer: a fresh seat handed precisely crafted context,
 
 The range is MERGE_BASE..HEAD, MERGE_BASE = `git merge-base main HEAD` or the recorded branch point; once the base has been merged into the branch, `git merge-base` alone: from the branch point, the range would carry every change that merge brought in. The reviewer builds the diff itself; it never enters your context.
 
-Dispatch instrument `branch-reviewer` from its card, [code-reviewer.slots.md](code-reviewer.slots.md) (template [code-reviewer.md](code-reviewer.md)), on the role the card names. Every deferred minor and lead in the ledger reaches it.
+Dispatch instrument `branch-reviewer` from its card, [code-reviewer.slots.md](code-reviewer.slots.md) (template [code-reviewer.md](code-reviewer.md)), on the role the card names.
 
 Confirm each seat's report file as the dispatch composition's item 5 states. Its § Shared-tree rules bind every seat this review dispatches, the status check every review seat (in standalone mode, its `tree-check.txt` in the host's temporary directory).
 
@@ -51,7 +51,7 @@ Nothing else opens one: a minor, a question, a lead or a premise finding never d
 **What rides the open wave**, joining its fix dispatch's findings list:
 
 - trivial minors and the reviewer's FIX-IN-WAVE items;
-- labelled changes (an improvement you adopt, an operator's ruling, requested work), each as `Change (<kind>): <the change> — apply it, or decline it with a reason`, `<kind>` being `improvement`, `ruling` or `requested`. With no defect to confirm, none is answered NOT CONFIRMED or disputed. An applied one goes to the re-review, which checks it landed and broke nothing. A declined ruling or requested change goes back to the operator in the next close readout; a declined improvement is work left open.
+- labelled changes (an improvement you adopt, an operator's ruling, requested work), each as `Change (<kind>): <the change> — apply it, or decline it with a reason`, `<kind>` being `improvement`, `ruling` or `requested`. A declined ruling or requested change goes back to the operator in the next close readout; a declined improvement is work left open.
 
 Every minor that rode no wave becomes a line under `## Deferred minors`, listed for the operator in the close readout: no ruling per minor, never chased by you.
 
@@ -77,9 +77,3 @@ For a branch with no SDD run: no ledger, no workspace, no wave loop, no cap.
 
 1. Dispatch the branch reviewer as above, its card filled by its standalone-mode rules. It returns its report as its final message, the record of everything it raises, questions included.
 2. Handle the findings yourself, under `crucible:receiving-review`. Fix the BLOCKER and MAJOR findings you confirm, and after substantial fixes run this mode again. A premise finding or an `unstated break` goes to the operator as a decision ask, never to a fix on your own. The operator decides what remains open.
-
-## Common Rationalizations
-
-| Excuse | Reality |
-|---|---|
-| "I'll just review the diff myself instead of dispatching a reviewer" | The diff and its evaluation belong in the reviewer's context, not yours. |

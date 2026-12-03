@@ -4,7 +4,7 @@ What an umbrella is, and its review, landing and closing: `skills/brainstorming/
 
 #### Children
 
-A child's brainstorm takes its entry as an incoming document (§ Context gathering). An `open premise ask:` note in the entry (umbrellas.md § Landing) enters the child's brainstorm decision record with the operator's ruling if one has come since, else as open for the dialogue; the child then removes the note, a clarification its spec states (§ Edits). The route is proposed as for any feature.
+An `open premise ask:` note in a child's entry (umbrellas.md § Landing) enters the child's brainstorm decision record with the operator's ruling if one has come since, else as open for the dialogue; the child then removes the note, a clarification its spec states (§ Edits). The route is proposed as for any feature.
 
 **The umbrella line.** A child's spec, folded document, lane note or umbrella carries in its preamble one line naming its umbrella's file:
 

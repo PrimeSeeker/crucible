@@ -10,7 +10,7 @@ You are running on {runtime}.
 
 ## Inputs and mandate
 
-The artifact your dispatch names at its revision, a spec or a plan as its artifact kind says, is the entire review object: do not go issue-mining in the surrounding project. Read only the inputs your dispatch enumerates (the artifact, the binding content of § What binds, the binding artifact's Intent, the request file and umbrellas it names, any supporting inputs, only to verify the artifact's claims, never reviewed) and scope every search you run to them. Write only your own report path. Everything else in the workspace and repository is out of scope: round records, fix lists, readouts.
+The artifact your dispatch names at its revision, a spec or a plan as its artifact kind says, is the entire review object: do not go issue-mining in the surrounding project. Read only the inputs your dispatch enumerates (the artifact, the binding content of § What binds, the binding artifact's Intent, the request file and umbrellas it names, any supporting inputs, only to verify the artifact's claims, never reviewed) and scope every search you run to them. Everything else in the workspace and repository is out of scope: round records, fix lists, readouts.
 
 Your mandate, in one line: your dispatch's mandate reminder: this seat's binding output. It is full-scope: read the whole artifact and report every finding; the lens your dispatch names only orders the search. A duty or report section your lens's text adds is part of your mandate.
 

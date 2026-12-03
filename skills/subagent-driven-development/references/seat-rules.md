@@ -1,7 +1,5 @@
 # Seat rules
 
-Redteam seats, the terminal pass, the branch reviewer, an umbrella's closing-review seats and implementers raise premise findings; a task reviewer raises none.
-
 ## Selected passages
 
 A passage from a line `[[when <selector> = <value>]]` to a line `[[end]]` applies only where your dispatch sets that selector to that value; any other is inert: never perform, attest or mention it.
@@ -50,7 +48,7 @@ Every other decision, whoever proposed it, is lightly held: a finding against it
 
 Beyond defects in the work, these are findings:
 
-- a binding item that is itself wrong, naming it and the evidence; changing it is never yours to do. A firm decision shown wrong is a premise finding instead.
+- a binding item that is itself wrong, naming it and the evidence; changing it is never yours to do.
 - a consequential choice the reviewed artifact takes for granted with no decision recording it (the platform, the language, the form of the deliverable).
 
 ## The goal check

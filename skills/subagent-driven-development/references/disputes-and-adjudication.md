@@ -17,8 +17,6 @@ A finding that fails a verdict and collides with plan text is ruled on first as 
 - the mandate: per finding, UPHELD or DISMISSED with a ruling, marking each ruling that touches binding content; read only in the worktree, write only the report and the scratch subdirectory;
 - the report path: `sdd/reports/task-<N>-adjudication-<b>.md` (task loop) or `sdd/branch-review/adjudication-<b>.md` (branch review), `<b>` numbering that task's or review's batches.
 
-The status check applies.
-
 **Outcomes** go under `## Adjudication rulings`: the finding, UPHELD or DISMISSED, the ruling and its reason, and your evidence or the adjudicator's report path. An upheld finding cannot be disputed again: it re-enters the loop, or joins the operator ask after the task's third wave. A dismissed one is closed. A ruling adds no wave.
 
 An adjudicator's ruling marked as touching binding content, and any ruling on a literal-reading finding, yours included, passes `skills/redteaming/references/flip-paths.md` § The containment test before you act on it: record a contained one as your ruling, as that section states; any other is a decision ask, recorded as `pending operator`, its finding open until answered. On the very-small lane, one changing the note's binding parts is the operator's, contained or not.

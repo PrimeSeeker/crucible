@@ -12,7 +12,7 @@ You are running on [RUNTIME]. The plugin files this template names (its `skills/
 
 [[include Read-only seats]]
 
-The reviewed branch is in your worktree. Inspect history with `git show`, `git diff` and `git log`; for another revision's working copy, add a throwaway worktree under the host's temporary directory (`git worktree add <tmp>/review-<sha> <sha>`). Never move HEAD here.
+The reviewed branch is in your worktree. Inspect history with `git show`, `git diff` and `git log`; for another revision's working copy, add a throwaway worktree under the host's temporary directory (`git worktree add <tmp>/review-<sha> <sha>`).
 
 ## Standalone Mode
 

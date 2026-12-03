@@ -14,5 +14,3 @@ Intent, Acceptance and Out of scope bind the branch reviewer. The change list is
 Verification at writing and quoting no operator message hold as in the spec contract. Run the self-review, with its evidence check (claims verified at writing, the consumer sweep), on the note before committing it. Run each mechanical Acceptance check once, as you write it: a check of the state the change brings about must fail on the pre-change tree, which shows it can fire.
 
 The note is `note.md` in the feature folder, born and committed as a spec is; commit it on the feature branch, before the handoff. From that commit on it is frozen: a change to its binding parts is an operator decision ask, never a controller edit, and SDD's lane section re-pins an approved change in its ledger.
-
-Under an umbrella the note's preamble carries the umbrella line (`skills/brainstorming/references/umbrella-children.md`).

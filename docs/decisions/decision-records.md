@@ -39,7 +39,9 @@ that writes or edits a record names the feature's brainstorm decision
 record among its inputs, and each position's basis is attributed from
 its entry's proposer and status, the maintainer's preference where the
 operator proposed it and judgment, accepted by the maintainer, where the
-controller did (`crucible:writing-plans § Per-task structure`). An
+controller did (`crucible:writing-plans § Per-task structure`; the
+attribution, `skills/subagent-driven-development/implementer-prompt.md`
+§ Requirements). An
 entry recorded `accepted — delegated to the
 controller` is judgment, accepted by the maintainer, its text saying
 that the maintainer left the call to the agent, never stating it as the

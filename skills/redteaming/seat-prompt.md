@@ -14,7 +14,7 @@ You are running on {runtime}.
 
 ## Inputs and mandate
 
-The artifact your dispatch names at its revision, a spec or a plan as its artifact kind says, is the entire review object: do not go issue-mining in the surrounding project. Read only the inputs your dispatch enumerates (the artifact, the binding content of § What binds, the binding artifact's Intent, the request file and umbrellas it names, any supporting inputs, only to verify the artifact's claims, never reviewed) and scope every search you run to them. Write only your own report path. Everything else in the workspace and repository is out of scope: round records, fix lists, readouts.
+The artifact your dispatch names at its revision, a spec or a plan as its artifact kind says, is the entire review object: do not go issue-mining in the surrounding project. Read only the inputs your dispatch enumerates (the artifact, the binding content of § What binds, the binding artifact's Intent, the request file and umbrellas it names, any supporting inputs, only to verify the artifact's claims, never reviewed) and scope every search you run to them. Everything else in the workspace and repository is out of scope: round records, fix lists, readouts.
 
 Your mandate, in one line: your dispatch's mandate reminder: this seat's binding output. It is full-scope: read the whole artifact and report every finding; the lens your dispatch names only orders the search. A duty or report section your lens's text adds is part of your mandate.
 
@@ -56,7 +56,7 @@ Every other decision, whoever proposed it, is lightly held: a finding against it
 
 Beyond defects in the work, these are findings:
 
-- a binding item that is itself wrong, naming it and the evidence; changing it is never yours to do. A firm decision shown wrong is a premise finding instead.
+- a binding item that is itself wrong, naming it and the evidence; changing it is never yours to do.
 - a consequential choice the reviewed artifact takes for granted with no decision recording it (the platform, the language, the form of the deliverable).
 
 [[when goal-check = on]]

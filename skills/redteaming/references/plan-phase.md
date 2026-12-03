@@ -4,10 +4,10 @@ A plan gets one verification round, the single record `campaigns/plan/round-01`.
 
 **The seats.** Four roles; the pre-pass and the coherence seat(s) run in parallel against one frozen plan revision:
 
-1. **Mechanical pre-pass** (one agent, instrument `redteam-seat`, lens text in `skills/redteaming/references/panels.md`): liveness (every declared mechanism has a producer and a consumer), ownership closure, overlap arithmetic and the set census, its supporting inputs widened to the repository's tracked text. Run it, don't read it. Its report, `campaigns/plan/round-01/seat-p0.md`, is a seat report for every purpose.
+1. **Mechanical pre-pass** (one agent, instrument `redteam-seat`, lens text in `skills/redteaming/references/panels.md`): liveness (every declared mechanism has a producer and a consumer), ownership closure, overlap arithmetic and the set census, its supporting inputs widened to the repository's tracked text. Run it, don't read it.
 2. **Coherence seat** (instrument `redteam-seat`): one, reading spec and plan together, full-scope; two for a large plan (your call, lightly held; advisory proxy: roughly mid-teens tasks or unusually high interface density).
 3. **Blind verifier** (instrument `blind-verifier`) on the fix wave, its input contract unchanged; its fix-list scope is the coherence seat's items.
-4. **Terminal pass** (instrument `terminal-pass`, `phase` set `plan`): one fresh seat, after the blind verifier where a wave ran, scoped to this round, running its two mandates in their order (`skills/redteaming/terminal-pass-prompt.md`). Its report lands as `campaigns/plan/round-01/terminal-pass.md`.
+4. **Terminal pass** (instrument `terminal-pass`, `phase` set `plan`): one fresh seat, after the blind verifier where a wave ran, scoped to this round.
 
 Announce the phase shape (seats, lenses, dispatch count) in the phase-start readout and proceed; it is no approval gate.
 
@@ -19,4 +19,4 @@ Announce the phase shape (seats, lenses, dispatch count) in the phase-start read
 
 **The second read, at most one,** follows the repair of a terminal-pass finding and, record-only, the cases `crucible:redteaming` § Stop rule and terminal pass names. Record the close under the record's `## Terminal pass` first, then resume the pass with a message setting `follow-up` to `second-read`, naming the report file `campaigns/plan/round-01/second-read.md` and whether a re-read is due; after a repair the re-read is full-scope over the repaired region, not the flagged item alone. Deliver the close and dispose of what stays open as `crucible:redteaming` § Stop rule and terminal pass states.
 
-**The record:** the plan-phase record of `round-record.md` § Round record format, `confirmed` written last; the pass's `Record corrections: <N>` outcome and any line on a misleading record go under its `## Terminal pass`.
+**The record:** the plan-phase record of `round-record.md` § Round record format.

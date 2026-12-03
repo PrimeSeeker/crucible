@@ -74,7 +74,7 @@ What binds in a spec and how binding text is read: `skills/subagent-driven-devel
 
 No code beyond illustrative fragments in advisory sections. Keep binding sections at intent altitude: mechanism detail in them is a campaign finding.
 
-**Persistence:** the spec is `<feature-folder>/design.md`, the folder by default `docs/crucible/<YYYY-MM-DD>-<feature-slug>/`; the folder layout, the role names `<feature-folder>/folded.md` and `<feature-folder>/note.md` (the two small routes), and the birth and resolve steps are in formats.md § Feature folder. A child of an umbrella carries the umbrella line in its preamble on every route (§ Umbrella children). The first spec write creates the folder by the birth step; every later write (a resumed brainstorm, an amendment at the campaign gate, the hatch's spec) finds it by the resolve step. Commit the spec on the feature branch: worktree agents can't read gitignored files. A shipped spec is never silently edited.
+**Persistence:** the spec is `<feature-folder>/design.md`, the folder by default `docs/crucible/<YYYY-MM-DD>-<feature-slug>/`; the folder layout, the role names `<feature-folder>/folded.md` and `<feature-folder>/note.md` (the two small routes), and the birth and resolve steps are in formats.md § Feature folder. The first spec write creates the folder by the birth step; every later write (a resumed brainstorm, an amendment at the campaign gate, the hatch's spec) finds it by the resolve step. Commit the spec on the feature branch: worktree agents can't read gitignored files. A shipped spec is never silently edited.
 
 **Deferral device.** Detail an implementer at the code will judge better is deferred, not pinned: mark it `Deferred to implementation: <what>` on its own line or bullet, in the section that owns it. Until the plan names its owner, a deferred item is owner-pending, the only stage at which it may be unowned. What is never deferrable, and how the plan gives each marker an owning task: `crucible:writing-plans` § Deferring detail.
 
@@ -110,7 +110,7 @@ None on the very-small lane or where step 4's answer approved a draft. Otherwise
 
 ## Handoff
 
-Invoke `crucible:redteaming` to run the spec campaign; its records live under `<workspace>/campaigns/spec/`. After it converges, its own close readout names the next handoff (`crucible:redteaming` § Exit).
+Invoke `crucible:redteaming` to run the spec campaign.
 
 On the very-small lane, invoke `crucible:subagent-driven-development § The very-small lane` instead, with the committed lane note and the decision record's lane entry as its inputs: the lane's terminal state, and the one implementation handoff this skill makes, licensed by the operator's confirmation at step 4 and by nothing else.
 

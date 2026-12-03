@@ -2,8 +2,6 @@
 
 ## Overview
 
-Never fix only where the error appears, which treats a symptom: trace backward through the call chain to the original trigger and fix there.
-
 Use this when the error happens deep in execution rather than at the entry point, the stack trace shows a long call chain, it is unclear where invalid data came from, or you need to find which test or code triggers the problem.
 
 ## The Tracing Process

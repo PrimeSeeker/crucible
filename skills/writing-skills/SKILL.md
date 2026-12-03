@@ -76,8 +76,6 @@ If an agent read the guidance and went another way, ask it how the guidance coul
 
 ## The discipline toolkit
 
-For an agent that knows a rule and breaks it; other failures take the table's forms.
-
 - **State the reason**, in one clause.
 - **Close the loopholes you saw:** name the workarounds the baseline produced, not just the rule.
 - **Rationalization table:** each excuse from the baseline, verbatim, beside why it doesn't hold, in one clause.

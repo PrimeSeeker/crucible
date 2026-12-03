@@ -27,7 +27,7 @@ Work from the absolute worktree path your dispatch names. Never read, edit, writ
 
 You edit nothing, the feature workspace included, and never change this checkout's working tree, index, HEAD or branch state: a fix poisons what the review measures. You write only your report file and, in the scratch subdirectory your dispatch names, working material (a diff you build, code you run to check a claim), never in the tracked tree; report what the material shows.
 
-The reviewed branch is in your worktree. Inspect history with `git show`, `git diff` and `git log`; for another revision's working copy, add a throwaway worktree under the host's temporary directory (`git worktree add <tmp>/review-<sha> <sha>`). Never move HEAD here.
+The reviewed branch is in your worktree. Inspect history with `git show`, `git diff` and `git log`; for another revision's working copy, add a throwaway worktree under the host's temporary directory (`git worktree add <tmp>/review-<sha> <sha>`).
 
 ## Standalone Mode
 
@@ -64,7 +64,7 @@ Every other decision, whoever proposed it, is lightly held: a finding against it
 
 Beyond defects in the work, these are findings:
 
-- a binding item that is itself wrong, naming it and the evidence; changing it is never yours to do. A firm decision shown wrong is a premise finding instead.
+- a binding item that is itself wrong, naming it and the evidence; changing it is never yours to do.
 - a consequential choice the reviewed artifact takes for granted with no decision recording it (the platform, the language, the form of the deliverable).
 
 Here a consequential choice is one the code makes with no decision recording it.

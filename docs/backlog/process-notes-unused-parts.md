@@ -27,5 +27,4 @@
 
 The maintainer looks at the notes further, then rules whether the unused
 parts are unused in principle, and go, or incidentally, and stay. Until
-then the rule stays as it is; the parts are also among the retirement
-candidates (`docs/backlog/retirement-candidates.md`).
+then the rule stays as it is.
