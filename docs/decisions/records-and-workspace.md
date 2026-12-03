@@ -142,7 +142,8 @@ What tells an earlier campaign's records from the current one's is the
 file their headers name, read in the phase's own directory only, since a
 plan phase's artifact is never the spec campaign's. Every route to a second campaign the skills
 define reviews another file (a supersede's `design-2.md` or `plan-2.md`,
-an unfold's `design.md`, an early split's `umbrella.md`), while a
+the plan for a successor spec being a successor plan wherever a plan
+exists, an unfold's `design.md`, an early split's `umbrella.md`), while a
 continuation, after compaction, in a new session or after an
 interruption, reviews the same one. Three wordings that asked the
 controller to tell a start from a resume each met a further case at the
@@ -151,11 +152,15 @@ session continuing one; a fresh look found the difference already on
 disk, in the field every record's header carries. A wrong continuation
 loses nothing on disk, while a wrong set-aside restarts a live campaign
 at round 0, so a case the file does not mark falls to continuing. That
-case is a second campaign on an unchanged file, which no defined route
-produces; in the observed incident each of the three campaigns reviewed
+case is a second campaign on an unchanged file: an early split the
+operator declines at brainstorming's design step, bringing `design.md`
+back, continues the stopped campaign, nothing overwritten and its rounds
+counting on; the maintainer accepted the continuing on 2026-12-03. In the
+observed incident each of the three campaigns reviewed
 its own file (`folded.md`, `design.md`, `design-2.md`). An agent's
 proposal, which the maintainer accepted, its limits refined by the branch
-review and a fresh look. (Basis: measured, one observed case; judgment,
+review and a fresh look, whose file test the maintainer accepted in place
+of the start-or-resume wording first approved. (Basis: measured, one observed case; judgment,
 accepted by the maintainer.)
 
 ### What is committed
