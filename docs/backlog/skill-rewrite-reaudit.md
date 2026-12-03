@@ -1,4 +1,4 @@
-# What the reads of real runs leave open, and recalibration
+# What the reads of real runs leave open
 
 ## Observation
 
@@ -9,12 +9,13 @@
   and limits are in `docs/decisions/fix-verification-and-merge.md`
   § Blind verification: one project, one operator, one reader a question,
   and classifications that are a reader's judgment.
-- Of the questions the second read reopened, the calibrations (below)
-  wait on the maintainer's ruling. The full-scope pass after every wave,
-  the terminal pass's wait and the ledger's questions were ruled on
-  2026-12-02 (`docs/decisions/branch-review.md`,
-  `docs/decisions/spec-campaign.md`); process notes have an item of their
-  own (`docs/backlog/process-notes-unused-parts.md`).
+- The questions the second read reopened are ruled on: the full-scope
+  pass after every wave, the terminal pass's wait and the ledger's
+  questions on 2026-12-02 (`docs/decisions/branch-review.md`,
+  `docs/decisions/spec-campaign.md`), and the calibrations on 2026-12-03,
+  kept as they are (`docs/decisions/spec-campaign.md`,
+  `docs/decisions/plans.md`); process notes have an item of their own
+  (`docs/backlog/process-notes-unused-parts.md`).
 - Neither read reached:
   - The routes on prose-only branches. Two such features of similar size
     were built back to back on crucible itself: the folded route took 27
@@ -40,35 +41,9 @@
   - A plan phase meeting a ruling between its readout and its terminal
     pass, which has no stated path: none in 6 plan phases, the readout
     going out with or after the pass in 5.
-  - Whether the retirement of `[LOAD-BEARING]` marks
-    (`docs/decisions/the-spec.md`, 2026-11-02) let a failure reach a
-    later stage. Of the rest the re-audit left unexamined, snapshot
-    blessing fired in neither read, and the containment test's
-    exclusions fired in none of about 9 applications in the second; the
-    waves' line counts the readout trace lost were measured from git,
-    and whether their loss reached a later stage was not read.
-- Crucible's calibrations (four or five seats in a large new spec's first
-  round, the cap of four rounds, plan sizes) come from one project, and
-  were meant to be re-derived before reuse elsewhere; the README says where
-  they come from. The maintainer's estimate is that redteaming works, while
-  the specific parameters are unclear. A/B runs on properly large tasks are
-  too expensive: one run can burn about 5% of a weekly usage limit. The
-  outcome review found no detectable difference
-  (`docs/decisions/publication.md`), and a recount of campaign records left
-  the cap unchanged (`campaign-early-stop-investigation.md`). The
-  re-audit's campaigns seated two seats in round 1 in 10 of 23 and four or
-  five in 10, ran one to four rounds, one reaching the cap, and planned 3
-  to 14 tasks. The second read's 13 seated 2 to 5 seats on this host in
-  round 1, with a seat on another host in each, ran one to four rounds,
-  two reaching the cap, and planned 4 to 17 tasks: in both, what
-  controllers chose, not what serves. Answering a controller's process
-  notes, the maintainer: "yep, I believe normally the process converges
-  in two rounds".
 
 ## Follow-up
 
-- The calibrations wait on the maintainer's ruling; record it in the
-  record that holds each.
 - Once runs reach what these did not, read them for those threads. Count
   seats from the transcripts themselves; take a seat's reply from the
   host's hand-back call, not the seat file's last message, and an
@@ -77,7 +52,5 @@
   the shell from the transcripts' reads of them. Take figures from a
   report's tables, not its summary lines, report aggregate figures only
   for any project, and judge a session by its events' timestamps.
-- From the same runs, read seat counts, rounds and plan sizes against the
-  calibrations and re-derive what they support, labelling results from
-  one project as one project's. A second project is better evidence, not
-  a condition.
+- The last two threads are gaps in the text, left until a run meets one:
+  then state what the text leaves unsaid where the run met it.

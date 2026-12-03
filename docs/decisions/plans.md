@@ -108,6 +108,14 @@ unmeasured: cost per changed line was flat across three features, so the
 features were not inefficient overall. (Basis: measured; judgment, an
 agent's proposal accepted by the maintainer, for the calibration.)
 
+Two reads of one code project's runs (2026-11-23 and 2026-11-30) found
+plans of 3 to 14 and 4 to 17 tasks: what controllers chose, never what
+serves, and only controlled runs, which the maintainer judges too
+expensive, would re-derive the count. On 2026-12-03 the maintainer ruled
+that the calibration stays as it is, advisory and one project's. (Basis:
+measured, for the sizes; judgment, accepted by the maintainer, for
+keeping it.)
+
 ### The review mark
 
 Per-task review is one of the choices the maintainer asked to separate
@@ -233,6 +241,7 @@ directory, and `plan` is a value of their `phase` selector.
 
 ## Changes
 
+- 2026-12-03: the plan-size calibration stays as it is by the maintainer's ruling, advisory and one project's, since the reads of real runs record what controllers chose, never what serves, and controlled runs to re-derive it cost too much.
 - 2026-11-04: the sizing calibration measures a task by the number and size of the files it edits, beside its neighbours', in place of its page, since page length did not predict the load in measured runs; the saving is unmeasured.
 - 2026-11-04: the plan phase's scoped repair also takes a delta claim found FALSE, and is stated once for both redteam phases, since the spec campaign had no step for a failing verdict and neither phase one for a FALSE claim (`docs/decisions/fix-verification-and-merge.md`).
 - 2026-11-03: the controller no longer re-runs the pre-pass's liveness, ownership and overlap arithmetic after a wave or a repair, in the plan phase or on the folded lane, so a wave that breaks it surfaces only in later review: a minor loss under the maintainer's compaction mandate. Citations of writing-plans' shortened heading read `§ Per-task structure`.

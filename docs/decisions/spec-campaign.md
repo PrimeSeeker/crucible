@@ -132,6 +132,14 @@ every multi-seat round keeps one and why evidence-and-inference became a
 lens of its own. The 4–5 calibration is that sample's number, fixed on
 2026-08-07; the data is thin, so it stays advisory. (Basis: measured;
 judgment, accepted by the maintainer, for the roster and calibration.)
+Two reads of one code project's runs (2026-11-23 and 2026-11-30) found
+round 1 seating two seats in 10 of the first read's 23 campaigns and
+four or five in 10, and two to five on this host in the second read's
+13: what controllers chose, never what serves, and only
+controlled runs, which the maintainer judges too expensive, would
+re-derive the number. On 2026-12-03 the maintainer ruled that it stays
+as it is, advisory and one project's. (Basis: measured, for the choices;
+judgment, accepted by the maintainer, for keeping it.)
 
 The abstraction-level lens counters mechanism creeping into a spec's
 binding sections, which is how specs grow (`docs/decisions/the-spec.md`;
@@ -331,7 +339,12 @@ campaign that wrote these rules, piloting the forecast lines, its
 terminal pass flagged `CONCLUSION-CHANGING` a round-2 stop resting on
 the controller's reading of one seat's forecast, and the operator ran a
 third round. (Basis: judgment, accepted by the
-maintainer; a single incident, 2026-10-29.) What would settle the cap
+maintainer; a single incident, 2026-10-29.) The two reads of real runs
+saw campaigns reach the cap in one of 23 and two of 13, and on
+2026-12-03 the maintainer ruled that the cap stays at four rounds, the
+reads recording what controllers chose rather than what serves. (Basis:
+measured, for the counts; judgment, accepted by the maintainer, for
+keeping it.) What would settle the cap
 stays open in `docs/backlog/campaign-early-stop-investigation.md`.
 
 Whether a multi-round campaign is net-positive was read from the
@@ -624,6 +637,7 @@ maintainer in its round readouts, for the question kind and the line.)
 
 ## Changes
 
+- 2026-12-03: the round-1 panel calibration and the cap of four rounds stay as they are by the maintainer's ruling, advisory and one project's, since the reads of real runs record what controllers chose, never what serves, and controlled runs to re-derive them cost too much; the cap's one approved test stays in the early-stop backlog item.
 - 2026-12-03: what round 0 buys is recorded, from a read of all 36 spec round-0 pre-passes in both re-audits and a replay of round 1 without it: panels would meet nearly every round-0 MAJOR, so the pass saves duplicate work at the merge, and whether that load crowds out design findings is left untested; dropping round 0 joins Rejected. No position changes; the backlog item that held these figures is closed.
 - 2026-12-03: whether any stop of the two reads on real code was overturned after code is recorded: of 31 campaigns that went to code, one borderline overturn after code began, a carried decision a run settled, two undetermined, and three overturns between the close and the code, three of the four resolving a decision the close had left open, and a further round judged unlikely to have caught the after-code overturn. No position changes.
 - 2026-12-02: the seat on another host follows the read-only rule and status check every seat does, its sandbox and approvals left to the operator's Codex config, no longer a forced read-only sandbox; because that sandbox did not hold under a config with the automatic approvals reviewer, and was stricter than the rule, refusing the scratch probes other seats run.

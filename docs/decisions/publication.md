@@ -31,8 +31,9 @@ committed text).
 
 **The outcome review.** Evidence for the README's claims comes from a
 retrospective outcome review whose method was fixed before its data was
-read. How and when crucible's calibrations are re-derived is open in
-`docs/backlog/skill-rewrite-reaudit.md`.
+read. Crucible's calibrations stay one project's, advisory, with no
+re-derivation scheduled (`docs/decisions/spec-campaign.md` § Panels and
+lenses, § Stop rule and cap; `docs/decisions/plans.md` § Task sizing).
 
 **Hosts and scope.** There is no supported host range: the README names
 the versions crucible was tested on. Host regressions are found through
@@ -153,6 +154,7 @@ search; the maintainer's preference, for keeping the name.)
 
 ## Changes
 
+- 2026-12-03: crucible's calibrations stay one project's with no re-derivation scheduled, in place of a pointer to the backlog item that held them open, since the maintainer ruled them kept: the reads of real runs record what controllers chose, never what serves, and controlled runs cost too much.
 - 2026-11-05: no supported host range, host regressions found through use and issues, and no core split from profiles; because the README makes no support promise and nobody has asked for a smaller core.
 - 2026-11-05: the name stays, the maintainer judging the differentiation sufficient, on one web search that is not legal clearance.
 - 2026-11-02: the gate showing no token figure is the campaign gate, the
