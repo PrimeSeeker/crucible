@@ -342,20 +342,21 @@ the 249 becomes 9 of 30 for an added mechanism, 11 of 53 for a rewrite and
 Each reader classed 18 of the 39 later findings, 15 of them the same, as the
 fix's text contradicting or breaking something else in the artifact or the
 code. A further case of the same kind that the fix had left uncovered was 6
-by one reader and 9 by the other, whose count takes in gaps left inside an
-added mechanism, at least 3 of the 9; 3 were on patched text by each. By the
-readers' judgement the smallest change answering the original finding would
-plausibly have avoided the later one in 11 and 19 of the 39, naming the same
-finding 8 times; a rule covering both cases was available when the fix was
-written, and would have avoided it, in 6 and 9, the same finding twice. The
-introducing item followed a remedy a seat had suggested in 20 and 25 of the
-39, and the text hit was the controller's own addition or wording in 17 and
-15. Each reader traced eight chains of repeated fixes to one passage, not
-the same eight, and they put three to five as ending on a removal or a
-rewrite from the passage's purpose with nothing above MINOR staked after,
-two or three on patches in the last round, and one or two with the operator.
-Two campaigns adopted a fresh look's re-shape between rounds, and the next
-round staked two MAJORs on each.
+by one reader and 9 by the other, which counted as such two fixes that added
+a duty and left a part of it undefined, classed apart by the first, and one
+the first classed with the contradictions; 3 were on patched text by each.
+By the readers' judgement the smallest change answering the original finding
+would plausibly have avoided the later one in 11 and 19 of the 39, naming
+the same finding 8 times; a rule covering both cases was available when the
+fix was written, and would have avoided it, in 6 and 9, the same finding
+twice. The introducing item followed a remedy a seat had suggested in 20 and
+25 of the 39, and the text hit was the controller's own addition or wording
+in 17 and 15. Each reader traced eight chains of repeated fixes to one
+passage, not the same eight, and they put three to five as ending on a
+removal or a rewrite from the passage's purpose with nothing above MINOR
+staked after, two or three on patches in the last round, and one or two with
+the operator. Two campaigns adopted a fresh look's re-shape between rounds,
+and the next round staked two MAJORs on each.
 
 So in those campaigns a fix that added a mechanism drew a later BLOCKER or
 MAJOR more often than a fix of any other shape; by the readers' judgement a
