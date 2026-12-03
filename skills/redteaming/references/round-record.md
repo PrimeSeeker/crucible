@@ -24,7 +24,7 @@ terminal-pass/ # the spec campaign's terminal pass
 
 ## Round record format
 
-Stop-rule inputs, cap arithmetic, parked and deferred minors and quorum status are all computed from the round records. A record's field layout and section titles are guidance; the process rules its fields state bind. Fields 1–2 are the preamble, before the first `##` heading; each later field is a `##` section under its title. Any record may add `## Rulings and corrections`: dated operator rulings on its decision asks and corrections to the record, entered after the round closed, and in a spec campaign any rulings list (`round-readout.md`) with its field-7 contents and any ask it raises, the state line unchanged.
+Stop-rule inputs, cap arithmetic, parked and deferred minors and quorum status are computed from the round records. A record's field layout and section titles are guidance; the process rules its fields state bind. Fields 1–2 are the preamble, before the first `##` heading; each later field is a `##` section under its title. Any record may add `## Rulings and corrections`: dated operator rulings on its decision asks and corrections to the record, entered after the round closed, and in a spec campaign any rulings list (`round-readout.md`) with its field-7 contents and any ask it raises, the state line unchanged.
 
 Fields, in order:
 

@@ -88,7 +88,9 @@ that round's own fix wave, its verifier writing `verifier-rulings.md`
 and a re-check `verifier-rulings-recheck.md`. A later ruling that no
 numbered round's fix list can then take waits for the campaign's close,
 whose readout names it, and is made before the handoff as a change after
-the close
+the close. In the plan phase, any ruling arriving after its round closed
+takes that path to the phase's close, the phase keeping its one fix wave
+and no wait
 (`skills/redteaming/references/round-readout.md`).
 
 **Readout coverage and the trace.** The delivered readout names every
@@ -507,6 +509,14 @@ goes on, so the pass follows the ruling on it. (Basis: judgment, accepted by the
 the call on the verified wave to the agent; the controller's calls in
 the spec campaign, told to the maintainer in its readouts, for the rest.)
 
+Since 2026-12-03 a plan phase's late ruling takes the path to the close.
+The spec campaign's path was written after three controllers met such a
+ruling with no stated path and improvised three procedures; the plan
+phase's case had not occurred, its readout going out before its terminal
+pass in 1 of 6 plan phases read, and a second fix wave or a wait would
+break the phase's one round. (Basis: judgment, the controller's
+proposal, accepted by the maintainer.)
+
 In the read of 2026-11-30 (§ Blind verification), 6 of the 10 spec
 campaigns that reached a terminal pass met a ruling after their last
 numbered round's fix list froze. Four took the rulings list and its
@@ -601,6 +611,7 @@ judgment.)
 
 ## Changes
 
+- 2026-12-03: in the plan phase, a ruling arriving after its round closed waits for the phase's close, whose readout names it, and is made before the handoff as a change after the close; because the late-ruling path covered the spec campaign alone, and the same gap there had made three controllers improvise three procedures.
 - 2026-12-01: the outcomes of the read of 2026-11-30 are recorded, its scope and limits stated once in § Blind verification: 62 verifier runs, 9 changing the artifact; every late ruling in a spec campaign taking the rulings list or needing none, one list passed by its verifier though it re-shaped a mechanism; 68 recorded readouts against the messages delivered, the shortened record once and the reverse five times; and 39 of 48 later-round MAJORs introduced by a fix wave. No position changes.
 - 2026-11-23: the verifier stays, no longer for now, on an agent's recommendation the maintainer accepted; because on 72 runs over 36 features of one code project it repaired unlanded fixes, breakage the wave brought and false claims at little cost, every catch with a full read coming and 60 runs changing nothing. What the same read showed of retired merge conservation, deferred minors and repeat hits is recorded, and changes no position.
 - 2026-11-20: only a repair's ask on the rulings list holds no pass; the cap's ask decides whether the campaign goes on and the pass follows its ruling, since the record said the opposite of the skill text, whose cap offers a round or a supersede that voids a pass dispatched before the answer.
