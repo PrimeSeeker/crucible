@@ -155,7 +155,8 @@ at round 0, so a case the file does not mark falls to continuing. That
 case is a second campaign on an unchanged file: an early split the
 operator declines at brainstorming's design step, bringing `design.md`
 back, continues the stopped campaign, nothing overwritten and its rounds
-counting on; the maintainer accepted the continuing on 2026-12-03. In the
+counting on; asked about that case after accepting the file test, the
+maintainer: "Yes, I guess" (2026-12-03). In the
 observed incident each of the three campaigns reviewed
 its own file (`folded.md`, `design.md`, `design-2.md`). An agent's
 proposal, which the maintainer accepted, its limits refined by the branch

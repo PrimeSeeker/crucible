@@ -39,6 +39,14 @@
   offered to simplify it; mostly a fact of the code or a run, not the
   spec, set the patch off (`docs/decisions/spec-campaign.md`
   § Stop rule and cap).
+- A very-small lane of 2026-12-03 (setting an earlier campaign's records
+  aside) showed the pattern on one sentence: three wordings of when the
+  rule fires, each telling a start from a resume, each met a further case
+  at the next review; a fresh look then replaced the classification with a
+  fact already on disk (the file a record names), which held. The review
+  loop's mechanics delayed that restructure by one full pass: the cleanup
+  wave cannot take a regression it introduces, and a change adopted from a
+  fresh look opens no wave, so it waited for a pass to confirm a lead.
 
 ## Follow-up
 
