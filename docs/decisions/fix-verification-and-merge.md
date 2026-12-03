@@ -326,21 +326,24 @@ round staked a BLOCKER or MAJOR on the text of 15 of the 37 items that added
 a mechanism, 11 of the 127 that patched an existing rule, 5 of the 46 that
 rewrote a passage, 1 of the 11 removals and none of the 27 with no design
 content; no item naming a single site drew one, of 47. The other reader, on
-every third item, found the same direction: adding a mechanism was 11 of the
-32 introducing items against 18 of the 76 sampled items with design content,
-a patch 15 against 37, a rewrite 6 against 19. The readers gave the
+every third item, found the same direction, by differences it judged within
+the noise of a sample that size: adding a mechanism was 11 of the 32
+introducing items against 18 of the 76 sampled items with design content, a
+patch 15 against 37, a rewrite 6 against 19. The readers gave the
 introducing item the same class for 24 of the 39 findings, and agreed for 34
-on whether it was a patch, for 37 where the second class is that of the text
-hit and not of the whole item. Six of the 15 they classed apart turn on a
-fix that replaced one mechanism with another, a shape the brief's classes
-did not place and the reader on the alternate role found behind 10 findings;
-counted as rewrites, the count over the 249 becomes 9 of 30 for an added
-mechanism, 11 of 53 for a rewrite and 11 of 127 for a patch.
+on whether it was a patch, for 37 where the class of the reader on the
+alternate role is that of the text hit and not of the whole item. Six of the
+15 they classed apart turn on a fix that replaced one mechanism with
+another, a shape the brief's classes did not place and the reader on the
+alternate role found behind 10 findings; counted as rewrites, the count over
+the 249 becomes 9 of 30 for an added mechanism, 11 of 53 for a rewrite and
+11 of 127 for a patch.
 
 Each reader classed 18 of the 39 later findings, 15 of them the same, as the
 fix's text contradicting or breaking something else in the artifact or the
 code. A further case of the same kind that the fix had left uncovered was 6
-by one reader and 9 by the other, 3 of them on patched text by each. By the
+by one reader and 9 by the other, whose count takes in gaps left inside an
+added mechanism, at least 3 of the 9; 3 were on patched text by each. By the
 readers' judgement the smallest change answering the original finding would
 plausibly have avoided the later one in 11 and 19 of the 39, naming the same
 finding 8 times; a rule covering both cases was available when the fix was
@@ -389,20 +392,21 @@ rule of that kind, the kind the later finding hit. In the two cases whose
 later finding hit the controller's own addition, no sample wrote that
 addition, under either reference; in one of the two the scorer marked five
 of the ten samples close calls, for a fallback or an order inside the one
-bound that another reader could count as a second rule. The changed text was
-shorter with the sentence in one case, a median of 778 words (752 to 966)
-against 1,105 (944 to 1,222), and little shorter in the other two, 918
-against 988 and 510 against 562. So no rule was written: where today's
-reference does not show a failure a rule has nothing to fix
+rule the sample wrote that another reader could count as a second rule. The
+changed text was shorter with the sentence in one case, a median of 778
+words (752 to 966) against 1,105 (944 to 1,222), and little shorter in the
+other two, 918 against 988 and 510 against 562. So no rule was written:
+where today's reference does not show a failure a rule has nothing to fix
 (`crucible:writing-skills` § Micro-test wording first), and the sentence did
 not move the one case that showed it. Each sample saw one finding in a clean
 context, where the three campaigns' controllers wrote 13 to 15 items in the
 same wave, so the test does not show how those additions arose; it had three
 cases, one model and five samples to an arm. Its prompts and replies hold
 the project's content and are not committed. (Basis: measured, for the test;
-judgment, an agent's call the maintainer has not ruled on, for writing no
-rule: the maintainer had approved writing none where today's reference did
-not over-build, which held for two of the three cases.)
+judgment, accepted by the maintainer, 2026-12-03, for writing no rule: an
+agent's call, the maintainer having approved beforehand writing none where
+today's reference did not over-build, which held for two of the three
+cases.)
 
 ### Blind verification
 
@@ -704,9 +708,10 @@ judgment.)
 - **A bound on what a fix adds, written where the controller authors the
   fix**: under test today's reference did not reproduce, on two of three
   cases, the additions it was to prevent, and the sentence did not move
-  the third (§ What a fix adds). It returns with a failure a test reproduces, such
-  as one from a controller writing a whole fix list. (Basis: measured;
-  judgment, an agent's call the maintainer has not ruled on.)
+  the third (§ What a fix adds). It returns with a failure a test
+  reproduces, such as one from a controller writing a whole fix list.
+  (Basis: measured; judgment, an agent's call to write no rule, accepted
+  by the maintainer, 2026-12-03.)
 
 ## Changes
 
