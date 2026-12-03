@@ -17,6 +17,8 @@ A **spec campaign** is an iterated loop on one artifact: dispatch a panel of fre
 
 **The artifact** is one spec or one plan at a fixed path and revision; every seat in a round reads that one revision. **The feature workspace** is `<repo>/.crucible/<feature-slug>/`, provisioned at brainstorm exit (if missing, run the provisioning step in `formats.md` § Feature workspace root and layout); records live under its `campaigns/spec/` or `campaigns/plan/`, their paths composed by plain path-join from the repo root. When this skill starts, read `skills/redteaming/references/round-record.md`; it and `formats.md` define every record and the workspace. If this skill and either file conflict, stop and report BLOCKED; never improvise a format.
 
+**A later campaign.** Where a spec campaign or plan phase starts, not resumes, on a directory holding an earlier one's records, first rename it `spec-<n>/` or `plan-<n>/`, `<n>` the next free number from 1; rules naming `campaigns/spec/` or `campaigns/plan/`, rehydration's included, mean the current campaign's.
+
 **State line.** Write each `round-NN/record.md`'s `state:` line (`round-record.md` § Round record format, field 2) at each phase boundary, each state only after that phase's outputs are on disk.
 
 **Rehydration** after compaction resumes from the workspace: the current round is the highest record number, and its state line says where to pick up. A fix list recorded while the state is short of `fix-applied`, or a rulings list with no verifier report of its own, is re-checked item by item against the artifact before any re-apply. A resume at `state: readout` delivers the recorded readout again, without its trace. In the plan phase or on the folded lane, re-read that route's reference first.

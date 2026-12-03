@@ -32,8 +32,10 @@ Gitignored files do not propagate across worktrees, so the workspace lives in on
         round-00/
         round-01/ ... round-NN/
         terminal-pass/
+      spec-<n>/       # an earlier campaign's, set aside
       plan/
         round-01/
+      plan-<n>/
     sdd/
       ledger.md
       reports/
