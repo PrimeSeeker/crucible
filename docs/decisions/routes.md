@@ -526,7 +526,7 @@ by one reader, the departures and the outgrowing that reader's
 judgment.)
 
 Since 2026-12-02 the lane's scoped re-reviewer runs on the default role,
-runs the covering tests the fix report names and reads the files the
+runs the focused tests covering each fix and reads the files the
 changed lines name or call. The controller applies each wave's fixes and
 writes the fix report, so a re-reviewer taking the report's quoted runs
 and reading only the diff checks the author's account of the author's
@@ -547,6 +547,21 @@ default role and the tests on the agent's recommendation, and the
 reading past the template's read scope on its further one. The role and
 the reading are not told apart. (Basis: a single incident; judgment,
 accepted by the maintainer.)
+
+Since 2026-12-03 those focused tests are the ones the fix report names
+or, where it names only a package-wide run, those that exercise or read
+the changed files, and the lane's fix report names each fix's focused
+tests apart from the gate run. Until then the re-reviewer was told to
+run the covering tests the report names within the suite bound, and the
+controller, who runs the gates at each wave, could name the full suite
+alone, which the bound forbids a seat to run. In one lane run on
+crucible itself the report named only the full suite; the re-reviewer
+said its instructions conflicted and ran the tests that read the
+changed documents instead. Either change alone would close that run's
+gap: the re-reviewer's holds whatever a report names, the report's
+removes the cause. The maintainer chose both and raised the word cap
+for them rather than cutting elsewhere. (Basis: a single incident;
+judgment, accepted by the maintainer.)
 
 ### The waiver
 
@@ -595,6 +610,7 @@ small preset or the waiver for its work.
 
 ## Changes
 
+- 2026-12-03: the very-small lane's re-reviewer runs the focused tests covering each fix, the report's or, where it names only a package-wide run, those exercising or reading the changed files, and the lane's fix report names focused tests apart from the gate run; because a report naming only the full suite left the re-reviewer a run the suite bound forbids, in one run.
 - 2026-12-02: the very-small lane's scoped re-reviewer runs on the default role, runs the covering tests the fix report names and reads the files the changed lines name or call, on the agent's recommendation the maintainer accepted; because on the lane the fix report is the controller's account of its own fix, and in one run a bounded-role re-reviewer taking it as given missed a defect while default-role ones told to check found one in each later wave.
 - 2026-12-02: the rest of SDD holds on the very-small lane unless the lane's reference says otherwise, and the skill's opening no longer says it applies only where the lane's section says so; because the lane's reference and `crucible:subagent-driven-development` § The very-small lane already took that default, the reference being written as a list of exceptions, and the narrow reading would drop every rule the reference does not repeat.
 - 2026-12-01: the outcomes of the read of 2026-11-30 are recorded: the lane's share and its branch-review findings; lane notes written without being shown departing from the approved design in 3 of 12, each disclosed, none called a mismatch by a goal check; no exclusion of something asked for found; a controller editing a committed note's Intent alone; and one lane outgrowing itself, unraised. No position changes.
