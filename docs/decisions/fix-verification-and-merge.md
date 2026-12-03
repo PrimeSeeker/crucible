@@ -341,8 +341,9 @@ case at the next read (`docs/backlog/tension-closing.md`).
 
 The test ran 20 samples on the default role, each a single fix implementer
 that could run nothing, given the rendered implementer template, the lane
-note, a module as it stood before one of the real waves and two of that
-wave's findings on it. The two cases came from one lane of a private code
+note, a module as it stood before one of the real waves and two findings
+open at that point of the review, in the first case one of them a minor
+the previous wave's re-review had left deferred. The two cases came from one lane of a private code
 project, a check fixed in four successive waves. Each ran in two arms of
 five: today's dispatch, and the same with the repeat mark, the rule and
 the diffs of the earlier commits the mark named. A third arm, the mark
@@ -374,9 +375,10 @@ unmeasured (`docs/backlog/tension-closing.md`). The samples and the scorer
 cost about 2.1 million tokens by the controller's tally; the prompts and
 replies hold the project's code and are not committed. (Basis: measured,
 for the test; judgment, for writing no rule, on the condition the
-maintainer approved beforehand, 2026-12-03, that the sentence is not
-written where the control does not show the failure or the rule does not
-move it.)
+maintainer approved beforehand, 2026-12-03: the sentence "is not written
+if the control does not add a case or the sentence does not move it". In
+the second case the samples on today's dispatch did add a special case,
+one covering both sites, so there the condition's second half decides.)
 
 ### What a fix adds
 
