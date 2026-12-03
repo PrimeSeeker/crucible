@@ -469,7 +469,8 @@ fixes that had waited on words, one putting 2 in and the other 20,
 the skills went from 47,405 words to 47,308: past the floor of 31 net,
 303 short of the aim of 400. Text written since 2026-11-03 holds almost
 only items a reader needs, so a line edit no longer makes room; room now
-comes from retiring rules or from the operator's ruling on the cap. The
+comes from retiring rules, from cutting restatements (the pass of
+2026-12-04, below) or from the operator's ruling on the cap. The
 procedure's 24 inventory and critic runs, 9 blind checks and its writer
 took about 3.5 million subagent tokens, most of them cached reads. The
 aim, the floor and keeping every rule were an agent's proposal, which the

@@ -554,6 +554,7 @@ judgment, accepted by the maintainer.)
 
 ## Changes
 
+- 2026-12-04: the roster of who raises premise findings is cut from the seat reference's preamble; because no seat or controller acts on it, which templates take § Premise findings settling who raises them.
 - 2026-12-02: the blind verifiers' report-file misses are accepted and no longer counted, their resume or marked save losing nothing where the controller's check runs, and the re-audit's counts of them move here from the closed backlog item; because the fix the count proposed, an absolute report path, was already in place, and the three seats of the read of 2026-11-30 that said they had no usable Write tool never called it. The verifier on the default role is rejected.
 - 2026-12-02: the deny list seen in force is recorded: the generated branch-reviewer and re-reviewer launched with it on Claude Code 2.1.334, the agent list showing their tools without the four artifact tools; whether the host refuses such a call stays untested. No position changes.
 - 2026-12-01: the outcome of the read of 2026-11-30 for the report-file exception is recorded: seats naming the clash fell from 18 of 275 to 10 of 255, most of the ten saying they followed the exception, and none skipped the file for the host's rule. No position changes.
