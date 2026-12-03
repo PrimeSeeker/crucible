@@ -457,7 +457,8 @@ was left to a run, and a fresh look in a child's campaign raised the
 umbrella case, which a further umbrella round could plausibly, but not
 likely, have caught. A further round plausibly would have caught several of the 10 corrections marked borderline, most by
 checking a claim against the code, and four of the first read's six
-re-patched a rule after the close (`docs/backlog/tension-closing.md`). So
+re-patched a rule after the close
+(`docs/decisions/fix-verification-and-merge.md` § Repeat hits). So
 on that project no stop the rule accepted is shown overturned after code
 by a defect its panels could have seen, and whether stopping later pays
 stays open (`docs/backlog/campaign-early-stop-investigation.md`). The first

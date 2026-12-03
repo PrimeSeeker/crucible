@@ -5,8 +5,8 @@ brainstorming 5618
 dispatching-parallel-agents 409
 finishing-a-development-branch 1335
 receiving-review 508
-redteaming 12058
-requesting-code-review 3617
+redteaming 12108
+requesting-code-review 3629
 subagent-driven-development 15401
 systematic-debugging 1898
 using-crucible 2421

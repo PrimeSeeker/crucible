@@ -54,7 +54,9 @@ rejected (`crucible:redteaming § Merge and finding hygiene`).
 **Repeat hits.** A finding that hits a passage an earlier round of the
 campaign already fixed takes a rewrite or removal of the passage, not
 another clause, adding no capability beyond what the finding requires
-(`skills/redteaming/references/fix-application.md`).
+(`skills/redteaming/references/fix-application.md`). A scoped amendment to
+a passage that an earlier amendment or a round's fix list changed is
+written the same way (`skills/redteaming/references/flip-paths.md`).
 
 **Blind verification after every wave.** After every apply but round 0's, MINOR-only
 waves included, the blind verifier receives the fix list and the diff,
@@ -310,6 +312,71 @@ after a fresh look, 2 by a further patch, and one by the operator
 redirecting the design. A line proxy put up to 270 merged findings on
 wave-written text, an upper bound that does not show repeats missed.
 (Basis: measured.)
+
+Since 2026-12-03 a scoped amendment follows the rule. A read of that day
+found four of the six corrections after a campaign's close that it marked
+borderline patching a rule again, one at its fifth edit, where the close
+had flagged the rule as patched four times and offered to simplify it;
+mostly a fact of the code or a run, not the spec, set the patch off (the
+read: `docs/decisions/spec-campaign.md` § Stop rule and cap). Nothing
+kept an amendment from adding one more clause. The controller can see the
+repeat: the passage carries an amendment marker, or a round record's fix
+list names it, and the workspace keeps those records until Finish. The
+wording is the campaign rule's, which the test of 2026-11-06 covered on
+spec passages with their earlier fixes laid out. Nothing tested it on an
+amendment, which no blind verifier checks, so a rewrite there is checked
+by its controller and by the reviews that read the amended spec. The
+containment test is unchanged: a rewrite that redefines a mechanism is
+still a supersede (`skills/redteaming/references/flip-paths.md`). (Basis:
+measured, for the read; judgment, an agent's proposal the maintainer
+accepted, 2026-12-03, for the rule.)
+
+The same day the rule was tested for branch-review fix waves and not
+written. There the fixer is a fresh implementer who cannot know what
+earlier waves changed, so the design had the controller mark a finding on
+what an earlier wave of the review changed as a repeat, the mark carrying
+the rule. The ground was two features of the re-audit of 2026-11-23 and
+one lane on crucible itself, where each wave's special case met a further
+case at the next read (`docs/backlog/tension-closing.md`).
+
+The test ran 20 samples on the default role, each a single fix implementer
+that could run nothing, given the rendered implementer template, the lane
+note, a module as it stood before one of the real waves and two of that
+wave's findings on it. The two cases came from one lane of a private code
+project, a check fixed in four successive waves. Each ran in two arms of
+five: today's dispatch, and the same with the repeat mark, the rule and
+the diffs of the earlier commits the mark named. A third arm, the mark
+without the rule, was built and not run.
+
+- In the first case the real fix had written a hand-set list, and the
+  next re-review found a member missing. All ten samples derived the set
+  from a general property, and all ten, run on a probe for the missing
+  member, refused it.
+- In the second the real fix had corrected one of two sites comparing the
+  same values, and the next re-review found the other. All five samples on
+  today's dispatch covered both sites. Two of the five with the rule did;
+  the other three named the second site as a sibling and left it open.
+  None of the ten replaced the comparisons with one.
+
+So today's dispatch reproduced neither failure, and the rule moved no fix
+toward a rewrite. The second case's difference is a direction on five
+samples an arm, not a rate, and no reply says the rule's capability clause
+caused it. A blind scorer on the default role scored the replies' code
+from a rubric; the controller ran the first case's probes, read the
+changed functions of every second-case reply and corrected one of the
+scorer's 20 rows. The limits: one project and one lane; samples that ran
+no test; two findings a sample, not a wave's whole list; and each finding
+came with a remedy, which named the general property in the first case
+and the special case in the second. The real fixes were the lane
+controller's, written mid-run, which no sample reproduces: what recurred
+there may owe more to who wrote the fix than to a missing rule, which is
+unmeasured (`docs/backlog/tension-closing.md`). The samples and the scorer
+cost about 2.1 million tokens by the controller's tally; the prompts and
+replies hold the project's code and are not committed. (Basis: measured,
+for the test; judgment, for writing no rule, on the condition the
+maintainer approved beforehand, 2026-12-03, that the sentence is not
+written where the control does not show the failure or the rule does not
+move it.)
 
 ### What a fix adds
 
@@ -713,8 +780,16 @@ judgment.)
   reproduces, such as one from a controller writing a whole fix list.
   (Basis: measured; judgment, an agent's call to write no rule, accepted
   by the maintainer, 2026-12-03.)
+- **The Repeat hits rewrite in branch-review fix waves, by a repeat mark
+  in the wave's findings list**: under test today's fix dispatch
+  reproduced neither of two recorded failures, and the rule moved no fix
+  toward a rewrite (§ Repeat hits). It returns with a failure a test
+  reproduces. (Basis: measured; judgment, on the condition the maintainer
+  approved beforehand, 2026-12-03.)
 
 ## Changes
+
+- 2026-12-03: a scoped amendment to a passage an earlier amendment or a round's fix list changed takes the Repeat hits rewrite, because four of six borderline corrections after a campaign's close had patched a rule again; the same rewrite for branch-review fix waves was tested and is listed as rejected, today's fix dispatch reproducing neither recorded failure in 20 samples and the rule moving no fix toward a rewrite (§ Repeat hits).
 
 - 2026-12-03: a read of what kind of fix introduced later rounds' findings and a wording test of a bound on what a fix adds are recorded, the bound listed as rejected; because in one code project's campaigns a fix adding a mechanism drew a later finding more often than a fix of any other shape and a patch seldom left the next case uncovered, and under test today's reference did not reproduce the additions the bound was to prevent on two of three cases, the bound changing nothing on the third.
 - 2026-12-03: in the plan phase, a ruling arriving after its round closed waits for the phase's close, whose readout names it, and is made before the handoff as a change after the close; because the late-ruling path covered the spec campaign alone, and the same gap there had made three controllers improvise three procedures.

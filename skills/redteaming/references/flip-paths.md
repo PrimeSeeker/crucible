@@ -8,7 +8,7 @@ These paths govern that content and binding-by-construction contract content; a 
 
 **Scoped amendment** (the default, for a correction inside a mechanism that stands):
 
-1. amend the spec in place, with an amendment marker at the changed content;
+1. amend the spec in place, with an amendment marker at the changed content. A passage that already carries a marker, or that a round's fix list changed, is rewritten from what it is for, or removed, rather than given another clause: the result still does what those changes required, unless the correction overturns them, and adds no capability beyond what the correction requires;
 2. patch the plan to match, the same patch re-pinning the plan header's spec pointer to the amended revision (a folded document keeps `Spec: this document`);
 3. point in-flight seats at the patch: tell an implementer resumed in an open task's fix wave to re-read its task section; name each amendment commit in the dispatch of every task-loop review, re-review and adjudication whose range holds it, and to the branch reviewer beside the range of a task completed branch review only; any other change in that range to the plan, a folded document or the spec is a finding;
 4. continue: no new spec campaign or plan phase.

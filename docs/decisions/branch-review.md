@@ -10,7 +10,7 @@
 
 **Leads and questions.** `Questions` items from task reviewers and implementers, and the other items `skills/subagent-driven-development/references/what-a-report-voices.md` routes as leads, reach the branch reviewer as leads, ledger lines under `## Deferred minors` marked `lead:`. It rules on each, CONFIRMED, RECOMMENDED or LEFT, instead of triaging it; a lead it confirms as an intent or scope gap opens a wave whatever its staked severity, and a pass that leaves one unruled is missing a verdict. Its own `Questions` items go under the ledger's `## Questions`, which its card does not carry, though its read of the ledger may reach them (§ Why, The ledger's questions; `skills/requesting-code-review/SKILL.md` § The branch-review loop; `skills/requesting-code-review/code-reviewer.md` § Execution Trail; `skills/subagent-driven-development/references/what-a-report-voices.md`).
 
-**The loop.** A fix wave opens on a BLOCKER or MAJOR or a lead confirmed as an intent or scope gap, and otherwise only as the cleanup wave or for a ruling or requested work (below): one fresh implementer with the complete findings list, then a scoped re-review, disputes ruled as `docs/decisions/adjudication.md` states. A wave that leaves no BLOCKER or MAJOR open is followed by a full-scope pass, and the pass that ends the review is the branch review's terminal pass, a branch-reviewer dispatch. The cap is three waves, every wave counting; a finding that would need a fourth goes to the operator as a decision ask. A premise finding is a decision ask, not an open BLOCKER or MAJOR, and holds no merge gate by itself. Off the very-small lane a DRIFT finding is a decision ask to the operator, revert or repair; on the lane, drift from the note is a wave finding. A red suite at SDD's Finish is a BLOCKER that opens a wave. A conflict the controller resolves by hand, in a rebase or at the merge, takes a full-scope pass on the result before landing (`skills/subagent-driven-development/references/finish.md`, step 5). Fixes are never the controller's, the very-small lane excepted (`crucible:requesting-code-review § The branch-review loop`; `skills/subagent-driven-development/references/drift.md`).
+**The loop.** A fix wave opens on a BLOCKER or MAJOR or a lead confirmed as an intent or scope gap, and otherwise only as the cleanup wave, for a ruling or requested work (below) or for a change the controller adopts from a fresh look: one fresh implementer with the complete findings list, then a scoped re-review, disputes ruled as `docs/decisions/adjudication.md` states. A wave that leaves no BLOCKER or MAJOR open is followed by a full-scope pass, and the pass that ends the review is the branch review's terminal pass, a branch-reviewer dispatch. The cap is three waves, every wave counting; a finding that would need a fourth goes to the operator as a decision ask. A premise finding is a decision ask, not an open BLOCKER or MAJOR, and holds no merge gate by itself. Off the very-small lane a DRIFT finding is a decision ask to the operator, revert or repair; on the lane, drift from the note is a wave finding. A red suite at SDD's Finish is a BLOCKER that opens a wave. A conflict the controller resolves by hand, in a rebase or at the merge, takes a full-scope pass on the result before landing (`skills/subagent-driven-development/references/finish.md`, step 5). Fixes are never the controller's, the very-small lane excepted (`crucible:requesting-code-review § The branch-review loop`; `skills/subagent-driven-development/references/drift.md`).
 
 **Changes that ride a wave.** An improvement the controller adopts, an operator's ruling and work the operator asked for enter a wave's findings list as labelled changes, applied or declined with a reason; with no defect to confirm, none is answered NOT CONFIRMED or disputed. A declined ruling or requested change goes back to the operator in the next close readout; a declined improvement is work left open (`crucible:requesting-code-review § The branch-review loop`; `skills/subagent-driven-development/references/very-small-lane.md`; `docs/decisions/records-and-workspace.md`).
 
@@ -170,6 +170,23 @@ words. A declined ruling or requested change goes back to the operator
 in the next readout rather than into the open items. (Basis:
 measured, for the audit's finding; judgment, accepted by the
 maintainer.)
+
+A change the controller adopts from a fresh look
+(`docs/decisions/model-roles-and-effort.md` § A fresh look) rode a wave
+like any improvement and opened none. On one lane of 2026-12-03 a fresh
+look proposed replacing a rule's classification after three wordings of
+it had each met a further case; with the cleanup wave spent, the
+restructure waited for a full-scope pass to confirm a lead before a wave
+could take it, by that lane's own open item. Since that day such a
+change opens a wave, counted against the cap like any other. A second
+look at the same problem is the operator's, and a change altering what
+the operator approved is a decision ask
+(`skills/subagent-driven-development/references/fresh-look.md`), so the
+controller opens at most one wave a problem this way. The case against,
+as put to the maintainer: it lets a controller open a wave on its own
+judgment, through a seat on the alternate role. (Basis: a single
+incident; judgment, an agent's proposal the maintainer accepted,
+2026-12-03.)
 
 ### Leads keep the task review's guards
 
@@ -522,6 +539,7 @@ accepted by the maintainer.)
 
 ## Changes
 
+- 2026-12-03: a change the controller adopts from a fresh look opens a wave, counted against the cap, no longer only riding one; because on one lane a fresh look's restructure waited a full-scope pass for a lead to be confirmed before a wave could take it.
 - 2026-12-02: the full-scope pass after every wave and the ledger's `## Questions` read by later passes both stay, the questions the read of 2026-11-30 reopened closed by the maintainer's rulings; because no wave introduced any of the four later MAJORs the two reads traced, so a later pass is a second opinion, and a wave can itself bring a MAJOR only a full pass sees, so the pass follows each wave; and because the questions' threat is anchoring, with no effect on record, in the maintainer's judgment probably not actionable without a randomized trial. At most one later pass, later passes relying on earlier ones for files no wave touched, and a file of the questions' own are rejected.
 - 2026-12-02: record corrections reach any document that instructs no agent, a decision record or documentation that binds no work or an open item no feature in flight has taken as its incoming document, and add nothing beyond the finding; because half the corrections of the read of 2026-11-30 went beyond the old letter, four to reference documents, and "binds no work" had failed once as a judgment on an open item.
 - 2026-12-02: a record correction lands only once the tests and checks that read its document pass on it, one that cannot be made to pass staying a deferred minor; because a correction committed with no check run broke the suite, caught only at Finish at the cost of a wave.

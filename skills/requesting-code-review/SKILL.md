@@ -42,6 +42,7 @@ A review missing a verdict (a pass that leaves a lead it was handed unruled, a r
 - a premise ruling that `skills/redteaming/references/premise-asks.md` sends to a branch-review wave;
 - the operator's ruling to repair an `unstated break`;
 - work the operator's close-readout answer asks for, where the spec and plan already require it or the readout listed it as a minor, improvement or lead; other work is new scope, a feature of its own;
+- a change you adopt from a fresh look, as a labelled change;
 - a drift repair, which rides the next fix wave, opening one where none is open, never before the first full-scope pass;
 - the cleanup wave (below).
 
