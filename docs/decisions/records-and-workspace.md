@@ -130,16 +130,32 @@ umbrella's landing, its source followed by its directory (`Spec (spec-1)`,
 so the branch reviewer's rule for spec-phase items still applies), a stale
 item being dropped at the close readout like any other. An unruled premise
 ask is among it, since it bears on the request or the Intent, which a
-successor keeps, and only the operator drops one. Its contained amendments
-are not: they were applied to a plan since replaced, and seeded as rulings
-they would read as rulings the code contradicts. A resume after
-compaction re-invokes the skill and sets nothing aside, since setting a
-live campaign aside would restart it at round 0; every other start does,
-a supersede taken inside a running campaign included. The plan phase
-takes the rule too, a successor plan's phase writing the same
-`round-01/`. An agent's proposal, which the maintainer accepted, its
-limits refined by the branch review. (Basis: measured, one observed case;
-judgment, accepted by the maintainer.)
+successor keeps, and only the operator drops one; it counts as open while
+the brainstorm decision record, which every later ruling enters and which
+is never set aside, holds no ruling on it, since a set-aside record cannot
+show a ruling given after it. Its contained amendments are not: they were
+applied to a plan since replaced, and seeded as rulings they would read as
+rulings the code contradicts. The plan phase takes the rule too, a
+successor plan's phase writing the same `round-01/`.
+
+What tells an earlier campaign's records from the current one's is the
+file their headers name. Every route to a second campaign the skills
+define reviews another file (a supersede's `design-2.md` or `plan-2.md`,
+an unfold's `design.md`, an early split's `umbrella.md`), while a
+continuation, after compaction, in a new session or after an
+interruption, reviews the same one. Three wordings that asked the
+controller to tell a start from a resume each met a further case at the
+next review: a supersede taken inside a running campaign, then a new
+session continuing one; a fresh look found the difference already on
+disk, in the field every record's header carries. A wrong continuation
+loses nothing on disk, while a wrong set-aside restarts a live campaign
+at round 0, so a case the file does not mark falls to continuing. That
+case is a second campaign on an unchanged file, which no defined route
+produces; in the observed incident each of the three campaigns reviewed
+its own file (`folded.md`, `design.md`, `design-2.md`). An agent's
+proposal, which the maintainer accepted, its limits refined by the branch
+review and a fresh look. (Basis: measured, one observed case; judgment,
+accepted by the maintainer.)
 
 ### What is committed
 
@@ -386,7 +402,7 @@ worktree. (Basis: judgment, accepted by the maintainer.)
 
 ## Changes
 
-- 2026-12-03: a spec campaign or plan phase starting on one workspace, other than by a resume after compaction, first renames the earlier one's records `campaigns/spec-<n>/` or `plan-<n>/`, and what they left open reaches Setup's ledger or an umbrella's landing; because a later campaign wrote over the earlier one's records, a re-audit finding one round record lost.
+- 2026-12-03: a spec campaign or plan phase whose directory holds records naming another file first renames that directory `campaigns/spec-<n>/` or `plan-<n>/`, and what they left open reaches Setup's ledger or an umbrella's landing; because a later campaign wrote over the earlier one's records, a re-audit finding one round record lost.
 - 2026-11-28: where the answer chose a local merge and the base already holds commits the branch lacks, Finish brings the base in before its suite, the fast-forward's refusal staying the guard; because a base already moved cost a suite run on a tree that never lands, and a controller set the binding order aside for it.
 - 2026-11-24: SDD Finish deletes the feature workspace after finishing, no longer before it, a discard taking finishing's own typed confirmation, and finishing's local merge is a fast-forward, a moved base coming into the branch first and Finish's suite running again; because a conflict or a red merged result at finishing's merge surfaced on the base, where no review reads, after the workspace was gone.
 - 2026-11-19: the close readout gives the controller's call to keep or drop each deferred minor, lead and `## Questions` item, which the operator's answer may change, in place of a proposal; parked BLOCKER or MAJOR findings, unruled premise asks and open `unstated break` asks keep a proposal and are never the controller's to drop; because in a read of sixteen sessions of one code project 29 such choices drew one departure.
