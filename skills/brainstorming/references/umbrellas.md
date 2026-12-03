@@ -40,7 +40,7 @@ An umbrella lands before its first child, through `crucible:finishing-a-developm
 
 1. Where a campaign ran, check its round records and readouts and name any gap in the campaign's close readout.
 2. Note each premise finding still open as `open premise ask: <the ask>` in the first unmarked entry of the umbrella's own Children list, after what that child must deliver, and add it to the landing ask (`skills/redteaming/references/premise-asks.md` § Premise findings, The ask and The ruling). The landing does not wait for a ruling; one given before landing takes its route there and drops the note.
-3. Add every other open decision ask to the landing ask. Send the work left open (the kinds under **What earlier phases left open** in `skills/subagent-driven-development/references/setup.md`, the campaign's `deferred-minor` entries, and those asks unruled at the landing) where `formats.md` § Open items sends it, an in-repository home's committed on this branch; if the project names no home, the landing ask asks where, and step 4 waits for the answer.
+3. Add every other open decision ask to the landing ask. Send the work left open (the kinds under **What earlier phases left open** in `skills/subagent-driven-development/references/setup.md`, the `deferred-minor` entries of the campaign and any it set aside, and those asks unruled at the landing) where `formats.md` § Open items sends it, an in-repository home's committed on this branch; if the project names no home, the landing ask asks where, and step 4 waits for the answer.
 4. Delete the umbrella's workspace (`formats.md` § Feature workspace root and layout, Lifecycle).
 5. For a nested umbrella, mark its entry in its parent `umbrella`, in the same landing.
 

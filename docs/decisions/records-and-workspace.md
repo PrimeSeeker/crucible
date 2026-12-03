@@ -4,7 +4,7 @@
 
 **The feature folder.** A feature commits its spec and, on the standard route, its plan in one feature folder on the feature branch, where agents in other checkouts can read them: `docs/crucible/<YYYY-MM-DD>-<slug>/` by default, a root the project's instruction files name overriding the default, found by a birth step and a resolve step (`skills/redteaming/references/formats.md` § Feature folder). The spec is the agents' coordination artifact (`docs/decisions/the-spec.md`). A shipped spec is never silently edited: it stays as the forensic record, the exception being an umbrella's `umbrella.md`, edited in place until it closes (`docs/decisions/umbrellas.md`). In a pull request, the operator is asked whether the files the branch adds to its feature folder go in, told first that the branch's commits carry them anyway; an umbrella's own pull request leaves `umbrella.md` off that list (`crucible:finishing-a-development-branch § Step 5: Execute Choice`).
 
-**The workspace.** A feature's process records live in `.crucible/<slug>/` at the root of the checkout the controller works in, ignored through a `.crucible/.gitignore` written by a prose provisioning step, with no host `.gitignore` edited (`skills/redteaming/references/formats.md` § Feature workspace root and layout). Nothing in it is committed or archived, and `.crucible/` holds workspaces only. SDD Setup looks for the workspace before its worktree and provisioning steps (`skills/subagent-driven-development/references/setup.md`). A workspace's life has three ends, SDD Finish, an umbrella's landing and the feature's abandonment, and each deletes it, at the first two only once the work left open has gone to its home or been dropped; an umbrella's closing review keeps one of its own. A workspace lost mid-feature restarts the in-flight phase from the committed spec or plan and `git log`. A later spec campaign or plan phase on the same workspace first sets the earlier one's records aside under a numbered name, and SDD's Setup seeds the ledger from them too (`crucible:redteaming` § Inputs and state; `skills/subagent-driven-development/references/setup.md`).
+**The workspace.** A feature's process records live in `.crucible/<slug>/` at the root of the checkout the controller works in, ignored through a `.crucible/.gitignore` written by a prose provisioning step, with no host `.gitignore` edited (`skills/redteaming/references/formats.md` § Feature workspace root and layout). Nothing in it is committed or archived, and `.crucible/` holds workspaces only. SDD Setup looks for the workspace before its worktree and provisioning steps (`skills/subagent-driven-development/references/setup.md`). A workspace's life has three ends, SDD Finish, an umbrella's landing and the feature's abandonment, and each deletes it, at the first two only once the work left open has gone to its home or been dropped; an umbrella's closing review keeps one of its own. A workspace lost mid-feature restarts the in-flight phase from the committed spec or plan and `git log`. A later spec campaign or plan phase on the same workspace first sets the earlier one's records aside under a numbered name, and what they left open reaches SDD's Setup or an umbrella's landing (`crucible:redteaming` § Inputs and state; `skills/subagent-driven-development/references/setup.md`; `skills/brainstorming/references/umbrellas.md` § Landing).
 
 **What is committed.** A feature's committed record is its spec, its plan and its commit messages, and its open items where the project's home for them is in the repository. Nothing summarizes a campaign or a feature into the repository, and nothing parses records to assemble one: open items list work left open, each with its source, not what the feature did. The records' process rules still bind, and their layout is guidance. The session transcripts hold the raw records for as long as the host keeps them (`README.md` § What it writes into your repository).
 
@@ -125,10 +125,15 @@ from the text, not seen. Renaming the earlier directory at a campaign's
 start changes no path a seat or template uses; numbering every campaign
 from its start would have changed the generated templates' report paths,
 and carrying the round count over would have broken round 0 and the cap's
-arithmetic. Its open items reach the ledger as the current campaign's do,
-a stale one being the branch reviewer's to rule on like any other. The
-plan phase takes the rule too, a successor plan's phase writing the same
-`round-01/`. An agent's proposal, which the maintainer accepted. (Basis:
+arithmetic. Only what the earlier campaign left open reaches the ledger,
+or an umbrella's landing, its directory named as its source, a stale item
+being dropped at the close readout like any other; its rulings and
+premise asks bore on an artifact since replaced, and seeded as the
+current campaign's, a superseded plan's amendment would read as a ruling
+the code contradicts. A start is a handoff into the skill, since a
+controller re-invokes it after compaction to resume, and setting a live
+campaign aside would restart it at round 0. The plan phase takes the rule
+too, a successor plan's phase writing the same `round-01/`. An agent's proposal, which the maintainer accepted. (Basis:
 measured, one observed case; judgment, accepted by the maintainer.)
 
 ### What is committed
@@ -376,7 +381,7 @@ worktree. (Basis: judgment, accepted by the maintainer.)
 
 ## Changes
 
-- 2026-12-03: a later spec campaign or plan phase on one workspace first renames the earlier one's records `campaigns/spec-<n>/` or `plan-<n>/`, and Setup seeds the ledger from them; because a later campaign wrote over the earlier one's records, a re-audit finding one round record lost.
+- 2026-12-03: a spec campaign or plan phase a handoff starts on one workspace first renames the earlier one's records `campaigns/spec-<n>/` or `plan-<n>/`, and what they left open reaches Setup's ledger or an umbrella's landing; because a later campaign wrote over the earlier one's records, a re-audit finding one round record lost.
 - 2026-11-28: where the answer chose a local merge and the base already holds commits the branch lacks, Finish brings the base in before its suite, the fast-forward's refusal staying the guard; because a base already moved cost a suite run on a tree that never lands, and a controller set the binding order aside for it.
 - 2026-11-24: SDD Finish deletes the feature workspace after finishing, no longer before it, a discard taking finishing's own typed confirmation, and finishing's local merge is a fast-forward, a moved base coming into the branch first and Finish's suite running again; because a conflict or a red merged result at finishing's merge surfaced on the base, where no review reads, after the workspace was gone.
 - 2026-11-19: the close readout gives the controller's call to keep or drop each deferred minor, lead and `## Questions` item, which the operator's answer may change, in place of a proposal; parked BLOCKER or MAJOR findings, unruled premise asks and open `unstated break` asks keep a proposal and are never the controller's to drop; because in a read of sixteen sessions of one code project 29 such choices drew one departure.
