@@ -13,10 +13,10 @@
   two in 13 reached the cap.
 - A read of 2026-12-03 showed no stop of those campaigns overturned after
   code by a defect its panels could have seen: of 31 that went to code,
-  one borderline overturn after code began, a decision the close had left
-  open to the operator and a run settled, which no further round would
-  have caught in the reader's judgment, since the seats' forecasts judge
-  the spec as written and do not price an open ask; two cases stayed
+  one borderline overturn after code began: a decision the close had left
+  open to the operator, which the seats' forecasts, judging the spec as
+  written, do not price; a run settled it, and in the reader's judgment a
+  further round was unlikely to catch it. Two cases stayed
   undetermined, a rule left to the first real run and the umbrella case
   below (`docs/decisions/spec-campaign.md` § Stop rule and cap). So
   stopping earlier is not shown to cost; whether stopping later pays is
