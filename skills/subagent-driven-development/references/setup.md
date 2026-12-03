@@ -17,7 +17,7 @@ Then run the project setup and the clean baseline there, unless `crucible:using-
 
 Read the plan once, its spec pointer included (the header line naming the pinned spec and what the pin makes binding), and create a todo per task.
 
-Then, before any task, seed the ledger from the records of the phases that ran: the plan record (`campaigns/plan/round-01/record.md`), the spec campaign's records and the brainstorm decision record; records an earlier campaign set aside (`campaigns/spec-<n>/`, `plan-<n>/`) seed only the last two forms below, their directory as `<source>` or `<phase>`. Seed each item once; on resume, only what the ledger lacks.
+Then, before any task, seed the ledger from the records of the phases that ran: the plan record (`campaigns/plan/round-01/record.md`), the spec campaign's records and the brainstorm decision record; records an earlier campaign set aside (`campaigns/spec-<n>/`, `plan-<n>/`) seed what they left open, every form below but the first, each source or phase followed by their directory, as `Spec (spec-1)`. Seed each item once; on resume, only what the ledger lacks.
 
 - Each `Contained amendment:` item of the plan record's `## Fix list`: under `## Adjudication rulings`, as one of your rulings in the item's form, with the reason and why it is contained, from its merged entry's ruling, beside it.
 - Each premise ask open in the plan record or the brainstorm decision record, or carried by the spec campaign's close (`skills/redteaming/references/premise-asks.md`): there too, as open.
