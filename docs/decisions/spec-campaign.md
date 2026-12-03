@@ -360,8 +360,8 @@ read, against 4 of 21; in all three every seat of the stop round had
 forecast no overturn, and what was wrong was the controller's judgment
 that the stop round's wave, or the rulings applied after it, re-shaped
 nothing. No stop was called against a seat's forecast of an overturn. No
-overturn after code was found in the task reviews or in the six spec
-amendments made during execution, all ruled contained by the controller;
+overturn after code was found in the task reviews or in the spec and plan
+amendments made after the close, all ruled contained by the controller;
 the branch reviews were read later (below). Merged MAJORs, premise findings
 counted among them, came to about 6.2 per campaign in round 1, 3.2 in
 round 2, 1.6 in round 3 and 1.0 in round 4, among the rounds merged. A
@@ -383,19 +383,26 @@ narrowed, an overturn only on one reading of the phrase, in an umbrella
 that lets its children flip its decisions. Between the close and the
 first code three overturned one: two settled questions the campaign had
 carried open to the operator, and the terminal pass found the third from
-the spec, closed by a scoped amendment. Of the rest, 112 added to or
-corrected the design, leaving a mechanism's shape standing, and 51 were
-defects in the code alone; in the second read's branch reviews
-the one finding aimed at the design corrected a rule's stated reason, the
-rule standing. In the readers' judgment no further panel round would have
-caught the after-code cases, whose deciding input was a run or the
-operator; one plausibly would have caught several of the 10 corrections
-marked borderline, most by checking a claim against the code, and four of
-the first read's six re-patched a rule after the close
-(`docs/backlog/tension-closing.md`). So no valid stop on that project is
-shown overturned after code, and whether stopping later pays stays open
-(`docs/backlog/campaign-early-stop-investigation.md`). (Basis: measured,
-one reader per read, each class a reader's judgment.)
+the spec, closed by a scoped amendment. So three of the four overturns
+resolved a decision the close had left open, all three in the first
+read's runs, before the controller waited for such answers ahead of the
+terminal pass (below); the seats' forecasts judge the spec as written, and
+do not price an open ask. Of the rest, 112 added to or corrected the
+design, leaving a mechanism's shape standing, and 51 were defects in the
+code alone; in the second read's branch reviews the one MAJOR aimed at
+the design corrected a rule's stated reason, the rule standing. In the
+readers' judgment no further panel round would have caught the after-code
+cases, whose deciding input was a run or the operator; one plausibly would
+have caught several of the 10 corrections marked borderline, most by
+checking a claim against the code, and four of the first read's six
+re-patched a rule after the close (`docs/backlog/tension-closing.md`). So
+on that project no stop the rule accepted is shown overturned after code
+by a defect its panels could have seen, and whether stopping later pays
+stays open (`docs/backlog/campaign-early-stop-investigation.md`). The first
+read took task and branch findings as the controller relayed them, so a
+finding it never relayed that changed no file is missed; the second took
+the rulings of seven partly rebuilt ledgers from the transcripts. (Basis:
+measured, one reader per read, each class a reader's judgment.)
 
 The hypothesis-specs umbrella asked that a seat be able to say the spec,
 or the goal behind it, is wrong without costing a fix wave, so a premise
@@ -565,7 +572,7 @@ maintainer in its round readouts, for the question kind and the line.)
 
 ## Changes
 
-- 2026-12-03: whether any stop of the two reads on real code was overturned after code is recorded: of 31 campaigns that went to code, one borderline overturn after code began, a carried decision a run settled, two undetermined, and three overturns between the close and the code, none of the after-code cases one a further round would have caught in the readers' judgment. No position changes.
+- 2026-12-03: whether any stop of the two reads on real code was overturned after code is recorded: of 31 campaigns that went to code, one borderline overturn after code began, a carried decision a run settled, two undetermined, and three overturns between the close and the code, three of the four resolving a decision the close had left open, and none of the after-code cases one a further round would have caught in the readers' judgment. No position changes.
 - 2026-12-02: the seat on another host follows the read-only rule and status check every seat does, its sandbox and approvals left to the operator's Codex config, no longer a forced read-only sandbox; because that sandbox did not hold under a config with the automatic approvals reviewer, and was stricter than the rule, refusing the scratch probes other seats run.
 - 2026-12-02: the terminal pass's wait stays, the question the read of 2026-11-30 reopened closed by the maintainer's ruling; because four of the six answers it waited for changed the artifact, so four passes would otherwise have read text about to change.
 - 2026-12-01: the outcomes of the read of 2026-11-30 are recorded: 13 campaigns on real code, their rounds and seats, the terminal pass flagging 3 of 10 stop bases, each a controller's judgment that the stop round re-shaped nothing where every seat forecast no overturn, and no overturn after code found; and the terminal pass's wait, held in 6 of 10 campaigns for 31 hours, two of its answers changing nothing. No position changes.
