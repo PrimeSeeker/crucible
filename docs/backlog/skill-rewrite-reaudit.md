@@ -47,8 +47,6 @@
     exclusions fired in none of about 9 applications in the second; the
     waves' line counts the readout trace lost were measured from git,
     and whether their loss reached a later stage was not read.
-  - Whether a stop was overturned after code
-    (`campaign-early-stop-investigation.md`).
 - Crucible's calibrations (four or five seats in a large new spec's first
   round, the cap of four rounds, plan sizes) come from one project, and
   were meant to be re-derived before reuse elsewhere; the README says where

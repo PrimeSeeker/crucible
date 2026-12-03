@@ -32,6 +32,13 @@
   bounds; the controller's own fix reports on the very-small lane, 32
   items, named no cause and siblings for 5, though the lane holds them to
   the same contract. The classification is one reader's.
+- Rules are re-patched after a campaign's close too. In a read of
+  2026-12-03 over the same project's runs on 0.33.1, four of the six
+  post-close corrections marked borderline patched a rule again, one at
+  its fifth edit, where the close had flagged it as patched four times and
+  offered to simplify it; mostly a fact of the code or a run, not the
+  spec, set the patch off (`docs/decisions/spec-campaign.md`
+  § Stop rule and cap).
 
 ## Follow-up
 
