@@ -415,6 +415,18 @@ role, where no re-reviewer had missed (0 of 37 in the re-audit of
 save. (Basis: measured, from the four seats' transcripts; judgment, the
 controller's proposal, accepted by the maintainer.)
 
+Since 2026-12-07 § Report file also covers a host that asks for the full
+report in the reply: the seat writes the file first all the same, then
+replies as its template asks. On one code project's feature (2026-12-04
+and 05), one seat wrote no file and returned the whole report, having
+read a conflict between its template's short reply and the host's
+hand-back instruction, which asked for the full report in the message;
+it tripped on the reply, not on the bar on report files. Another seat's
+file was missing on return, its reason not noted; both wrote it when
+resumed once, the controller's check catching both. (Basis: a single
+incident; judgment, accepted by the maintainer in the brainstorm of
+2026-12-07.)
+
 ### The plugin root
 
 On 2026-10-08 the implementer's template named systematic-debugging and
@@ -554,6 +566,7 @@ judgment, accepted by the maintainer.)
 
 ## Changes
 
+- 2026-12-07: § Report file has a seat whose host asks for the full report in its reply write the file first all the same and reply as its template asks; because a seat resolved that conflict by dropping the file.
 - 2026-12-04: the roster of who raises premise findings is cut from the seat reference's preamble; because no seat or controller acts on it, which templates take § Premise findings settling who raises them.
 - 2026-12-02: the blind verifiers' report-file misses are accepted and no longer counted, their resume or marked save losing nothing where the controller's check runs, and the re-audit's counts of them move here from the closed backlog item; because the fix the count proposed, an absolute report path, was already in place, and the three seats of the read of 2026-11-30 that said they had no usable Write tool never called it. The verifier on the default role is rejected.
 - 2026-12-02: the deny list seen in force is recorded: the generated branch-reviewer and re-reviewer launched with it on Claude Code 2.1.334, the agent list showing their tools without the four artifact tools; whether the host refuses such a call stays untested. No position changes.
