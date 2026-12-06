@@ -24,11 +24,21 @@
   the wave a text and the code still disagreed, at other sites. The pass
   after the wave staked that as a new minor, not as the earlier finding
   left open.
+- On a very-small lane in this repository (2026-12-07), the controller's
+  inline cleanup wave gave the blind verifier's card a child's own
+  umbrella-entry hunks in its diff; the verifier's template and its
+  decision record still described that diff as the artifact's and barred
+  binding content. The fix's sibling search had covered the card, not the
+  template reading it. The scoped re-review staked it as a new MINOR,
+  which the rule left deferred; the full-scope pass after it ruled it
+  parked, since the verifier already reads spec diffs carrying binding
+  hunks, and the controller's call to drop it stood at the close.
 
 ## Follow-up
 
 Weigh whether what a full-scope pass finds a wave's fix to have left
 undone, as against a new remark on its quality, reopens that wave's
 finding. The decision record's ground for one cleanup wave, that cleanup
-waves multiplied the later passes, stands against widening the rule. One
-instance so far.
+waves multiplied the later passes, stands against widening the rule. Two
+instances, the second found by the re-review rather than a later pass and
+costing nothing at the close.
