@@ -10,7 +10,7 @@
 
 **Work left open.** What a phase leaves open travels to Finish in the ledger, SDD's Setup its only seeding writer on every route (`skills/subagent-driven-development/references/setup.md`; `docs/decisions/branch-review.md` for the `deferred-minor` entries). Crucible keeps no store of its own for open items. At Finish, after the operator's answer to the close readout, the work left open goes, each item with its source, to the home the project's instructions name, a user-level file's line naming the project counting, those instructions being the operator's word for it; where they name none, the close readout asks the operator where the items go or whether to drop them and offers to record the answer, and the workspace is not deleted before that answer (`skills/redteaming/references/formats.md` § Open items; `crucible:subagent-driven-development § Finish`). An umbrella sends its items the same way at its landing and its closing review (`docs/decisions/umbrellas.md`). A deferral counts as done only once it is in the home or dropped; no item is left only in the workspace. Brainstorming's context gathering reads the home, which is what makes open items found again (`crucible:brainstorming § Context gathering (before any question)`). This repository's `AGENTS.md` names `docs/backlog/` as its home, and has the controller check open items against its no-local-context rule before committing them.
 
-**Finish.** SDD Finish runs in a fixed order, the close readout its decision point: record checks; the readout, listing the work left open, with the controller's call to keep or drop each deferred minor, lead and question and a keep-or-drop proposal for each parked finding and open ask, which only the operator drops, and ending with a recommendation; the operator's answer, for which the controller waits; then the open items and the feature's umbrella mark, the suite, finishing, which carries out the answer without presenting its menu again, and deletion of `.crucible/<slug>/` and nothing else, where removing the worktree has not taken it. An answer asking for more work reopens the loop first, and Finish restarts; a discard skips the open items and the suite, finishing taking its typed confirmation before anything is deleted (`crucible:subagent-driven-development § Finish`; `skills/subagent-driven-development/references/finish.md`). A red run is a BLOCKER for the branch-review loop, never classified away, and one ruled not the branch's lets finishing proceed only on an answer that accepts it. Where no close readout precedes finishing, it presents its options with a recommendation. Finishing accepts a full run on exactly the HEAD being integrated whose output it can still show (`crucible:finishing-a-development-branch § Step 1: Verify Tests`). In a pull request the repository's conventions come first, and changing commits already made to meet one is the operator's decision; PR feedback is handled in the kept worktree under `crucible:receiving-review` (`crucible:finishing-a-development-branch § Step 5: Execute Choice`). A feature reads the repository's commit conventions before its first commit and hands implementers those beyond the instruction files (`crucible:using-git-worktrees`).
+**Finish.** SDD Finish runs in a fixed order, the close readout its decision point: record checks; the readout, listing the work left open, with the controller's call to keep or drop each deferred minor, lead and question and a keep-or-drop proposal for each parked finding and open ask, which only the operator drops, and ending with the landing ask or, where the controller judges more work is needed, that choice; the operator's answer, for which the controller waits; then the open items and the feature's umbrella mark, the suite, finishing, which carries out the answer without asking again, and deletion of `.crucible/<slug>/` and nothing else, where removing the worktree has not taken it. An answer asking for more work reopens the loop first, and Finish restarts; a discard skips the open items and the suite, finishing taking its typed confirmation before anything is deleted (`crucible:subagent-driven-development § Finish`; `skills/subagent-driven-development/references/finish.md`). A red run is a BLOCKER for the branch-review loop, never classified away, and one ruled not the branch's lets finishing proceed only on an answer that accepts it. The landing ask, with or without a close readout, is a go-ahead to land now by the path the project's instructions name, or, where they name none, asks how the project integrates and offers to record the answer; keep-as-is is no option, an answer that lands nothing leaving the branch and worktree in place (`crucible:finishing-a-development-branch § Step 4: The Landing Ask`). Finishing accepts a full run on exactly the HEAD being integrated whose output it can still show (`crucible:finishing-a-development-branch § Step 1: Verify Tests`). In a pull request the repository's conventions come first, and changing commits already made to meet one is the operator's decision; PR feedback is handled in the kept worktree under `crucible:receiving-review` (`crucible:finishing-a-development-branch § Step 5: Execute Choice`). A feature reads the repository's commit conventions before its first commit and hands implementers those beyond the instruction files (`crucible:using-git-worktrees`).
 
 ## Why
 
@@ -358,6 +358,24 @@ before an option is chosen, and keeps its order. How often a base moves
 under a feature at its Finish is not measured. (Basis: a single incident,
 reported 2026-11-28; judgment, accepted by the maintainer.)
 
+Since 2026-12-07 the landing ask is a matter of when, not which, where
+the project says how its work integrates: the close readout ends on a
+go-ahead to land now by that path, with no menu, recommendation or case
+against, naming anything unusual that stands against landing now; where
+the project does not say, it asks how the project integrates, with no
+pick, and offers to record the answer in an instruction file, as the
+open items' home is recorded, so the question does not recur. Finishing
+without a close readout asks the same way, a detached HEAD's go-ahead
+being a push as a new branch for a pull request. Keep-as-is went from the
+options: an answer that lands nothing takes finishing's no-option path,
+which leaves the branch and worktree in place and reports where they are,
+so nothing it reached is lost. The records question, finishing's test
+gate and discard only on the operator's typed word stay as they were.
+Why the landing carries no case against: `docs/decisions/operator-steering.md`
+§ The case against a recommendation. (Basis: the maintainer's preference,
+for leaving out the case against; judgment, accepted by the maintainer in
+the brainstorm of 2026-12-07, for the rest.)
+
 Repository conventions come first in a pull request (2026-10-08), with no
 attempt to detect who owns the repository; a convention that rewrites
 commits already made, such as sign-offs, is a history rewrite and the
@@ -402,6 +420,9 @@ worktree. (Basis: judgment, accepted by the maintainer.)
   hooks), which override crucible's defaults.
 - Its merge gate, which SDD Finish and finishing run in place of the full
   suite.
+- How its work integrates, a local merge or a pull request, named in its
+  instruction files or recorded there from the landing ask's answer. With
+  none named, the landing ask asks.
 - Where open items go, named in its instruction files, a user-level
   file's line naming the project counting: an in-repository home on the
   branch, or an outside tracker as the instructions say. With none named,
@@ -409,6 +430,7 @@ worktree. (Basis: judgment, accepted by the maintainer.)
 
 ## Changes
 
+- 2026-12-07: the close readout and finishing end on the landing ask: where the project's instructions say how work integrates, a go-ahead to land now by that path with no menu, recommendation or case against, naming anything unusual against landing now; where they don't, an ask how the project integrates, with no pick, offering to record the answer; keep-as-is is no longer an option, an answer that lands nothing leaving the branch and worktree in place; because where the project says how work integrates, landing is a matter of when, and a landing ask's case against had to be made up.
 - 2026-12-03: a spec campaign or plan phase whose directory holds records naming another file first renames that directory `campaigns/spec-<n>/` or `plan-<n>/`, and what they left open reaches Setup's ledger or an umbrella's landing; because a later campaign wrote over the earlier one's records, a re-audit finding one round record lost.
 - 2026-11-28: where the answer chose a local merge and the base already holds commits the branch lacks, Finish brings the base in before its suite, the fast-forward's refusal staying the guard; because a base already moved cost a suite run on a tree that never lands, and a controller set the binding order aside for it.
 - 2026-11-24: SDD Finish deletes the feature workspace after finishing, no longer before it, a discard taking finishing's own typed confirmation, and finishing's local merge is a fast-forward, a moved base coming into the branch first and Finish's suite running again; because a conflict or a red merged result at finishing's merge surfaced on the base, where no review reads, after the workspace was gone.

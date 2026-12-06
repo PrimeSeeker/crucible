@@ -17,9 +17,9 @@ Take what is useful.
 People who build software by steering an AI agent rather than by writing
 the code themselves. Crucible asks you for decisions, not reviews: when a
 judgment is needed, you get a **decision ask**, a plain-language question
-with the options and a recommendation. You are never required to read a
-spec, a plan, code or a diff, and nothing is withheld: ask to see any of
-it and you will.
+with the options and, where they differ on their merits, a
+recommendation. You are never required to read a spec, a plan, code or
+a diff, and nothing is withheld: ask to see any of it and you will.
 
 If you like to read and approve every plan by hand, crucible will still
 work, but much of its machinery exists so that you don't have to.
@@ -144,8 +144,9 @@ reaches a case its author did not foresee included, or a fresh
 adjudicator does where one touches work crucible wrote itself, where
 such wording must change, or where any other disagreement touches the
 spec's binding parts or intent. A whole-branch review closes the work,
-and you choose, on crucible's recommendation, whether to merge, open a
-pull request or keep the branch.
+and crucible asks your go-ahead to land it the way your project
+integrates work, first asking which way that is where your instructions
+don't say.
 
 **Three presets.** At the end of the design dialogue crucible chooses
 how the work is arranged and, where a spec campaign follows, how its
@@ -361,7 +362,7 @@ both hosts, and those for following `testing`.
 - **Terminal pass** — the last check of a review, including whether what
   you were told matched the findings.
 - **Decision ask** — a question for you, in plain language, with options
-  and a recommendation.
+  and, where they differ on their merits, a recommendation.
 - **Preset** (also **route**) — standard, folded or very small (§ How it
   works).
 - **Feature folder** — the committed folder with a feature's spec and

@@ -15,8 +15,9 @@ plan, code or a diff, none is withheld, and a decision ask may quote the
 few lines it turns on. An ask, approval or consent a skill prescribes
 reaches the operator as that skill states; any other choice the
 router's test sends to them reaches them as a plain-language decision
-ask with a recommendation and the strongest case against it; the
-controller makes the rest of its calls itself and
+ask, each of its parts where it applies: a recommendation and the
+strongest case against it only where the options differ on their merits
+(`crucible:using-crucible § Decision asks`); the controller makes the rest of its calls itself and
 states each in its next message to the operator. A message carrying
 anything else puts the asks last, in a block of their own (`crucible:using-crucible
 § Decision asks`), which every controller reads. The README states the stance to newcomers (`README.md` § Who
@@ -251,6 +252,29 @@ design or design-section approvals, which brainstorming prescribes in a
 form of its own, so whether the clause reaches them is itself a reading.
 (Basis: measured, by one reader.)
 
+Since 2026-12-07 each part of a decision ask appears where it applies,
+in every ask, a skill's or the controller's own. A recommendation and
+the strongest case against it come with options that differ on their
+merits; a forced course is stated as forced, with why, and carries
+neither, since the recommendation would be ritual and the case against
+made up; options that differ only by the operator's preference are laid
+out with no pick, the pick not being the controller's; and what a change
+withdraws from an earlier approval is stated where it withdraws
+something. Where the project says how work integrates, the landing ask
+is a go-ahead to land now, with no recommendation or case against
+(`docs/decisions/records-and-workspace.md` § Finish). The 13 landings
+above came without a case against, and on 2026-12-06 a very-small lane's
+landing ask made one up: that other sessions would have to rebase over
+the landed work, true of any landing. The maintainer's ruling that day:
+'"the case against" request is unnaturally-shaped for landing and thus
+shouldn't be there unless something weird happens'; so the go-ahead
+names anything unusual that stands against landing now, with no list of
+what counts. The forced and preference-only cases rest on the
+maintainer's observations of their asks, not on a count. (Basis: the
+maintainer's preference, for the landing; measured, for the 13 landings;
+a single incident, for the one made up; judgment, accepted by the
+maintainer in the brainstorm of 2026-12-07, for the other parts.)
+
 ### Process notes
 
 The maintainer wanted feedback on the process, including what they cannot
@@ -448,6 +472,7 @@ invite the agent's own preferences and remarks on their steering.
 
 ## Changes
 
+- 2026-12-07: each part of a decision ask appears where it applies, in every ask: a recommendation and the strongest case against it where the options differ on their merits, a forced course stated as forced with neither, options differing only by the operator's preference laid out with no pick, and what a change withdraws stated where it withdraws something; the landing ask, where the project says how work integrates, is a go-ahead naming anything unusual against landing now; because a landing ask's case against had to be made up, as the maintainer ruled on 2026-12-06, and a forced course's recommendation is ritual.
 - 2026-12-02: SDD's Finish rereads the notes written since the close readout before it uses finishing, giving the operator the line on them where one deserves it; because on a local merge or a confirmed discard finishing's worktree removal took the workspace first, and notes written after the readout went unread.
 - 2026-12-01: the outcomes of the read of 2026-11-30 are recorded: 174 asks, 32% housekeeping in a unit unlike the earlier counts, 3 of them leaks of the narrowed test; 24 of 103 stated calls or bundles made alone judged the operator's, 13 of them borderline, none of which the operator said should have been asked; the case against given in 119 of 174 asks; and what process notes did, their offer never taken, with the maintainer's words on them. No position changes.
 - 2026-11-23: the re-audit's outcomes are recorded: four features where an approval later met a misunderstanding, with no digest run to compare, and another reader's estimate of the decisions put to the operator beside the counts the 2026-11-19 positions rest on. No position changes.

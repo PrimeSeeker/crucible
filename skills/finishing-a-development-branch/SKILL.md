@@ -7,9 +7,9 @@ description: Use when implementation is complete, all tests pass, and you need t
 
 ## Overview
 
-After the close readout (`crucible:subagent-driven-development` § Finish), carry out the option the operator's answer chose without presenting the options again, and ask only what it left open: an unconfirmed base branch (Step 3), and the records question (Option 2) where the readout did not ask it.
+After the close readout (`crucible:subagent-driven-development` § Finish), carry out the operator's answer without asking again, and ask only what it left open: an unconfirmed base branch (Step 3), and the records question (Option 2) where the readout did not ask it.
 
-With no close readout (an umbrella's landing, after a standalone review), or where the answer chose no option, Step 4 presents the options.
+With no close readout (an umbrella's landing, after a standalone review), Step 4 puts the landing ask.
 
 A discard the operator chose at SDD's Finish runs Step 2 and then the discard path; Steps 1, 3 and 4 do not run.
 
@@ -35,27 +35,25 @@ git rev-parse --show-toplevel
 
 The first two print absolute paths: compare them yourself. The third is the worktree root: record it as `<worktree-path>`.
 
-| git dir vs common dir | Step 4 menu | Step 6 cleanup |
+| git dir vs common dir | Step 4 landing path | Step 6 cleanup |
 |---|---|---|
-| equal (normal repo) | 3 options | none: no worktree |
-| differ, named branch | 3 options | by provenance |
-| differ, detached HEAD (`git branch --show-current` prints nothing) | 2 options, no merge | none: externally managed, left in place |
+| equal (normal repo) | the project's | none: no worktree |
+| differ, named branch | the project's | by provenance |
+| differ, detached HEAD (`git branch --show-current` prints nothing) | a push as a new branch, for a pull request | none: externally managed, left in place |
 
 ## Step 3: Determine Base Branch
 
 The base branch is what this work forked from, usually named in the plan, the conversation or the branch's upstream. If it is not already known, ask "This branch split from <best guess> - is that correct?" and confirm it before merging.
 
-## Step 4: Present Options
+## Step 4: The Landing Ask
 
-Offer only these options, concisely, with your recommendation and its reason ("I recommend <option>: <reason>. Which option?"):
+Where the project's instructions, or an answer recorded under them, say how work integrates (Option 1 or 2), ask for the go-ahead to land now by that path, naming anything unusual that stands against landing now: no menu, recommendation or case against. On a detached HEAD, an externally managed worktree, the go-ahead asked for is Option 2's push as a new branch.
 
-1. Merge back to <base-branch> locally
-2. Push and create a Pull Request
-3. Keep as-is (I'll handle it later)
+Where they don't say, ask how this project integrates, a local merge or a pull request, with no pick; an answer naming one is the go-ahead for it. Offer to record the answer in an instruction file the operator picks, as `skills/redteaming/references/formats.md` § Open items does for the open items' home, so the question does not recur; a line in a committed file is committed on this branch, and Step 1 runs again on the new HEAD.
 
-On a detached HEAD, say it is an externally managed worktree, with no option 1, and that option 2 pushes it as a new branch.
+Where you judge more work is needed, put that instead, as `crucible:using-crucible` § Decision asks puts a choice on its merits.
 
-Discard is never offered: it happens only when your human partner explicitly asks to throw the work away. Wait for the answer; the integration decision is theirs.
+Discard is never offered: it happens only when your human partner explicitly asks to throw the work away. Wait for the answer; the integration decision is theirs. An answer that lands nothing takes the no-option path (Step 5).
 
 ## Step 5: Execute Choice
 
@@ -81,9 +79,9 @@ Open the pull/merge request against <base-branch> with the forge's tooling and r
 
 Keep the worktree: PR feedback is handled there under `crucible:receiving-review`. Run Step 1's suite before pushing PR fixes; after substantial fixes, get a fresh review from the PR's reviewers or `crucible:requesting-code-review` § Standalone mode. New scope is a new feature: `crucible:brainstorming`.
 
-### Option 3: Keep As-Is
+### No option: the work left in place
 
-Report "Keeping branch <name>. Worktree preserved at <path>."
+Change nothing, and report "Branch <name> left in place; worktree at <path>."
 
 ### If your human partner asks to discard the work
 
@@ -93,7 +91,7 @@ Then change directory to the main checkout's root (found as in Option 1), remove
 
 ## Step 6: Remove the Worktree
 
-Runs for Option 1 and confirmed discards only; Options 2 and 3 keep the worktree. Both callers have already moved to the main checkout's root: use the values you recorded in Step 2, not values re-read there.
+Runs for Option 1 and confirmed discards only; Option 2 and the no-option path keep the worktree. Both callers have already moved to the main checkout's root: use the values you recorded in Step 2, not values re-read there.
 
 - git dir equals common dir: a normal repo with no worktree to clean up; done.
 - `<worktree-path>` under `.worktrees/`, `worktrees/` or the worktree directory your instructions declare: this workflow created it and owns its cleanup. Run `git worktree remove <worktree-path>`, then `git worktree prune`, which clears any stale registration. A removal refused for modified or untracked files is the guard working and deletes nothing: report what is uncommitted and ask the operator; never pass `--force` on your own.
