@@ -805,7 +805,7 @@ judgment.)
 ## Changes
 
 - 2026-12-07: the blind verifier's card takes a pointer to the project's rules for every seat, and its fix list and diff may come as files where too long to paste; because a controller had to add the rules after a card forbidding other input, and a round's diff did not fit a dispatch.
-- 2026-12-07: a child's fix list may change its own umbrella entry by a clarification or correction its spec states, as the umbrella record allows; because the rule here and the umbrella's lightly held edits read at odds.
+- 2026-12-07: a child's fix list may change its own umbrella entry by a clarification or correction its spec states, as the umbrella record allows, the blind verifier's diff carrying that entry's hunks; because the rule here and the umbrella's lightly held edits read at odds.
 - 2026-12-03: a scoped amendment to a passage an earlier amendment or a round's fix list changed takes the Repeat hits rewrite, because four of six borderline corrections after a campaign's close had patched a rule again; the same rewrite for branch-review fix waves was tested and is listed as rejected, today's fix dispatch reproducing neither recorded failure in 20 samples and the rule moving no fix toward a rewrite (§ Repeat hits).
 
 - 2026-12-03: a read of what kind of fix introduced later rounds' findings and a wording test of a bound on what a fix adds are recorded, the bound listed as rejected; because in one code project's campaigns a fix adding a mechanism drew a later finding more often than a fix of any other shape and a patch seldom left the next case uncovered, and under test today's reference did not reproduce the additions the bound was to prevent on two of three cases, the bound changing nothing on the third.

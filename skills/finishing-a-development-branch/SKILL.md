@@ -47,7 +47,7 @@ The base branch is what this work forked from, usually named in the plan, the co
 
 ## Step 4: The Landing Ask
 
-Where the project's instructions, or an answer recorded under them, say how work integrates (Option 1 or 2), ask for the go-ahead to land now by that path, naming anything unusual that stands against landing now: no menu, recommendation or case against. On a detached HEAD, an externally managed worktree, the go-ahead asked for is Option 2's push as a new branch.
+On a detached HEAD, an externally managed worktree, ask for the go-ahead to push it as a new branch (Option 2). Otherwise, where the project's instructions, or an answer recorded under them, say how work integrates (Option 1 or 2), ask for the go-ahead to land now by that path. Either way, name anything unusual that stands against landing now: no menu, recommendation or case against.
 
 Where they don't say, ask how this project integrates, a local merge or a pull request, with no pick; an answer naming one is the go-ahead for it. Offer to record the answer in an instruction file the operator picks, as `skills/redteaming/references/formats.md` § Open items does for the open items' home, so the question does not recur; a line in a committed file is committed on this branch, and Step 1 runs again on the new HEAD.
 

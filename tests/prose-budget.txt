@@ -3,13 +3,13 @@
 # Read by tests/test_prose_budget.py; AGENTS.md (the prose budget) says when to change a line.
 brainstorming 5508
 dispatching-parallel-agents 409
-finishing-a-development-branch 1450
+finishing-a-development-branch 1454
 receiving-review 508
-redteaming 11956
+redteaming 11967
 requesting-code-review 3554
 subagent-driven-development 15345
 systematic-debugging 1862
-using-crucible 2458
+using-crucible 2468
 using-git-worktrees 923
 writing-plans 1304
 writing-skills 2106

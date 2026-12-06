@@ -13,9 +13,9 @@ rule).
 **The analyst stance.** No step requires the operator to read a spec,
 plan, code or a diff, none is withheld, and a decision ask may quote the
 few lines it turns on. An ask, approval or consent a skill prescribes
-reaches the operator as that skill states; any other choice the
-router's test sends to them reaches them as a plain-language decision
-ask, each of its parts where it applies: a recommendation and the
+reaches the operator as that skill states, and any other choice the
+router's test sends to them reaches them too; every decision ask among
+them is in plain language, each of its parts where it applies: a recommendation and the
 strongest case against it only where the options differ on their merits
 (`crucible:using-crucible § Decision asks`); the controller makes the rest of its calls itself and
 states each in its next message to the operator. A message carrying
