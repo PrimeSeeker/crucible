@@ -188,8 +188,8 @@ arrangement (step 4)).
 - `dispatching-parallel-agents` — runs independent tasks side by side.
 - `systematic-debugging` — finds the root cause before any fix.
 - `using-git-worktrees` — sets up an isolated working copy for a feature.
-- `finishing-a-development-branch` — merges, opens a pull request or keeps
-  the branch, as you choose.
+- `finishing-a-development-branch` — lands the work the way your project
+  integrates it, on your go-ahead.
 - `writing-skills` — writes, checks and compacts text that instructs
   agents, crucible's own included.
 
