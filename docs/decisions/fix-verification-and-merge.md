@@ -37,7 +37,8 @@ MINORs against binding text, those whose fix changes the artifact's own
 binding content (in a spec what
 `skills/subagent-driven-development/references/review-terms.md` § What binds in a spec states binds, in a plan its
 inter-task contracts and a task's Contract and Acceptance); a
-child's fix list never changes umbrella content. Deferral markers,
+child's fix list changes no umbrella content but a clarification or
+correction of its own entry (`docs/decisions/umbrellas.md`). Deferral markers,
 adopted improvements, operator rulings and contained amendments ride it
 as before. Any other MINOR the controller accepts lands in Interfaces &
 boundaries where it names missing non-local mechanism, else takes
@@ -791,6 +792,7 @@ judgment.)
 
 ## Changes
 
+- 2026-12-07: a child's fix list may change its own umbrella entry by a clarification or correction its spec states, as the umbrella record allows; because the rule here and the umbrella's lightly held edits read at odds.
 - 2026-12-03: a scoped amendment to a passage an earlier amendment or a round's fix list changed takes the Repeat hits rewrite, because four of six borderline corrections after a campaign's close had patched a rule again; the same rewrite for branch-review fix waves was tested and is listed as rejected, today's fix dispatch reproducing neither recorded failure in 20 samples and the rule moving no fix toward a rewrite (§ Repeat hits).
 
 - 2026-12-03: a read of what kind of fix introduced later rounds' findings and a wording test of a bound on what a fix adds are recorded, the bound listed as rejected; because in one code project's campaigns a fix adding a mechanism drew a later finding more often than a fix of any other shape and a patch seldom left the next case uncovered, and under test today's reference did not reproduce the additions the bound was to prevent on two of three cases, the bound changing nothing on the third.

@@ -10,7 +10,7 @@ An `open premise ask:` note in a child's entry (umbrellas.md § Landing) enters 
 
     Umbrella: `docs/crucible/<date>-<effort>/umbrella.md`
 
-What that line makes binding is as `skills/subagent-driven-development/references/review-terms.md` § What binds in a spec states; each seat reads it in its own worktree, never from a copied block. Within the range a seat reviews, a binding change as § Edits defines it is a finding, a change to another started child's entry included; the child's own mark and a clarification of its own entry that its spec states, changing nothing another entry waits on, are not, and neither is a binding change taken in from the base. The umbrella's Intent is protected as the child's own is: `skills/subagent-driven-development/references/seat-rules.md` § Premise findings states what a seat raises against it, and § Binding changes what a change to it on a child's branch is. A child that existed before its umbrella carries no line and is bound by nothing in it. A successor written by a supersede, an unfold or the very-small lane's upgrade hatch carries its predecessor's line.
+What that line makes binding is as `skills/subagent-driven-development/references/review-terms.md` § What binds in a spec states; each seat reads it in its own worktree, never from a copied block. Within the range a seat reviews, a binding change as § Edits defines it is a finding, a change to another started child's entry included; the child's own mark and a clarification or correction of its own entry that its spec states, changing nothing another entry waits on, are not, and neither is a binding change taken in from the base. The umbrella's Intent is protected as the child's own is: `skills/subagent-driven-development/references/seat-rules.md` § Premise findings states what a seat raises against it, and § Binding changes what a change to it on a child's branch is. A child that existed before its umbrella carries no line and is bound by nothing in it. A successor written by a supersede, an unfold or the very-small lane's upgrade hatch carries its predecessor's line.
 
 **A split.** Found before the spec campaign closes: replace the spec with `umbrella.md` and return to step 4; a running campaign stops. Found later (after that close, or once the lane note is committed): a decision ask, raised by § Under an umbrella. On a late split the feature is abandoned; a new umbrella with its own slug takes the work up, lists the feature by path and carries the parent's umbrella line. In the parent it takes the old entry's place and obligation, and entries that waited on the old one wait on it; the old entry stays, marked `dropped` and naming it. That change lands as a binding change does (§ Edits).
 
@@ -22,7 +22,7 @@ An umbrella is edited in place until it closes (umbrellas.md § Closing): before
 
 - adding a child;
 - rewording an entry whose child has not started — a child has started once its feature folder is born;
-- a child's clarification of its own entry, stated in its spec, that changes nothing another entry waits on;
+- a child's clarification or correction of its own entry, stated in its spec, that changes nothing another entry waits on;
 - corrections to the umbrella's Intent that leave what it asks for unchanged, and edits to its non-firm Decisions and its Interfaces & boundaries;
 - the child's own mark.
 

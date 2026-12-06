@@ -114,12 +114,24 @@ line. A seat treats as binding only what the statement it was handed
 names, so a statement that left the umbrella out would leave that seat
 reviewing without it; hence, until 2026-11-02, the clause at every
 statement. Within a
-reviewed range, the child's own mark, a clarification its spec states
-that changes nothing another entry waits on, and a binding change taken
-in from the base are not findings: the mark and such a clarification
-are the edits to its entry a child is meant to make, and the binding
+reviewed range, the child's own mark, a clarification or correction its
+spec states that changes nothing another entry waits on, and a binding
+change taken in from the base are not findings: the mark and such an
+edit are the edits to its entry a child is meant to make, and the binding
 change reached the base on the operator's ruling. (Basis: judgment,
 accepted by the maintainer; the last point on 2026-10-28.)
+
+A correction counts with a clarification since 2026-12-07, and the
+redteaming fix list, which had said a child's fix list never changes
+umbrella content, names that exception. On one code project's child
+(2026-12-04), three fix waves of its spec campaign each changed a
+sentence of its own entry, one correcting a statement a later operator
+decision had made false; the controller took the clarification's route
+and noted that a correction stretches the word, and the other route, a
+binding change landed on its own branch with its diff approved, was
+heavy for a sentence the operator's decision had already settled.
+(Basis: a single incident, one feature's three waves; judgment, accepted
+by the maintainer in the brainstorm of 2026-12-07.)
 
 An umbrella records the operator's firm preferences as a spec does
 (`docs/decisions/the-spec.md`), so its firm decisions bind its children
@@ -351,6 +363,7 @@ maintainer.)
 
 ## Changes
 
+- 2026-12-07: a child's correction of its own entry, stated in its spec and changing nothing another entry waits on, rides its branch as a clarification does, and the redteaming fix list's rule names that exception; because the two texts read at odds, and one child's fix waves corrected a sentence of its entry that an operator decision had made false.
 - 2026-11-06: a clause-sized binding change keeps its own landing, no longer an open question in the backlog; because the need has one sighting and a child's clarification of its own entry already rides its branch.
 - 2026-11-05: the closing review's controller also reads the host's dispatch reference; because the review composes its seats from the dispatch composition and nothing sent it to the reference.
 - 2026-11-05: three residuals are accepted as they are, an unreviewed `landed` mark, an approval-only umbrella's workspace and a pending open-items ask with no carrier, since each costs little and a fix would add text for a rare case; a late-marking feature's base merge after the branch review stays too.
