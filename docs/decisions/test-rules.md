@@ -18,8 +18,10 @@ is redone test-first or logged as an exception: no test seam, generated
 code, prose-only work, a removal, a behaviour-preserving improvement its
 tests cover. A removal's failing step is the removed
 path's own tests failing or deleted with it, never a new test that the
-thing is absent. The task reviewer's deviation audit checks RED output
-before GREEN, or the logged exception, and is the one seat that checks
+thing is absent. Missing RED evidence is supplied by a run of the new
+tests against the source as it stood at the task's base, its output
+quoted, the source then restored. The task reviewer's deviation audit
+checks RED output before GREEN, or the logged exception, and is the one seat that checks
 it, but for a task completed branch review only, where the controller's
 gate checks the evidence is in the report and the branch reviewer judges
 it in its read of the task's report (`docs/decisions/task-loop.md`;
@@ -105,6 +107,15 @@ names that report (2026-10-29). Outside SDD, systematic-debugging's skip
 narrowed on 2026-10-15 from any stated reason to a bug no test or script
 can reproduce, an observable condition. (Basis: external; judgment,
 accepted by the maintainer.)
+
+Since 2026-12-07 missing RED evidence has a stated remedy. On one code
+project's feature (2026-12-04) a task reviewer held that no fix wave
+could produce the evidence after the fact; the fix wave ran the new
+tests against the source as it stood at the task's base and restored
+it. Of the new tests, 139 failed as they should and four passed either
+way, which the implementer then strengthened: the run found weak tests
+the passing suite had not shown. (Basis: a single incident; judgment,
+accepted by the maintainer in the brainstorm of 2026-12-07.)
 
 ### Weakened and deleted tests
 
@@ -198,6 +209,7 @@ testing, or other test gates, states them there.
 
 ## Changes
 
+- 2026-12-07: missing failing-first evidence is supplied by a run of the new tests against the source at the task's base, its output quoted, the source then restored; because a task reviewer held the evidence beyond repair, and a fix wave produced it this way.
 - 2026-11-06: a behaviour-preserving improvement its tests cover is an exception to test-first, since it has no failing step to show; the maintainer accepted it at the feature's close.
 - 2026-11-04: inline mode's task report names each deletion's or loosening's justification, as the lane's inline fix reports do, so a miss costs no conversion to dispatch.
 - 2026-11-04: the third justification reads "the deletion or loosening fulfils", since the earlier wording, naming the change, also read as the whole work fulfilling a requirement, which any task's does; the very-small lane's inline fix reports name each deletion's or loosening's justification, since the re-reviewer counts one only where the fix report names it.

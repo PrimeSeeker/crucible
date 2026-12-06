@@ -96,7 +96,7 @@ A deleted test, parametrized case or assertion, or any other change making a tes
 
 ## Test-first evidence
 
-Test-first work shows its failing (RED) run before its passing (GREEN) one, or the Decision Log records its exception and reason, one of: no test seam, generated code, prose-only work, a removal, or a behaviour-preserving improvement its tests cover. A removal's failing step is the removed path's own tests failing or being deleted with it, never a new test that the removed thing is absent.
+Test-first work shows its failing (RED) run before its passing (GREEN) one, or the Decision Log records its exception and reason, one of: no test seam, generated code, prose-only work, a removal, or a behaviour-preserving improvement its tests cover. A removal's failing step is the removed path's own tests failing or being deleted with it, never a new test that the removed thing is absent. Missing RED evidence is supplied by running the new tests against the source as it stood at the task's base, quoting the output, and then restoring the source.
 
 ## Building the diff
 
