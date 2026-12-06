@@ -8,10 +8,12 @@ You are running on {runtime}.
 
 ## Inputs and mandate
 
-Your dispatch gives two inputs:
+Your dispatch gives two inputs, each pasted or as a file it names:
 
 - The fix list, verbatim from the round record: enumerated items, each naming the finding or question id(s) it resolves. It is your whole normative input.
 - The diff of the artifact across the wave.
+
+Where it names the project's rules for every seat, read and follow them too.
 
 Read scoping: read only these and, as evidence for a delta claim (a new "the code does X" claim this wave introduced), the tracked files that claim names; scope every search you run to the fix list, the diff and those files. Whatever that allows, never read the fix rationale, the seat reports, the round records or readout, the artifact's text outside the diff, its binding content wherever it sits (for a plan, the spec), or the rest of the feature workspace, your scratch subdirectory aside. Each would hand you the review's reasoning, which your verdict must be independent of.
 

@@ -61,7 +61,8 @@ written the same way (`skills/redteaming/references/flip-paths.md`).
 
 **Blind verification after every wave.** After every apply but round 0's, MINOR-only
 waves included, the blind verifier receives the fix list and the diff,
-never the rationale, the seat reports, the readout or the artifact's
+either as a file where too long to paste, and a pointer to the project's
+rules for every seat, never the rationale, the seat reports, the readout or the artifact's
 binding content. It verdicts every item landed, not landed or partly
 landed, traces every diff hunk to an item, and checks the wave's new
 claims about code: TRUE or FALSE with evidence, running each claim's
@@ -639,6 +640,17 @@ re-shaped a major mechanism (§ Rulings after the last round) and a
 rewording that no longer parsed, which a second read found. (Basis:
 measured.)
 
+Since 2026-12-07 the verifier's card has a slot for a pointer to the
+project's rules for every seat (which checkout to stay in, what never to
+open or run), which the verifier reads and follows, and the fix list and
+the diff may come as files where too long to paste. On one code
+project's spec campaign (2026-12-04) the controller added those rules
+after a card that forbade any input beyond its slots, and gave a round's
+diff, too long for a dispatch, as a file. Such rules carry no rationale,
+so the verifier stays blind. (Basis: a single incident, one feature's
+two rounds; judgment, accepted by the maintainer in the brainstorm of
+2026-12-07.)
+
 ### Rulings after the last round
 
 Once a spec campaign's last numbered round had applied and verified its
@@ -792,6 +804,7 @@ judgment.)
 
 ## Changes
 
+- 2026-12-07: the blind verifier's card takes a pointer to the project's rules for every seat, and its fix list and diff may come as files where too long to paste; because a controller had to add the rules after a card forbidding other input, and a round's diff did not fit a dispatch.
 - 2026-12-07: a child's fix list may change its own umbrella entry by a clarification or correction its spec states, as the umbrella record allows; because the rule here and the umbrella's lightly held edits read at odds.
 - 2026-12-03: a scoped amendment to a passage an earlier amendment or a round's fix list changed takes the Repeat hits rewrite, because four of six borderline corrections after a campaign's close had patched a rule again; the same rewrite for branch-review fix waves was tested and is listed as rejected, today's fix dispatch reproducing neither recorded failure in 20 samples and the rule moving no fix toward a rewrite (§ Repeat hits).
 
