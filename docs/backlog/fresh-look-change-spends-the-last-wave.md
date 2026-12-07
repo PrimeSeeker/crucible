@@ -13,7 +13,7 @@
   as wave 3, the last under the cap, at a point where no BLOCKER or MAJOR
   was open and the matter itself stood at MINOR.
 - The full-scope pass after wave 3 then raised a MAJOR on other code
-  (`invariant-fix-leaves-sibling-producers.md`). No wave was left; the
+  (`docs/decisions/task-loop.md` § A fix's reach). No wave was left; the
   operator's answer opened a fourth, with its re-review and a fourth pass.
 - The fresh look was dispatched late as well: the second patch to the
   passage, a regression of the first, was already the sign the router

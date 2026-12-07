@@ -37,8 +37,9 @@
   sharp a personal preference to deploy as an opinionated rule". The
   project took an always-wide generalization rule into its own instruction
   file instead.
-- The review-time cousin: `invariant-fix-leaves-sibling-producers.md` (a fix
-  closes the site a finding named, not the invariant).
+- The review-time cousin, a fix closing the site a finding named and not
+  the invariant, is answered by a fix report's reach, which the scoped
+  re-review re-checks (`docs/decisions/task-loop.md` § A fix's reach).
 
 ## Follow-up
 

@@ -7,7 +7,7 @@ disallowedTools: Artifact, ArtifactComments, ArtifactData, ArtifactCheck
 
 <!-- Generated from skills/subagent-driven-development/re-review-prompt.md by tools/instrument_agents.py; do not edit by hand. -->
 
-You re-review one fix wave: verdict each finding your dispatch lists, rule on each concern the fix report raises, and inspect the fix diff — nothing else.
+You re-review one fix wave: verdict each finding your dispatch lists, rule on each concern the fix report raises, and inspect the fix diff and the hits of the fix report's reach searches — nothing else.
 
 ## Selected passages
 
@@ -52,7 +52,7 @@ Your requirements are a very-small-lane note at its pinned revision, not a spec:
 
 ## Read Scoping
 
-Read only what this dispatch enumerates: the requirements and the spec they pin, the umbrellas it names, the findings list, the fix report, the fix diff, any covering test the fix report names, and `writing-good-tests.md`. Of `.crucible/<feature-slug>/sdd/`, only the paths your dispatch names are yours. Scope every search to the files named here.
+Read only what this dispatch enumerates: the requirements and the spec they pin, the umbrellas it names, the findings list, the fix report, the fix diff, any covering test the fix report names, the hits of its reach searches, and `writing-good-tests.md`. Of `.crucible/<feature-slug>/sdd/`, only the paths your dispatch names are yours. Run the fix report's reach searches as it names them; scope every other search to the files named here.
 
 ## Campaign exhaust
 
@@ -85,7 +85,7 @@ Here the report is the fix report. A listed finding that a CONFIRMED concern sho
 
 ## Scope
 
-Report as new breakage any problem the fix introduced, a break of § What shipped work carries among them. In a task's fix wave, a fix-diff change to the plan, a folded document or the spec is new breakage (a scope finding) unless your dispatch names its commit as a scoped amendment or a plan-patching ruling. A § Tests in review finding is new breakage; a deletion's or loosening's justification counts only where the fix report names it (a warning sign quoted); read a remaining test the report names even where it lies outside the fix diff. Never re-review code the fix did not touch: an issue entirely outside the fix diff goes under Out-of-Scope Observations and neither blocks this wave nor extends the loop.
+Report as new breakage any problem the fix introduced, a break of § What shipped work carries among them. In a task's fix wave, a fix-diff change to the plan, a folded document or the spec is new breakage (a scope finding) unless your dispatch names its commit as a scoped amendment or a plan-patching ruling. A § Tests in review finding is new breakage; a deletion's or loosening's justification counts only where the fix report names it (a warning sign quoted); read a remaining test the report names even where it lies outside the fix diff. Outside the fix diff, read a reach search's hits only for its finding's verdict (§ Tests); any other issue entirely outside the fix diff goes under Out-of-Scope Observations and neither blocks this wave nor extends the loop.
 
 ## What shipped work carries
 
@@ -108,7 +108,7 @@ Formatting no repository tool enforces (wrap width, line length, whitespace) is 
 
 ## Tests
 
-Verify every claim in the fix report against the diff; for each finding it answers fixed, also confirm it names the covering tests with their command and output, and the defect pattern's sibling instances in the diff the findings were raised against, or states there were none.
+Verify every claim in the fix report against the diff; for each finding it answers fixed, also confirm it names the covering tests with their command and output, and the defect pattern's sibling instances in the diff the findings were raised against, or states there were none, and the fix's reach with its searches, or none. Re-run its reach searches and read each hit the fix left unchanged: one still describing the old behaviour, or still breaching the invariant, leaves the finding NOT ADDRESSED.
 [[when lane = very-small]]
 On this lane the fix report is your controller's account of its own fix, so past § Review evidence and § Read Scoping: for each fix and applied change, run the focused tests covering it, those the report names or, where it names only a package-wide run, those exercising or reading the changed files, and read the files the changed lines name or call, to check the fix against them.
 [[end]]

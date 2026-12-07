@@ -12,7 +12,7 @@
 
 **Loop wiring.** A failed intent, scope or deviation-audit verdict enters the fix loop whatever the finding's severity label; quality findings enter by severity, BLOCKER and MAJOR in, MINOR to the ledger's deferred minors for the branch review (`skills/subagent-driven-development/references/task-loop.md` § 3. Review the task, § 5. The fix loop).
 
-**Fix waves.** A fix wave is one fix dispatch and its scoped re-review, and a task gets three, each resuming the recorded implementer where the host can (`skills/subagent-driven-development/references/task-loop.md` § 5. The fix loop). Findings still open after the third wave stop the task: the controller puts them to the operator as a decision ask, and further waves are not an answer (`crucible:subagent-driven-development § The Task Loop`). An answer of a plan change short of a supersede closes the open findings, and the task runs again with its BASE, its review re-grading them. A BLOCKED reasoning problem gets a tier bump where one exists, and at the default role goes to the operator; a task waiting on the operator after BLOCKED carries a ledger line saying so, which the resume rule reads, and which names the wave where a fix wave raised it, so the answered wave continues. No trigger escalates a stuck seat further.
+**Fix waves.** A fix wave is one fix dispatch and its scoped re-review, and a task gets three, each resuming the recorded implementer where the host can (`skills/subagent-driven-development/references/task-loop.md` § 5. The fix loop). Findings still open after the third wave stop the task: the controller puts them to the operator as a decision ask, and further waves are not an answer (`crucible:subagent-driven-development § The Task Loop`). An answer of a plan change short of a supersede closes the open findings, and the task runs again with its BASE, its review re-grading them. A BLOCKED reasoning problem gets a tier bump where one exists, and at the default role goes to the operator; a task waiting on the operator after BLOCKED carries a ledger line saying so, which the resume rule reads, and which names the wave where a fix wave raised it, so the answered wave continues. No trigger escalates a stuck seat further. A fix answered fixed names its reach, the sites describing or depending on behaviour it changes and, for a finding stating an invariant, every producer of what it constrains, with the searches that found them; the scoped re-review re-runs those searches (`skills/subagent-driven-development/implementer-prompt.md` § After Review Findings; `skills/subagent-driven-development/re-review-prompt.md` § Tests).
 
 **Drift found after the fact.** Drift undisclosed and from binding content or with cross-task blast radius is a decision ask to the operator with the controller's recommendation, revert or repair; undisclosed advisory choices and disclosed but unjustified entries go to the fix loop instead (`crucible:subagent-driven-development § Drift found after the fact`; `skills/subagent-driven-development/references/drift.md`).
 
@@ -381,6 +381,30 @@ wave for the same reason. (Basis:
 judgment, an agent's proposal accepted by the maintainer, who left the
 fresh wave implementer's line to the agent.)
 
+### A fix's reach
+
+A fix report named the sibling instances of its defect pattern in the
+diff the findings were against, and the scoped re-review confirmed it
+named them. Four fixes closed the named site and left others. On one
+code project's branch review (2026-12-05), a fix changed a computation
+and left two prompts describing the old one, and a fix bounded the two
+producers a finding named and left two more breaching the same absolute
+bound, found at MAJOR with the cap's waves spent. In this repository
+(2026-12-07), a fix changed what a card carries and left the template
+reading it describing the old content. The sites missed were consumers
+of the changed behaviour or producers of what the invariant constrains,
+found by searching for what the fix changed rather than for the defect's
+shape, some outside the diff: the consumer sweep a spec-campaign fix
+list already runs for each item (`skills/redteaming/references/fix-application.md`).
+A fix report now lists that reach with its searches, and the re-reviewer
+re-runs them, reading the hits the fix left unchanged; in the first case
+the report said no prompt needed an edit, and the re-review
+passed it. The reach adds hunks in a capped loop, the cost the rejection
+of folding in during fix waves names, but they are the finding's own
+defect at other sites, not an improvement found nearby. (Basis: measured,
+for the four cases; judgment, accepted by the maintainer, for the
+re-review's re-run over confirming the list is present.)
+
 ### Drift found after the fact
 
 Patching forward builds on work nobody reviewed against the plan, so
@@ -518,6 +542,7 @@ maintainer.)
 
 ## Changes
 
+- 2026-12-07: a fix answered fixed names its reach, the sites describing or depending on behaviour it changes and, for a finding stating an invariant, every producer of what it constrains, with a test stating the invariant where a seam reaches it, each with the search that found it, and the scoped re-review re-runs those searches; because four fixes on record closed the named site and left consumers or producers the sibling line, which looks in the diff for the defect's shape, was not placed to see.
 - 2026-12-02: the re-reviewer runs on the default role on the very-small lane, its reasons recorded in `docs/decisions/routes.md`; because there it checks the controller's own fix.
 - 2026-12-01: the outcomes of the read of 2026-11-30 are recorded: task reviews and implementers' first statuses, their stops settled by the controller; 11 of 12 marked tasks completing branch review only, 10 of them after the 2026-11-24 change, no BLOCKER or MAJOR found on them; one task reaching a second fix wave and none a third; and snapshot blessing again not firing. No position changes.
 - 2026-11-24: a task marked `Review: branch only` reporting concerns completes branch review only as one reporting none does, its concerns reaching the branch reviewer as leads; a failed gate or a `plan changed` re-run still sends it to its task review; because in the re-audit any concern sent a marked task to its task review and 114 of 144 implementers reported concerns, so 3 of 17 marked tasks completed branch review only, while the 4 of the 14 reviewed anyway that drew fixes drew prose defects a branch review would plausibly catch, and the mark's criterion already excludes tasks whose details something else builds on. The rejection of a marked task's concerns as leads alone is withdrawn.

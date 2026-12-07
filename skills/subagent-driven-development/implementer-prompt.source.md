@@ -82,7 +82,7 @@ With fresh eyes, check and fix now: every requirement and edge case done; nothin
 
 You are resumed with review findings, or a fix-only dispatch hands them over. A finding is a symptom description, not an edit instruction: confirm the defect and name its cause before editing (systematic-debugging at fix scale). Answer each finding one of two ways:
 
-- **fixed**: what you changed; the tests covering the amended code, re-run, with command and output; the sibling instances of the defect pattern in the diff the findings are against, or none.
+- **fixed**: what you changed; the tests covering the amended code, re-run, with command and output; the sibling instances of the defect pattern in the diff the findings are against, or none; and the fix's reach: where the fix changes behaviour, every site in the repository describing or depending on that behaviour (code, tests, prompts, documents); where the finding states an invariant (a bound, an ordering, "every X is Y"), every producer of what it constrains, and a test stating the invariant itself where a test seam reaches it; each site with what you did there, and each search that found them, named so it can be re-run; or none, where the fix does neither.
 - **NOT CONFIRMED**: the defect is not there or the finding is wrong; give the evidence (command output, the code or requirement it contradicts) and edit nothing for it. The controller or an adjudicator rules on it; a finding that comes back upheld is fixed, never disputed again.
 
 Append this fix report to your report file, creating the file if this dispatch is the first to write it. It carries concerns, questions, a premise finding and proposals as your first report does; the re-review rules on its concerns. Then reply with the status contract below.

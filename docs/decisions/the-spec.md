@@ -16,7 +16,7 @@
 
 **Intent-weighted content.** Mechanism sketches are advisory. A spec pins what binds or crosses tasks and defers local mechanism to the implementer at any severity; non-local mechanism, binding and cross-task content are never deferred (`crucible:writing-plans § Deferring detail`). Fixes land at the altitude of the text around them, and the spec states the current design only (`crucible:redteaming § Fix application and blind verification`). Seats grade sketches only for contradiction with binding content or infeasibility, and raise missing detail only when it is non-local (`skills/subagent-driven-development/references/review-terms.md` § Finding scope; `crucible:redteaming § Merge and finding hygiene`).
 
-**Restated rules are interfaces.** A rule stated in several places has every stating site as a consumer: brainstorming's consumer sweep and a plan task's Files field enumerate them, and a fix report names the sibling instances of its defect (`crucible:brainstorming § Spec self-review`, check 5).
+**Restated rules are interfaces.** A rule stated in several places has every stating site as a consumer: brainstorming's consumer sweep and a plan task's Files field enumerate them, and a fix report names the sibling instances of its defect and the sites its fix reaches (`crucible:brainstorming § Spec self-review`, check 5).
 
 **Rules tied to a trigger are traced.** The same check traces each rule a design ties to a trigger through every route and phase that must reach it; where the trigger occurs and nothing reaches the rule, the design has a gap. The branch reviewer asks the same of the shipped text (`docs/decisions/branch-review.md`).
 
