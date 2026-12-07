@@ -140,7 +140,9 @@ All lightly held; none is firm.
   time-boxed by their brief and returned reports; a seat not told reads a
   large branch at its own pace and is cut off with no report, a loss on
   every large branch; the adapter's one entry serves both phases, and a
-  campaign seat gains the same budget.
+  campaign seat gains the same budget. The operator's ruling, accepting
+  this clause over keeping the adapter untouched, with the limit staying
+  30 minutes.
 - **D9. Records.** `docs/decisions/branch-review.md` records the decision
   and its evidence, leaving out the item's two passages that describe the
   maintainer's private setup and stance (the other host's quota, and how
@@ -176,9 +178,12 @@ All lightly held; none is firm.
 - **Report names** (read by the controller, finishing's record check and a
   resumed controller): `sdd/branch-review/pass-<k>.md` (the branch
   reviewer's, unchanged) and `pass-<k>-s<n>.md` (extra seat `<n>`,
-  numbered from 2, its number kept across passes, D3). A seat run again for a pass, replaced or asked for
-  after a loss, takes `-r<R>` before `.md`, the first file staying as the
-  record, as the dispatch composition's § Shared-tree rules state. Stated
+  numbered from 2, its number kept across passes, D3). A seat the operator
+  asks for after the close readout reports to its name for the pass that
+  ended the review. Any seat whose name already holds a file (a
+  replacement, or a seat asked for after its loss) takes `-r<R>` before
+  `.md`, the first file staying as the record, as the dispatch
+  composition's § Shared-tree rules state. Stated
   in `skills/redteaming/references/formats.md` (layout) and
   `skills/subagent-driven-development/references/finish.md` (step 1).
 - **A complete report** (read by the controller for D2): the seat's report
