@@ -50,7 +50,7 @@ A **fix wave** is one fix dispatch plus its scoped re-review; one whose fix disp
 
 Every wave:
 
-- The implementer answers each finding fixed or NOT CONFIRMED in a fix report appended to its report file. Before going on, confirm each fixed answer names the covering tests, command, output, sibling instances (or none) and the fix's reach with its searches (or none), and each NOT CONFIRMED its evidence.
+- The implementer answers each finding fixed or NOT CONFIRMED in a fix report appended to its report file. Before going on, confirm each fixed answer names the covering tests, command, output, sibling instances and reach searches (each or none), and each NOT CONFIRMED its evidence.
 - Fixed: scoped re-review by instrument `re-reviewer`, its card filled, ruling each finding ADDRESSED or NOT ADDRESSED. New BLOCKER/MAJOR breakage it flags joins the open findings; its out-of-scope observations go to the ledger as deferred minors. A fix-report concern it leaves unruled is a missing verdict.
 - Dispute-only wave: nothing to re-review; the fix report's concerns become leads, routed as in step 2.
 - NOT CONFIRMED: ruled on under `crucible:subagent-driven-development § Disputes and adjudication`, those for the adjudicator as one batch.

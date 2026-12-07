@@ -389,7 +389,9 @@ named them. Four fixes closed the named site and left others. On one
 code project's branch review (2026-12-05), a fix changed a computation
 and left two prompts describing the old one, and a fix bounded the two
 producers a finding named and left two more breaching the same absolute
-bound, found at MAJOR with the cap's waves spent. In this repository
+bound, found at MAJOR with the cap's waves spent; another fix in that
+review left a later step assuming what it had made untrue, and a
+generated-input test still asserting it. In this repository
 (2026-12-07), a fix changed what a card carries and left the template
 reading it describing the old content. The sites missed were consumers
 of the changed behaviour or producers of what the invariant constrains,
