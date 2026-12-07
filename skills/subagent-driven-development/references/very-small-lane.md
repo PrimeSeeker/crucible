@@ -23,6 +23,7 @@ Fix waves run inline, the cleanup wave included, **for this lane only** supersed
 - `Departure: <change-list item or around-the-diff change> — <what was done>` — one per change-list item departed from or around-the-diff change, zero or more.
 - `Wave <n>: <X> findings (<b>B/<m>M/<k>m); re-review: <verdict>` — once the wave's re-review, if any, and its adjudication have returned; `re-review: none` for a wave that only disputes.
 - `Wave <n> (cleanup): <X> findings (<b>B/<m>M/<k>m); re-review: <verdict>` — for the cleanup wave, so a resumed controller sees it spent.
+- `Branch review pass <k>: without seat <n> — <why>` (`skills/requesting-code-review/extra-seats.md`).
 - `Note re-pinned: <note-path> @ <rev> — <operator decision>` — on an operator-approved change to the note's binding parts.
 - `Blocked: <what it waits on>` — on an operator ask an implementer's report raises; a resumed controller re-dispatches nothing until its answer stands under `## Adjudication rulings`.
 

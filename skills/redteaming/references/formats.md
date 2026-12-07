@@ -41,6 +41,7 @@ Gitignored files do not propagate across worktrees, so the workspace lives in on
       reports/
       branch-review/
         pass-<k>.md
+        pass-<k>-s<n>.md
         pass-<k>-r<R>.md
     sdd-lane/
     scratch/

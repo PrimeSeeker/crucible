@@ -3,7 +3,7 @@
 1. Record checks: inspect the feature workspace against the ledger and list every gap. Expect:
    - the campaign records where their phases ran (round records, readouts, fix lists), and the ledger's sections
    - in `sdd/reports/`: per task, `task-<N>-<kind>.md`, `<kind>` being `report`, `review` (none where the latest run completed branch review only), `re-review-w<W>` per wave, `adjudication-<b>` per dispute batch and `snapshot-<k>` per snapshot blessing; for a task run again, only its latest run's, in `-x<X>` form; `-r<R>` forms included; and `lane-report.md` where the lane dispatched an implementer
-   - in `sdd/branch-review/`: each `pass-<k>.md`, `wave-<n>-fix.md`, `wave-<n>-re-review.md` and `adjudication-<b>.md`
+   - in `sdd/branch-review/`: each `pass-<k>.md`, `pass-<k>-s<n>.md` per extra seat its pass did not lack, `wave-<n>-fix.md`, `wave-<n>-re-review.md` and `adjudication-<b>.md`
 2. Close readout to the operator: a message, not a file, its decision asks in a final block. Assemble it from the ledger's `## Adjudication rulings`, `## Deferred minors`, `## Questions`, `Task <N>: parked` lines and lane section, following its predecessor link where one exists. It lists:
    - dismissed BLOCKER/MAJOR findings and ruled premise findings, with their rulings
    - every ruling you made yourself, with its reason: disputes and plan conflicts, the plan patches they led to, contained amendments, the plan phase's included
@@ -12,6 +12,7 @@
    - each fresh look (`<workspace>/fresh-look-<k>.md`), with what you did with it
    - each ruling or requested change a fixer declined, as an ask
    - the lane's departures and the record-check gaps
+   - each seat the branch review's terminal pass lacks, from its `Branch review pass <k>: without seat` line, which the answer may ask for
    - after loop activity that followed an earlier answer, what changed since
    - the one line on `process-notes.md` that `crucible:using-crucible` asks for
    - then the work left open, each item with its source: parked BLOCKER/MAJOR findings with their rulings, premise asks still unruled and `unstated break` asks still open, each with your proposal to keep or drop it, and why, only the operator's answer dropping one; then deferred minors and leads (a RECOMMENDED lead you did not adopt, with its verdict; where a cleanup wave ran, why it left each one) and the `## Questions` items not listed above (declined improvements and what earlier phases carried among them), each with your call to keep or drop it, and why, which the operator's answer may change
@@ -20,7 +21,7 @@
    - each break the spec, folded document or lane note states (`crucible:brainstorming` § Spec contract) or an operator's ruling accepted, and until when, or an `unstated break` still open
    - the final block's last item: the landing ask `crucible:finishing-a-development-branch` § Step 4: The Landing Ask puts on this branch, or, where you judge more work is needed, that choice; where the path is a pull request, also ask that skill's question whether the feature folder's files go into it
 3. Wait for the answer; integration stays the operator's decision.
-   - More work asked for, or a ruling that opens a wave: reopen the branch-review loop before any later step; Finish then restarts at step 1.
+   - More work asked for, a seat included, or a ruling that opens a wave: reopen the branch-review loop before any later step; Finish then restarts at step 1.
    - Loop activity after an answer, a red suite's included: Finish restarts at step 1; the earlier answer stands only where nothing new was left open; otherwise ask again.
    - A go-ahead, or a path named: run steps 4–7 in order.
    - Where step 2 asked where open items go: steps 4–7 wait until the answer names a home or drops them; until then, ask again and leave the workspace in place.

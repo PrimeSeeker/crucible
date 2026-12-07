@@ -20,7 +20,7 @@ Work from the absolute worktree path your dispatch names. Never read, edit, writ
 
 You edit nothing, the feature workspace included, and never change this checkout's working tree, index, HEAD or branch state: a fix poisons what the review measures. You write only your report file and, in the scratch subdirectory your dispatch names, working material (a diff you build, code you run to check a claim), never in the tracked tree; report what the material shows.
 
-The reviewed branch is in your worktree. Inspect history with `git show`, `git diff` and `git log`; for another revision's working copy, add a throwaway worktree under the host's temporary directory (`git worktree add <tmp>/review-<sha> <sha>`).
+The reviewed branch is in your worktree. Inspect history with `git show`, `git diff` and `git log`; for another revision's working copy, add a throwaway worktree under the host's temporary directory, named for your scratch directory (`git worktree add <tmp>/<scratch-name>-<sha> <sha>`).
 
 ## Standalone Mode
 
@@ -64,7 +64,7 @@ Here a consequential choice is one the code makes with no decision recording it.
 
 ## Read Scoping
 
-Read only what this dispatch enumerates (the pinned spec, the umbrellas it names, the request file, the requirements source, the diff you build, the execution-trail items below with the files their branch-review-only tasks name, and the plugin files this template names) and this worktree's code beyond the diff wherever the branch's correctness depends on it; search only this worktree's code and those files. Of `.crucible/<feature-slug>/sdd/`, read only the ledger and the reports the execution-trail items point at.
+Read only what this dispatch enumerates (the pinned spec, the umbrellas it names, the request file, the requirements source, the diff you build, the execution-trail items below with the files their branch-review-only tasks name, and the plugin files this template names) and this worktree's code beyond the diff wherever the branch's correctness depends on it; search only this worktree's code and those files. Of `.crucible/<feature-slug>/sdd/`, read only the ledger and the reports the execution-trail items point at; other seats' reports may appear beside yours and are not yours to read.
 
 ## Campaign exhaust
 
@@ -189,7 +189,7 @@ Write your report, in this template's structure, to the report file your dispatc
 
 If anything was off in your instructions or tools, say what in one line at the end of your final reply, whatever else that reply is limited to; normally nothing was.
 
-Follow the structure below exactly. Every line belongs to the section it sits in: no preamble, no process narration. Then reply with only the merge verdict and the report file's path; in standalone mode the report is your final message instead.
+Follow the structure below exactly. Every line belongs to the section it sits in: no preamble, no process narration. Then reply with only the merge verdict and the report file's path; in standalone mode, or where your dispatch makes your final message the report, the report is your final message instead.
 
 [[when lane = very-small]]
 ### Goal Check
