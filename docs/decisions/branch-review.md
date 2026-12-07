@@ -197,7 +197,8 @@ maintainer's answer: "In abstract, fully parallel review would be nice
 different frames, similarly to redteaming). In practice I don't expect
 to run more than one extra Codex agent anytime soon". Separate frames
 for the seats are left for later. Every seat takes the one card, filled
-once, with its own report file and scratch directory; the branch
+once, with its own report file and scratch directory, and its own
+mandate reminder where its final message is the report (below); the branch
 reviewer's report keeps its name, so each reader of it stays as it is,
 and an extra seat keeps its number across passes, so a later pass and
 the ledger can name the seat a pass lacks. A seat whose dispatch makes
