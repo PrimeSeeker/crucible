@@ -283,13 +283,13 @@ judgment, the controller's call in the spec campaign, for the cap; the
 fresh look's analysis, for the two shapes.)
 
 Every seat on another host, in a branch review or a spec campaign, is
-told in its dispatch that it is stopped after 30 minutes, and the limit
-stays 30 minutes. The two features' seats returned reports, the first's
-time-boxed by its brief; a seat not told reads a large branch at its own pace
-and is cut off with no report. This withdrew the design's approved
-non-goal of adding no host mechanics. (Basis: measured, for the
-time-boxed seats; judgment, the controller's proposal, accepted by the
-maintainer.)
+told in its dispatch that it is stopped after 30 minutes, a limit that
+stays 30 minutes for branch reviews. The two features' seats returned
+reports, the first's time-boxed by its brief; a seat not told reads a
+large branch at its own pace and is cut off with no report. This
+withdrew the design's approved non-goal of adding no host mechanics.
+(Basis: measured, for the time-boxed seats; judgment, the controller's
+proposal, accepted by the maintainer.)
 
 ### Changes that ride a wave
 
