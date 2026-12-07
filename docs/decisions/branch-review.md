@@ -159,8 +159,8 @@ proposal, accepted by the maintainer.)
 On two features of one code project, of 2026-12-05 and 2026-12-06,
 sixteen and ten tasks each with its task review, the operator's
 instructions added a seat on another host to the branch review's passes,
-given the branch reviewer's template and time-boxed by its brief at about
-25 minutes. In the first it ran at passes 1, 3 and 4. At pass 1 the branch
+given the branch reviewer's template. In the first, time-boxed by its
+brief at about 25 minutes, it ran at passes 1, 3 and 4. At pass 1 the branch
 reviewer raised no BLOCKER or MAJOR and the second seat two MAJORs and an
 intent gap, all confirmed, one of them a lead the branch reviewer had
 ruled LEFT. Pass 2, the branch reviewer alone, raised none and so ended
@@ -174,7 +174,7 @@ passes: the second seat raised every MAJOR that opened a wave, four in
 pass 1 and one each in passes 2 and 3, the branch reviewer only MINORs; the three waves ran to the cap,
 and pass 4 left no BLOCKER or MAJOR. In that feature's spec campaign,
 four of the same seat's seven round-1 MAJORs were found by no other
-seat. In both features its findings held against the files. Nothing in
+seat. In the first feature its findings held against the files. Nothing in
 the skill said how to run such a pass, and the controllers improvised
 each part: one card handed to both seats as a file pointer, the other
 host's final message saved as its report, the two reports merged into one
@@ -208,7 +208,9 @@ reads another's
 report of its pass, a seat that reads another's findings being no
 longer a second opinion. (Basis: measured, for the failure and the
 flagged report; judgment, the controller's proposal, accepted by the
-maintainer, the words quoted being the maintainer's.)
+maintainer, the words quoted being the maintainer's; the controller's
+calls in the spec campaign, for the stable seat number and the
+final-message report.)
 
 A lost extra seat is not replaced, what it wrote is taken, and the pass
 may end the review without it; the ledger names the pass and the seat,
@@ -225,8 +227,10 @@ counts as complete only with the template's final section, so that a
 fragment from a run stopped at its limit does not pass for a clean
 report. (Basis: judgment, the controller's proposal, which the
 maintainer chose over a pass that cannot end the review until the seat
-returns; the controller's calls in the spec campaign, for the
-completeness test.)
+returns, for a usage limit on the other host; the controller's proposal
+from a fresh look, which the maintainer accepted, for a seat lost on
+this host and an extra seat owing no verdict; the controller's calls in
+the spec campaign, for the completeness test.)
 
 The design first approved merged a pass's reports into one findings
 list, with rules for a defect two seats rated differently, and had the
@@ -260,8 +264,8 @@ evidence every ask's claims owe (`crucible:redteaming § Merge and
 finding hygiene`). These are the checks any reviewer's finding gets. The
 cost: a false BLOCKER or MAJOR that is a pass's only one spends a wave of
 the cap unless the controller disputes it first, and a false MINOR
-reaches the operator's list unchecked, as any seat's does; in the two
-features the seat's findings held. (Basis: judgment, the controller's
+reaches the operator's list unchecked, as any seat's does; in the first
+feature the seat's findings held. (Basis: judgment, the controller's
 proposal from a fresh look, which the maintainer accepted over the check
 in the design they had approved; the controller's calls in the spec
 campaign, for the very-small lane and decision asks.)
@@ -275,13 +279,13 @@ would give the reader that ruled left a lead the other seat confirmed a
 veto over that seat, and the extra seat reading the final head once after
 the review ends, which would bring its findings a wave late on a cap the
 second feature already reached. (Basis: measured, for the second feature;
-judgment, the controller's proposal, accepted by the maintainer, for the
-cap; the fresh look's analysis, for the two shapes.)
+judgment, the controller's call in the spec campaign, for the cap; the
+fresh look's analysis, for the two shapes.)
 
 Every seat on another host, in a branch review or a spec campaign, is
 told in its dispatch that it is stopped after 30 minutes, and the limit
-stays 30 minutes. The two features' seats, time-boxed by their brief,
-returned reports; a seat not told reads a large branch at its own pace
+stays 30 minutes. The two features' seats returned reports, the first's
+time-boxed by its brief; a seat not told reads a large branch at its own pace
 and is cut off with no report. This withdrew the design's approved
 non-goal of adding no host mechanics. (Basis: measured, for the
 time-boxed seats; judgment, the controller's proposal, accepted by the
