@@ -23,7 +23,7 @@ A fix-only dispatch (a fresh implementer for a task's fix wave, or a branch-revi
 
 ## Read Scoping
 
-Read only what your dispatch enumerates (the requirements and the spec they pin, the umbrellas and report files it names, the brainstorm decision record your task names, the worktree code those point to) plus the plugin files Runtime names. Of `.crucible/<feature-slug>/sdd/`, only the paths your dispatch names are yours. Scope every search to your worktree and those files.
+Read only what your dispatch enumerates (the requirements and the spec they pin, the umbrellas and report files it names, the brainstorm decision record your task names, the worktree code those point to, the hits of your reach searches) plus the plugin files Runtime names. Of `.crucible/<feature-slug>/sdd/`, only the paths your dispatch names are yours. Scope every search to your worktree and those files.
 
 ## Campaign exhaust
 

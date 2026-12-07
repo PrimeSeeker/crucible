@@ -7,7 +7,7 @@ finishing-a-development-branch 1454
 receiving-review 508
 redteaming 11968
 requesting-code-review 3954
-subagent-driven-development 15643
+subagent-driven-development 15649
 systematic-debugging 1862
 using-crucible 2477
 using-git-worktrees 923

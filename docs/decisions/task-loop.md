@@ -417,9 +417,9 @@ the re-reviewer makes, which may cost a wave over search terms. (Basis:
 judgment, the branch reviewer's question, adopted by the maintainer.)
 The controller's check and the re-review also confirm an invariant
 finding's test, or why no seam reaches it: an omitted test claims
-nothing, so verifying the report's claims would not catch it. No case on
-record lacked one; the one invariant fix on record got its test because
-the brief asked. (Basis: judgment, the branch reviewer's question,
+nothing, so verifying the report's claims would not catch it. The one
+invariant finding on record got its test in its last fix, because the
+brief asked; its first fix records none. (Basis: judgment, the branch reviewer's question,
 adopted by the maintainer.)
 
 ### Drift found after the fact
