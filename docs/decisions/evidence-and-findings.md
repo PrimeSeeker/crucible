@@ -244,9 +244,11 @@ brainstorming's consumer sweep and trace before the list freezes, a
 seat's suggested wording being a proposal traced like the controller's
 own, and what the trace finds lands as restating sites, which the blind
 verifier already checks, with no new record field. Execution's waves
-are left out by choice: each is followed by a scoped re-review and, at
+were left out by choice, each being followed by a scoped re-review and, at
 the branch review, a full-scope pass, while a campaign's last wave is
-read only by the verifier and the terminal pass. The trace adds a little
+read only by the verifier and the terminal pass; since 2026-12-07 a fix
+report's reach answers it there (`docs/decisions/task-loop.md` § A fix's
+reach). The trace adds a little
 work to every fix list of every feature, which word counts do not show.
 An agent's proposal, which the maintainer accepted. (Basis: measured,
 for the clusters; judgment, accepted by the maintainer, for the rule.)
@@ -347,6 +349,7 @@ records that cite "the audit" draw on these figures. (Basis: measured.)
 
 ## Changes
 
+- 2026-12-07: execution's fix waves are no longer left out of the consumer sweep: a fix report's reach answers it there (`docs/decisions/task-loop.md` § A fix's reach); because four fixes on record closed the named site while the scoped re-review and the full-scope pass, the reasons given for leaving them out, were not placed to see the other sites.
 - 2026-12-01: the outcome of the read of 2026-11-30 for the lane's goal check is recorded: 29 checks called no note a mismatch while 3 of 12 notes departed from the approved design, each disclosed. No position changes.
 - 2026-11-24: the branch reviewer runs the goal check only on the very-small lane, keeping the request among its inputs; because in the re-audit all 85 branch-review goal checks raised nothing, several checking against the controller's summaries of a request that held only approvals, while round 1's goal checks changed designs and the lane's is the one check of the note's exclusions against what was asked.
 - 2026-11-23: the re-audit's outcomes for the retired premise hold and the narrowed goal check are recorded: the hold's target failure occurred once and the terminal pass caught it, at the cost of a round, and 85 branch-review goal checks raised nothing, several noting a request that held only approvals. No position changes.
