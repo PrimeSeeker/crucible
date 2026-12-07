@@ -297,6 +297,18 @@ MINOR), which does not say what the reviews missed. An agent's recommendation to
 overtaken, which the maintainer accepted. (Basis: measured, for the tally;
 judgment, accepted by the maintainer.)
 
+### How often seat text is used
+
+On 2026-12-07 the maintainer asked whether seat text could be split further by case, since cases keep accumulating and not every one is needed on every dispatch. The seven agents' bodies had grown from 13,479 words at `5546425` (2026-11-05) to 14,974 at `e862fe2`, 11%, while what a controller loads in the execution phase stayed level, -0.3% in characters over the files the route manifests list (`docs/decisions/authoring-crucible.md` § Resident tokens per route). Two counts followed. (Basis: measured.)
+
+By the dispatch: of the 14,919 words of the seven rendered templates, 942 sit under a selector, and an agent's reading put about 900 more as depending on what the controller knows when it dispatches (the umbrella clauses, the implementer's After Review Findings section until findings arrive, the branch reviewer's standalone mode). That is about a tenth of what a dispatch carries, half of it already marked inert. (Basis: measured, for the selector words; judgment, an agent's estimate, for the rest.)
+
+By use: a script read the reports, replies and tool calls of the 1,815 instrument seats dispatched from 2026-11-06 to 2026-12-07 in 66 sessions, 1,584 of them on one code project and 231 on crucible's own repository, and counted how often each event-keyed section shows in a seat's output. Most show routinely: an implementer's Decision Log held an entry in 388 of 404, its Questions in 346 and its Concerns in 323, and 126 wrote a fix report; a task reviewer staked a MINOR in 260 of 286, raised a question in 255 and ruled on a concern in 249; a redteam seat raised a question in 304 of 305 and staked a MAJOR in 262. Few show rarely: no implementer filled a premise-findings heading, 9 replied BLOCKED and 1 NEEDS_CONTEXT, and 6 answered a finding NOT CONFIRMED; no branch reviewer of 277 ran in standalone mode or answered the overturn question yes; no task reviewer staked a BLOCKER; 11 of 259 re-reviews left a finding NOT ADDRESSED. The sections behind those come to some 400 to 500 words, about 3% of the seats' text, and most say what a seat does in the rare case that needs it. The script matched headings, labels and file names: no report was read to check a match, and a section that forbids something leaves nothing to count. (Basis: measured, by script, with no read of the reports.)
+
+The script also counted the reads a template leaves to its seat, a read being the read tool or a shell command naming the file. A branch reviewer on the very-small lane opened the lane text (`skills/requesting-code-review/very-small-lane-review.md`) in 172 of 173 dispatches, and the review-terms section the same passage points to in 118. An implementer whose report shows a failing run opened `skills/subagent-driven-development/writing-good-tests.md`, which its template has it read before writing or changing tests, in 165 of 350; one whose report names agent-read text opened `skills/writing-skills/SKILL.md` in 86 of 213, that denominator a keyword match; and 5 of 404 opened `skills/systematic-debugging/SKILL.md` or called a skill, where 38 reports mention a root cause or an unexpected failure. Why a seat skipped a read is not known, and nothing here ties a skip to its template's length. (Basis: measured, by script.)
+
+So seat text is not split further by case. A split could remove about a tenth of a dispatch's text once, against 11% of growth in a month; little of the text is rarely used; and a seat made a read its template leaves to it about half the time, except the one holding its binding content. § The splice's reason for rendering shared text into each template stands. What the counts leave open is in `docs/backlog/seat-text-census.md`. An agent's recommendation, which the maintainer accepted. (Basis: judgment, accepted by the maintainer.)
+
 ### Report files
 
 On 2026-08-21 report writes were made explicit: each template's read-only
@@ -563,9 +575,11 @@ judgment, accepted by the maintainer.)
 - **Tightening the redteam seat's read scope**: 8 to 32% of its staked
   BLOCKERs and MAJORs, by count, mention a file only a read past it reached
   (§ What seats read); other seats' scopes have no such measurement.
+- **Splitting seat text further by case** (2026-12-07), a passage sent only where its case applies or more text behind a read the seat makes: about a tenth of a dispatch's text depends on the dispatch, about 3% is rarely used, and seats made such reads about half the time (§ How often seat text is used).
 
 ## Changes
 
+- 2026-12-07: seat text is not split further by case, on two counts: about a tenth of what a dispatch carries depends on the dispatch, and across 1,815 seats most event-keyed sections show routinely in a seat's output while the reads a template leaves to its seat were made about half the time; because the maintainer asked whether a finer split could offset the seats' growth.
 - 2026-12-07: § Report file has a seat whose host asks for the full report in its reply write the file first all the same and reply as its template asks; because a seat resolved that conflict by dropping the file.
 - 2026-12-04: the roster of who raises premise findings is cut from the seat reference's preamble; because no seat or controller acts on it, which templates take § Premise findings settling who raises them.
 - 2026-12-02: the blind verifiers' report-file misses are accepted and no longer counted, their resume or marked save losing nothing where the controller's check runs, and the re-audit's counts of them move here from the closed backlog item; because the fix the count proposed, an absolute report path, was already in place, and the three seats of the read of 2026-11-30 that said they had no usable Write tool never called it. The verifier on the default role is rejected.
