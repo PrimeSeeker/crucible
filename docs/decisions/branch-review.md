@@ -12,6 +12,8 @@
 
 **The loop.** A fix wave opens on a BLOCKER or MAJOR or a lead confirmed as an intent or scope gap, and otherwise only as the cleanup wave, for a ruling or requested work (below) or for a change the controller adopts from a fresh look: one fresh implementer with the complete findings list, then a scoped re-review, disputes ruled as `docs/decisions/adjudication.md` states. A wave that leaves no BLOCKER or MAJOR open is followed by a full-scope pass, and the pass that ends the review is the branch review's terminal pass, a branch-reviewer dispatch. The cap is three waves, every wave counting; a finding that would need a fourth goes to the operator as a decision ask. A premise finding is a decision ask, not an open BLOCKER or MAJOR, and holds no merge gate by itself. Off the very-small lane a DRIFT finding is a decision ask to the operator, revert or repair; on the lane, drift from the note is a wave finding. A red suite at SDD's Finish is a BLOCKER that opens a wave. A conflict the controller resolves by hand, in a rebase or at the merge, takes a full-scope pass on the result before landing (`skills/subagent-driven-development/references/finish.md`, step 5). Fixes are never the controller's, the very-small lane excepted (`crucible:requesting-code-review § The branch-review loop`; `skills/subagent-driven-development/references/drift.md`).
 
+**Extra seats.** Beside the branch reviewer, a full-scope pass runs every extra seat, on either host, that the operator's instructions or request ask for at it; crucible never proposes one, and the controller never leaves one out by its own choice. Each report is taken by itself as the branch reviewer's is, nothing in one lowering, closing or answering anything in another, and the review ends on a pass none of whose reports leaves a BLOCKER or MAJOR open. An extra seat owes no verdict; a lost one is not replaced and holds up nothing, its loss named in the ledger and the close readout. A seat on another host is told its time limit (`skills/requesting-code-review/extra-seats.md`; `skills/subagent-driven-development/references/finish.md`; `skills/using-crucible/references/claude-code-dispatch.md`).
+
 **Changes that ride a wave.** An improvement the controller adopts, an operator's ruling and work the operator asked for enter a wave's findings list as labelled changes, applied or declined with a reason; with no defect to confirm, none is answered NOT CONFIRMED or disputed. A declined ruling or requested change goes back to the operator in the next close readout; a declined improvement is work left open (`crucible:requesting-code-review § The branch-review loop`; `skills/subagent-driven-development/references/very-small-lane.md`; `docs/decisions/records-and-workspace.md`).
 
 **Rulings in execution.** A premise ruling the operator gives during the task loop lands as a plan change at the next task boundary; one given at the branch review or its close readout opens a branch-review wave, counted against the cap, and SDD's Finish restarts after it. Work the operator's close-readout answer asks for opens a wave the same way where the spec and plan already require it or the readout listed it; other work is new scope, a feature of its own (`skills/redteaming/references/premise-asks.md` § Premise findings; `crucible:subagent-driven-development § Plan changes mid-execution`; `crucible:requesting-code-review § The branch-review loop`).
@@ -151,6 +153,139 @@ at most one later full pass, waves after it ending on their scoped
 re-review, and later passes relying on earlier ones for files no wave
 touched. (Basis: measured, for the figures; judgment, the controller's
 proposal, accepted by the maintainer.)
+
+### Extra seats in a full-scope pass
+
+On two features of one code project, of 2026-12-05 and 2026-12-06,
+sixteen and ten tasks each with its task review, the operator's
+instructions added a seat on another host to the branch review's passes,
+given the branch reviewer's template and time-boxed by its brief at about
+25 minutes. In the first it ran at passes 1, 3 and 4. At pass 1 the branch
+reviewer raised no BLOCKER or MAJOR and the second seat two MAJORs and an
+intent gap, all confirmed, one of them a lead the branch reviewer had
+ruled LEFT. Pass 2, the branch reviewer alone, raised none and so ended
+the review. At pass 3, after a cleanup wave and a fresh-look wave, the
+branch reviewer found the branch ready to merge while the second seat
+raised a MAJOR and two MINORs, all reproduced by the controller and all
+left over from the first wave's fixes: the review had not converged. At
+pass 4 it raised four MINORs, three reproduced with its probes, and the
+branch reviewer nothing. In the second feature both seats ran in all four
+passes: the second seat raised every MAJOR that opened a wave, four in
+pass 1 and one each in passes 2 and 3, the branch reviewer only MINORs; the three waves ran to the cap,
+and pass 4 left no BLOCKER or MAJOR. In that feature's spec campaign,
+four of the same seat's seven round-1 MAJORs were found by no other
+seat. In both features its findings held against the files. Nothing in
+the skill said how to run such a pass, and the controllers improvised
+each part: one card handed to both seats as a file pointer, the other
+host's final message saved as its report, the two reports merged into one
+wave's list with severities reconciled, ledger lines naming both seats,
+a status check over both and a guard wait for a host that sends no
+completion notice; and the branch reviewer twice flagged the other
+seat's in-progress report beside its own as unexplained. The maintainer
+asked: "Please file the need for parallel branch reviews support".
+(Basis: measured, as a backlog item filed after them recorded it, not
+re-measured, the features' workspaces having gone with their worktrees.)
+
+A pass runs the seats the operator's instructions or request ask for at
+it, read afresh at each pass as a spec campaign reads them each round, so
+crucible keeps no seat set of its own; what the failure needs is that
+the controller never leaves an asked-for seat out by its own choice, and
+that a pass lacking one says so. The mechanism serves any number of
+extra seats on either host, the controller's generalization of the
+maintainer's answer: "In abstract, fully parallel review would be nice
+(partially to support more model diversity, partially to support
+different frames, similarly to redteaming). In practice I don't expect
+to run more than one extra Codex agent anytime soon". Separate frames
+for the seats are left for later. Every seat takes the one card, filled
+once, with its own report file and scratch directory; the branch
+reviewer's report keeps its name, so each reader of it stays as it is,
+and an extra seat keeps its number across passes, so a later pass and
+the ledger can name the seat a pass lacks. A seat whose dispatch makes
+its final message the report, as a seat on another host's does, gives
+the full report there, its card and template agreeing, since a reply of
+only a verdict and a path would leave the saved report empty. No seat
+reads another's
+report of its pass, a seat that reads another's findings being no
+longer a second opinion. (Basis: measured, for the failure and the
+flagged report; judgment, the controller's proposal, accepted by the
+maintainer, the words quoted being the maintainer's.)
+
+A lost extra seat is not replaced, what it wrote is taken, and the pass
+may end the review without it; the ledger names the pass and the seat,
+the close readout names a seat the terminal pass lacks, and the
+operator's answer may ask for it on the current head. A usage limit on
+the other host is an expected trade-off, and a pass that could not end
+the review until the seat returned could stall a landing for days. A
+seat lost on this host is not replaced either, the pass being complete
+without it. The pass stays the branch reviewer's, with all a pass owes,
+as a spec campaign's round stays complete without its seat on another
+host (`docs/decisions/spec-campaign.md`), so an extra seat owes no
+verdict and a lead it leaves unruled is not a missing one. A report
+counts as complete only with the template's final section, so that a
+fragment from a run stopped at its limit does not pass for a clean
+report. (Basis: judgment, the controller's proposal, which the
+maintainer chose over a pass that cannot end the review until the seat
+returns; the controller's calls in the spec campaign, for the
+completeness test.)
+
+The design first approved merged a pass's reports into one findings
+list, with rules for a defect two seats rated differently, and had the
+controller check each of another host's findings against the files
+before merging, as a spec campaign does. A fresh look found the merge
+managing a collapse nothing downstream needs: nothing the loop does with
+a report subtracts. A finding opens or rides a wave, a lead confirmed is
+a finding in its seat's report, a label routes only its own finding, and
+the verdict line decides nothing, so taking each report as one is taken
+today gives each seat's strongest stake its effect with no rules of its
+own, while the merge's rules drew further findings in the spec campaign,
+its round 1's sitting on round 0's patches. The cost is deduplication: a
+defect two seats report is two lines on the fix list and two answers. The ending rule stays the
+loop's own, its input widened to every report of the pass. (Basis:
+judgment, the controller's proposal from a fresh look, which the
+maintainer accepted over the merge in the design they had approved.)
+
+In a spec campaign each finding of a seat on another host is checked
+against the files before it merges
+(`skills/redteaming/references/merge-and-finding-hygiene.md`): there
+the controller writes the fix, and nothing else stands between a wrong
+finding and an edit; one audit had found about half that seat's claims
+holding only partly (`docs/decisions/spec-campaign.md`). The branch
+review adds no such check, since one already stands in that place. Off
+the very-small lane its controller writes no fix and keeps the diff out
+of its context; the fix implementer confirms each defect and names its
+cause before editing, or answers NOT CONFIRMED, which goes to Disputes,
+and on the very-small lane the controller as fixer confirms it the same
+way; a finding that reaches the operator as a decision ask carries the
+evidence every ask's claims owe (`crucible:redteaming § Merge and
+finding hygiene`). These are the checks any reviewer's finding gets. The
+cost: a false BLOCKER or MAJOR that is a pass's only one spends a wave of
+the cap unless the controller disputes it first, and a false MINOR
+reaches the operator's list unchecked, as any seat's does; in the two
+features the seat's findings held. (Basis: judgment, the controller's
+proposal from a fresh look, which the maintainer accepted over the check
+in the design they had approved; the controller's calls in the spec
+campaign, for the very-small lane and decision asks.)
+
+A review with an extra seat finds more and so reaches the cap of three
+waves sooner, as the second feature's did. The cap stays, the operator's
+answer at it being what may open a fourth (`crucible:requesting-code-review
+§ The branch-review loop`). The same fresh look weighed two other shapes:
+the extra seat's findings reaching the branch reviewer as leads, which
+would give the reader that ruled left a lead the other seat confirmed a
+veto over that seat, and the extra seat reading the final head once after
+the review ends, which would bring its findings a wave late on a cap the
+second feature already reached. (Basis: measured, for the second feature;
+judgment, the controller's proposal, accepted by the maintainer, for the
+cap; the fresh look's analysis, for the two shapes.)
+
+Every seat on another host, in a branch review or a spec campaign, is
+told in its dispatch that it is stopped after 30 minutes, and the limit
+stays 30 minutes. The two features' seats, time-boxed by their brief,
+returned reports; a seat not told reads a large branch at its own pace
+and is cut off with no report. This withdrew the design's approved
+non-goal of adding no host mechanics. (Basis: measured, for the
+time-boxed seats; judgment, the controller's proposal, accepted by the
+maintainer.)
 
 ### Changes that ride a wave
 
@@ -531,6 +666,9 @@ accepted by the maintainer.)
 - **At most one later full pass**, waves after it ending on their scoped re-review, put to the maintainer on 2026-12-02 and not chosen: a wave can itself bring a MAJOR that only a full pass sees, as one that added a rule did (§ Why).
 - **Later passes relying on earlier ones for files no wave touched**, what the largest branch's later passes did unasked, put to the maintainer on 2026-12-02 beside the above and not chosen: a second opinion reads the whole branch (§ Why).
 - **A file of their own for the ledger's questions**, so that no pass reads an earlier pass's questions: the threat is anchoring, with no effect on record, and the maintainer wanted no machinery for it without one (§ Why, The ledger's questions).
+- **A merged findings list per pass**, with rules for a defect two seats rate differently and the controller's check of another host's findings before merging: nothing the loop does with a report subtracts, and the fixer and Disputes check every finding a wave takes (§ Why, Extra seats in a full-scope pass).
+- **A seat set fixed at the first pass**, a review ending only on a pass with all of them: the operator's instructions are the set, read at each pass, and a pass that waits for a lost seat could stall a landing for days (§ Why, Extra seats in a full-scope pass).
+- **An extra seat's findings as leads for the branch reviewer**, or its one read of the final head after the review ends: the first gives the reader that left a lead the other seat confirmed a veto over the other seat, the second brings its findings a wave late (§ Why, Extra seats in a full-scope pass).
 - **A review-package script**: 173 lines for what a reviewer with a shell
   of its own runs in a few git commands (§ Why).
 - **Per-finding fixers**: each rebuilds context and re-runs suites, and in
@@ -539,6 +677,7 @@ accepted by the maintainer.)
 
 ## Changes
 
+- 2026-12-07: a full-scope pass runs, beside the branch reviewer, every extra seat the operator's instructions or request ask for at it, each report taken by itself and the review ending on a pass none of whose reports leaves a BLOCKER or MAJOR open; a lost extra seat is not replaced and holds up nothing, named in the ledger and the close readout; a seat on another host is told its time limit; because on two features of one code project controllers improvised every part of such a pass, and one review ended on a pass run without the extra seat before it had converged. A merged findings list with the controller's check of another host's findings, a seat set fixed at the first pass, and an extra seat's findings as leads or as a closing read are rejected.
 - 2026-12-03: a change the controller adopts from a fresh look opens a wave, counted against the cap, no longer only riding one; because on one lane a fresh look's restructure waited a full-scope pass for a lead to be confirmed before a wave could take it.
 - 2026-12-02: the full-scope pass after every wave and the ledger's `## Questions` read by later passes both stay, the questions the read of 2026-11-30 reopened closed by the maintainer's rulings; because no wave introduced any of the four later MAJORs the two reads traced, so a later pass is a second opinion, and a wave can itself bring a MAJOR only a full pass sees, so the pass follows each wave; and because the questions' threat is anchoring, with no effect on record, in the maintainer's judgment probably not actionable without a randomized trial. At most one later pass, later passes relying on earlier ones for files no wave touched, and a file of the questions' own are rejected.
 - 2026-12-02: record corrections reach any document that instructs no agent, a decision record or documentation that binds no work or an open item no feature in flight has taken as its incoming document, and add nothing beyond the finding; because half the corrections of the read of 2026-11-30 went beyond the old letter, four to reference documents, and "binds no work" had failed once as a judgment on an open item.

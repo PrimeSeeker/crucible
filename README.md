@@ -270,8 +270,12 @@ redteam's first round: a line in your instruction file asks for it (say,
 starts one unasked. The evidence is anecdotal: on record it once caught a
 blocking flaw the other reviewers had missed, and elsewhere it added
 little or nothing; in one audit about half its claims held only partly,
-so crucible checks each of its findings against the files. It spends the
-other host's usage. Only Codex started from Claude Code has been
+so in a redteam crucible checks each of its findings against the files.
+A line can also ask for such a seat in the branch review's full-scope
+passes, beside the branch reviewer; there, as for the branch reviewer's
+own findings, the fixer confirms each finding a fix wave takes before
+editing, and one that does not hold goes to a dispute. A seat on the
+other host spends that host's usage. Only Codex started from Claude Code has been
 measured, not the reverse.
 
 ## Cost, models and permissions
