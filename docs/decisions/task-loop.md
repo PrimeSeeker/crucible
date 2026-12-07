@@ -403,9 +403,14 @@ re-runs them, reading the hits the fix left unchanged; in the first case
 the report said no prompt needed an edit, and the re-review
 passed it. The reach adds hunks in a capped loop, the cost the rejection
 of folding in during fix waves names, but they are the finding's own
-defect at other sites, not an improvement found nearby. (Basis: measured,
-for the four cases; judgment, accepted by the maintainer, for the
-re-review's re-run over confirming the list is present.)
+defect at other sites, not an improvement found nearby. A site the wave
+may not change (binding content, another task's file, frozen history)
+stays with its reason and is proposed where it needs changing: as first
+written, the re-review would rule NOT ADDRESSED on a hit that no fix
+could clear without breaking another limit, which the feature's own
+branch review found. (Basis: measured, for the four cases; judgment,
+accepted by the maintainer, for the re-review's re-run over confirming
+the list is present; the controller's call, for the reason a site stays.)
 
 ### Drift found after the fact
 
@@ -544,7 +549,7 @@ maintainer.)
 
 ## Changes
 
-- 2026-12-07: a fix answered fixed names its reach, the sites describing or depending on behaviour it changes and, for a finding stating an invariant, every producer of what it constrains, with a test stating the invariant where a seam reaches it, each with the search that found it, and the scoped re-review re-runs those searches; because four fixes on record closed the named site and left consumers or producers the sibling line, which looks in the diff for the defect's shape, was not placed to see.
+- 2026-12-07: a fix answered fixed names its reach, the sites describing or depending on behaviour it changes and, for a finding stating an invariant, every producer of what it constrains, with a test stating the invariant where a seam reaches it, each with the search that found it or the reason it stays, and the scoped re-review re-runs those searches; because four fixes on record closed the named site and left consumers or producers the sibling line, which looks in the diff for the defect's shape, was not placed to see.
 - 2026-12-02: the re-reviewer runs on the default role on the very-small lane, its reasons recorded in `docs/decisions/routes.md`; because there it checks the controller's own fix.
 - 2026-12-01: the outcomes of the read of 2026-11-30 are recorded: task reviews and implementers' first statuses, their stops settled by the controller; 11 of 12 marked tasks completing branch review only, 10 of them after the 2026-11-24 change, no BLOCKER or MAJOR found on them; one task reaching a second fix wave and none a third; and snapshot blessing again not firing. No position changes.
 - 2026-11-24: a task marked `Review: branch only` reporting concerns completes branch review only as one reporting none does, its concerns reaching the branch reviewer as leads; a failed gate or a `plan changed` re-run still sends it to its task review; because in the re-audit any concern sent a marked task to its task review and 114 of 144 implementers reported concerns, so 3 of 17 marked tasks completed branch review only, while the 4 of the 14 reviewed anyway that drew fixes drew prose defects a branch review would plausibly catch, and the mark's criterion already excludes tasks whose details something else builds on. The rejection of a marked task's concerns as leads alone is withdrawn.
