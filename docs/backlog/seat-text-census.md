@@ -9,7 +9,7 @@
   - the very-small-lane branch reviewer's review-terms section: no case it serves arose.
 - No implementer of 404 raised a premise finding. The maintainer kept the implementer's § Premise findings as it is, to be rechecked at a later re-audit (2026-12-08).
 - Seats' output is large where their templates expect little: 323 of 404 implementers raised a concern and 346 a question, and 304 of 305 redteam seats raised a question. A reviewer rules on each concern and the controller routes each question; what that costs was not measured.
-- The census's counts come from one script over transcripts, 87% of the seats on one code project.
+- The census's counts come from one script over transcripts, 87% of the seats on one code project; no read has checked its matches for concerns and questions.
 
 ## Follow-up
 
