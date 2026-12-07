@@ -65,31 +65,37 @@ All lightly held; none is firm.
   seats on any host, generalizing the operator's wish for fully parallel
   review, and the operator accepted it, one extra seat on the other host
   being what is expected in practice.
-- **D2. A lost extra seat.** An extra seat owes the pass nothing: what its
-  report holds is taken, whole or in part, and a verdict it leaves out is
-  not a missing one. One that ends with no report, after the dispatch
-  composition's item 5 recovery every seat gets, or stopped at its
-  dispatch reference's time limit, is lost: not replaced, and the pass may
-  end the review without it. Where the pass that ends the review lacks a
-  seat asked for at it or had by an earlier pass, the close readout says
-  so, and the operator's answer may ask for that seat: it then reads the
-  branch at its current head, and its findings feed the loop as any pass's
-  do. A lost branch-reviewer seat is replaced as today. Rationale: the
-  operator's ruling, choosing this over a pass that cannot end the review
-  until the seat returns; a usage limit on the other host is an expected
-  trade-off, and one lasting days could stall a landing. The loss is
-  visible rather than silent.
+- **D2. A lost extra seat.** An extra seat owes the pass nothing: a
+  verdict it leaves out is not a missing one, and whatever its report
+  holds is taken. It is lost when its run yields no complete report (§
+  Interfaces & boundaries); a lost extra seat, on either host, is not
+  replaced, what it wrote is still taken, and the pass may end the review
+  without it. Where the pass that ends the review lacks a seat asked for at
+  it or had by an earlier pass, the close readout says so, and the
+  operator's answer may ask for that seat: it then reads the branch at its
+  current head, and its findings feed the loop as any pass's do. A lost
+  branch-reviewer seat is replaced as today. Rationale: the operator's
+  ruling, choosing this over a pass that cannot end the review until the
+  seat returns; a usage limit on the other host is an expected trade-off,
+  and one lasting days could stall a landing. A seat on this host is not
+  replaced either, since the pass is complete without it and running it
+  again is the operator's word. The completeness test keeps a fragment
+  from passing for a clean report: the loss stays visible rather than
+  silent.
 - **D3. One card, a report per seat.** The controller fills the branch
   reviewer's card once; every seat of the pass takes it, differing only in
-  its report path and scratch directory, and, for a seat whose dispatch
-  returns its report as its final message, the mandate reminder's return
-  clause, which then says so. The branch reviewer's report keeps its name,
-  `sdd/branch-review/pass-<k>.md`; extra seat `<n>` (numbered from 2)
-  reports to `sdd/branch-review/pass-<k>-s<n>.md`. Rationale: the dispatch
-  composition already fills a card per seat; an unchanged name for the
-  branch reviewer's report leaves every reader of it as it is; and a card
-  telling a seat on another host to reply with only its verdict and path
-  would leave its saved report empty.
+  its report path and scratch directory. The branch reviewer's report keeps
+  its name, `sdd/branch-review/pass-<k>.md`; extra seat `<n>` reports to
+  `sdd/branch-review/pass-<k>-s<n>.md`, the extra seats numbered from 2 in
+  the order the operator's instructions name them, each keeping its number
+  in every pass. A seat whose dispatch says its final message is its report
+  (a seat on another host) gives the full report as that message, card and
+  template agreeing with its dispatch. Rationale: the dispatch composition
+  already fills a card per seat; an unchanged name for the branch
+  reviewer's report leaves every reader of it as it is; a stable number
+  lets a later pass and the ledger name the seat a pass lacks; and a card
+  or template telling a seat on another host to reply with only its
+  verdict and path would leave its saved report empty.
 - **D4. Independent reads.** No seat of a pass reads another seat's report
   of that pass, and no two seats of a pass share a working path; the
   branch reviewer's template says other seats' reports may appear beside
@@ -108,10 +114,13 @@ All lightly held; none is firm.
   report subtracts (a finding opens or rides a wave, a confirmed lead is a
   finding in its seat's report, a label routes its own finding), so taking
   each report as one is taken today gives a seat's strongest stake its
-  effect with no merge rules; the controller, who reads no diff, adds no
-  check of its own on another host's findings, the fix implementer's
-  confirmation and Disputes being that check. The operator's ruling,
-  accepting this over the controller's merge into one list (fresh look 1).
+  effect with no merge rules. Another host's findings get the checks any
+  finding gets and no extra one: one reaching a wave is confirmed or
+  answered NOT CONFIRMED by its fixer (on the very-small lane, the
+  controller as fixer), and one reaching the operator as a decision ask
+  carries the evidence every decision ask's claims owe. The operator's
+  ruling, accepting this over the controller's merge into one list and its
+  check of another host's findings (fresh look 1).
 - **D6. What ends the review.** A full-scope pass ends the review when no
   report of it leaves a BLOCKER or MAJOR open, read as the loop reads one
   report today; that pass is the branch review's terminal pass. Rationale:
@@ -120,15 +129,18 @@ All lightly held; none is firm.
 - **D7. The ledger line.** A pass that lacks a seat asked for at it, or one
   an earlier pass had, gets one line naming the pass, the seat and why
   (lost, with what happened; the instructions' scope; the operator's word),
-  under `## Progress`, on the very-small lane under `## Lane`. Other passes
+  under `## Progress`, on the very-small lane under `## Lane`, written once
+  the pass's seats have returned or been lost, before any wave it opens. Other passes
   get none, as today. Rationale: the close readout (D2) and a resumed
   controller read a pass's missing seat from the ledger, not from memory;
   the report files show which seats a pass had.
-- **D8. The time limit, told.** A seat on another host is told, in its
-  dispatch, the time limit at which its controller stops it. Rationale: the
-  item's seats were time-boxed by their brief; a seat not told reads a
+- **D8. The time limit, told.** Every seat on another host, in a branch
+  review or a spec campaign, is told in its dispatch the time limit at
+  which its controller stops it. Rationale: the item's seats were
+  time-boxed by their brief and returned reports; a seat not told reads a
   large branch at its own pace and is cut off with no report, a loss on
-  every large branch.
+  every large branch; the adapter's one entry serves both phases, and a
+  campaign seat gains the same budget.
 - **D9. Records.** `docs/decisions/branch-review.md` records the decision
   and its evidence, leaving out the item's two passages that describe the
   maintainer's private setup and stance (the other host's quota, and how
@@ -137,7 +149,9 @@ All lightly held; none is firm.
   cap being what may open a fourth; `README.md`'s passage on a reviewer
   from the other model family says such a seat can also be asked for in
   the branch review's passes, attributing no recommendation to the
-  maintainer; the backlog item is deleted, as resolved.
+  maintainer, and scopes its claim that crucible checks each of the seat's
+  findings against the files to the redteam, the branch review's check
+  being its fixer's (D5); the backlog item is deleted, as resolved.
 
 ## Constraints & invariants
 
@@ -162,11 +176,16 @@ All lightly held; none is firm.
 - **Report names** (read by the controller, finishing's record check and a
   resumed controller): `sdd/branch-review/pass-<k>.md` (the branch
   reviewer's, unchanged) and `pass-<k>-s<n>.md` (extra seat `<n>`,
-  numbered from 2). A seat run again for a pass, replaced or asked for
+  numbered from 2, its number kept across passes, D3). A seat run again for a pass, replaced or asked for
   after a loss, takes `-r<R>` before `.md`, the first file staying as the
   record, as the dispatch composition's § Shared-tree rules state. Stated
   in `skills/redteaming/references/formats.md` (layout) and
   `skills/subagent-driven-development/references/finish.md` (step 1).
+- **A complete report** (read by the controller for D2): the seat's report
+  file exists, after the dispatch composition's item 5 recovery where the
+  seat's host can resume it, and holds the template's final section,
+  `### Assessment`; a run stopped at its dispatch reference's time limit
+  has none.
 - **The ledger line** (written by the loop, read by the close readout and a
   resumed controller): the pass, the seat it lacks, and why.
   Deferred to implementation: the line's exact form.
@@ -174,9 +193,10 @@ All lightly held; none is firm.
   one window of `skills/subagent-driven-development/references/dispatch-composition.md`
   § Shared-tree rules; that section does not change.
 - **The branch reviewer's template and card**: the template gains the D4
-  line and a working path unique to its seat; the card's `[REPORT_FILE]`
-  slot names the per-seat report paths and its `[MANDATE_REMINDER]` the
-  final-message form (D3). The template and `agents/branch-reviewer.md` are
+  line and a working path unique to its seat, and its closing reply
+  instruction yields to a dispatch saying the final message is the report
+  (D3); the card's `[REPORT_FILE]` slot names the per-seat report paths and
+  its `[MANDATE_REMINDER]` the final-message form (D3). The template and `agents/branch-reviewer.md` are
   generated from the template's source and the shared references it
   splices; the card is edited by hand (`AGENTS.md` § Authoring rules).
 - **The adapter's seat on another host**: its dispatch tells the seat its
@@ -193,9 +213,10 @@ All lightly held; none is firm.
    the ledger line and the close readout carry it (D2, D7). Judged by
    review: prose fidelity.
 3. The branch reviewer's template tells it other seats' reports are not
-   its to read and gives it a working path of its own (D4), and the
-   generated template and agent match their source. Standing test: the
-   suite's run of `tools/instrument_agents.py check`.
+   its to read, gives it a working path of its own (D4) and lets a
+   dispatch make its final message the report (D3): judged by review,
+   prose fidelity. The generated template and agent match their source:
+   standing test, the suite's run of `tools/instrument_agents.py check`.
 4. A branch review with no extra seat runs as on the base, the template's
    D4 text aside (invariant 3). Judged by review against the base: prose
    fidelity.
@@ -271,7 +292,7 @@ No overlaps.
 | Criterion | Task | Check |
 |---|---|---|
 | 1, 2, 4 | 1 | review (prose fidelity) |
-| 3 | 1 | standing: generator check |
+| 3 | 1 | review (prose fidelity) and standing: generator check |
 | 5 | 1, 2 | standing: claude-ism scanner |
 | 6 | 1 | standing: prose budget |
 | 7 | 2 | one-time: file absence, record line |
@@ -289,7 +310,8 @@ readout, the lane ledger and the adapter's clause.
 branch-review loop and Dispatch the branch reviewer;
 `skills/requesting-code-review/code-reviewer.slots.md` `[REPORT_FILE]` and
 `[MANDATE_REMINDER]`; `skills/requesting-code-review/code-reviewer.source.md`, its throwaway
-worktree line (after the Read-only seats splice) and the D4 line; `skills/redteaming/references/formats.md`
+worktree line (after the Read-only seats splice), its closing reply
+instruction (before the report structure, D3) and the D4 line; `skills/redteaming/references/formats.md`
 layout; `skills/subagent-driven-development/references/finish.md` step 1,
 step 2 (its list of the ledger sources the close readout is assembled from
 gains the D7 lines), step 3 (a seat asked for after the close readout is
@@ -329,7 +351,8 @@ stop and ask.
   extra seat leaving a lead unruled (not a missing verdict); an
   instruction asking for the extra seat at the first pass only; the
   operator asking at the close readout for a lost seat; a report on disk
-  without its final section (taken as it is).
+  without its final section (the seat lost, what it wrote taken); a seat
+  on another host whose reply is only a verdict line (lost).
 - Error: an extra seat's MAJOR that does not hold is answered NOT
   CONFIRMED by the fix implementer and goes to Disputes.
 - Integration: generator check, claude-ism scanner and prose budget green;
@@ -355,5 +378,9 @@ its `## Changes` gains a dated line.
 - Happy: the record states D1, D2, D5 and D6 and points at their skill
   sections; the backlog file is gone.
 - Edge: the record carries no description of the maintainer's private
-  setup or stance (`AGENTS.md` § No local context).
+  setup or stance (`AGENTS.md` § No local context); README's claim that
+  each of the seat's findings is checked against the files is scoped to
+  the redteam.
+- Error: a sentence of the record or README that has crucible propose or
+  offer an extra seat (invariant 1) is a defect the task's review catches.
 - Integration: full suite green.
