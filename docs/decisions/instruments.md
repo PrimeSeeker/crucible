@@ -309,6 +309,17 @@ The script also counted the reads a template leaves to its seat, a read being th
 
 So seat text is not split further by case. A split could remove about a tenth of a dispatch's text once, against 11% of growth in a month; little of the text is rarely used; and a seat made a read its template leaves to it about half the time, except the one holding its binding content. § The splice's reason for rendering shared text into each template stands. What the counts leave open is in `docs/backlog/seat-text-census.md`. An agent's recommendation, which the maintainer accepted. (Basis: judgment, accepted by the maintainer.)
 
+On 2026-12-08 a blind read asked whether a seat that skipped one of those reads needed the file. The census's seats were split by whether their own tool calls opened the file before the work it serves; Opus judges, shown each sampled seat's work with every line naming a plugin file removed, listed its breaches of the file's rules, and a second judge re-scored one batch per read, agreeing on all 37 seats on whether each held a clear breach. It cost about 2.0 million subagent tokens. No comparison settled a pointer, so none changed. (Basis: measured, by judges over samples.)
+
+- `writing-good-tests.md`: of implementers who edited a test file, 137 opened it first, 179 never and 33 later. In 15 and 15 of one code project's task dispatches, 1 reader held a clear breach (2 breaches) and 4 skippers did (10, 6 of them in one seat); most were tests pinning wording or source text, the reader's included. Suggestive at most.
+- writing-skills: of implementers who edited text agents read, 63 opened it first, 41 never and 8 later; on crucible's own repository every task implementer did, 9 first and 1 later. In 15 and 15 task dispatches, one seat in each group held a clear breach. A floor, not a finding: the skippers wrote a median of 98 words of such text, 8 of them under 150, the readers 286.
+- systematic-debugging: 5 of 404 implementers opened it. The 28 whose report names a root cause, an unexpected failure or flakiness, none a reader, held no clear breach, and 13 of the 19 that met an unexpected failure named its cause before fixing. Self-selected: those words select the behaviour judged. A test run failing after an earlier pass, once code was written, marks 232 of 404 implementers, an over-count since a new test's first failure matches too, and only 17 of the 28 among them.
+- review-terms, on the very-small lane: 119 of 175 branch reviewers opened it. In 15 and 15, no finding or question called for an overturn yes, so the read could show no miss.
+
+Two lessons for a later read: count a seat's chances to breach, not only seats; and draw a population from events, never from words in the outcome text. Both flaws surfaced only when the maintainer questioned the first reading, which had recommended cutting two pointers. (Basis: judgment, an agent's, which the maintainer accepted.)
+
+The implementer's § Premise findings stays as it is, against an agent's recommendation to cut it to a line: of the 47 implementer reports using the word "premise", none raised a premise finding, and one applied the section's second paragraph, treating a wrong mechanism in an Intent as a factual correction. It is to be rechecked at a later re-audit. (Basis: the maintainer's preference.)
+
 ### Report files
 
 On 2026-08-21 report writes were made explicit: each template's read-only
@@ -579,6 +590,7 @@ judgment, accepted by the maintainer.)
 
 ## Changes
 
+- 2026-12-08: a blind read of four reads the seat templates leave to their seats is recorded, with its two lessons, and the maintainer's ruling keeping the implementer's § Premise findings; no position changes, since no comparison settled a pointer.
 - 2026-12-07: seat text is not split further by case, on two counts: about a tenth of what a dispatch carries depends on the dispatch, and across 1,815 seats most event-keyed sections show routinely in a seat's output while the reads a template leaves to its seat were made about half the time; because the maintainer asked whether a finer split could offset the seats' growth.
 - 2026-12-07: § Report file has a seat whose host asks for the full report in its reply write the file first all the same and reply as its template asks; because a seat resolved that conflict by dropping the file.
 - 2026-12-04: the roster of who raises premise findings is cut from the seat reference's preamble; because no seat or controller acts on it, which templates take § Premise findings settling who raises them.
