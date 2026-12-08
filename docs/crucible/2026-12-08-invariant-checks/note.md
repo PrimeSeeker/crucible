@@ -14,12 +14,13 @@ two carriers where the evidence shows the invariant was within reach:
   enumerated. Review fix waves already ask this of a finding that states an
   invariant (`skills/subagent-driven-development/implementer-prompt.source.md`,
   the fix report's reach); debugging outside the review loops does not.
-- **Review.** Where the work under review adds a use of an existing operation
-  (a new caller, an instruction telling an agent to use it, a field it must
-  carry through), or accepts a residual that relies on one, the reviewing seat
-  checks the use against what the operation requires of its user, including
-  whether the user is given what it must supply. The task reviewer, the branch
-  reviewer and the redteam seat take it.
+- **Review.** Where the work under review adds a call to, or an instruction
+  to use, an existing operation that asks more of its user than its signature
+  states, or accepts a residual that relies on one, the reviewing seat checks
+  the use against what the operation requires of its user, including whether
+  the user is given what it must supply. The task reviewer, the branch
+  reviewer, the redteam seat and the terminal pass take it; the terminal
+  pass's second read so reaches a residual its fix accepts.
 
 The backlog item's first change (each spec invariant spanning files mapped to
 a standing test) is rejected: the incident's invariant was never stated in any
@@ -54,8 +55,9 @@ on a new ground: a gap runs showed, which upstream's procedure leaves open.
 - `skills/subagent-driven-development/references/seat-rules.md`: a new shared
   section for the review check; spliced into
   `skills/subagent-driven-development/task-reviewer-prompt.source.md`,
-  `skills/requesting-code-review/code-reviewer.source.md` and
-  `skills/redteaming/seat-prompt.source.md`; templates and agents regenerated
+  `skills/requesting-code-review/code-reviewer.source.md`,
+  `skills/redteaming/seat-prompt.source.md` and
+  `skills/redteaming/terminal-pass-prompt.source.md`; templates and agents regenerated
   with `python tools/instrument_agents.py write`.
 - `docs/decisions/upstream-skills-kept-close.md`: the new departure and its
   ground, with a `## Changes` line.
@@ -72,10 +74,11 @@ on a new ground: a gap runs showed, which upstream's procedure leaves open.
 ## Acceptance
 
 - `python tools/instrument_agents.py check` passes, and the rendered task
-  reviewer, branch reviewer and redteam seat templates
+  reviewer, branch reviewer, redteam seat and terminal pass templates
   (`skills/subagent-driven-development/task-reviewer-prompt.md`,
   `skills/requesting-code-review/code-reviewer.md`,
-  `skills/redteaming/seat-prompt.md`) each hold the heading
+  `skills/redteaming/seat-prompt.md`,
+  `skills/redteaming/terminal-pass-prompt.md`) each hold the heading
   `## A new use of an existing operation` (run on the pre-change tree: none
   holds it).
 - `python -m pytest tests/` passes in full, the prose budget and the skill size
@@ -83,9 +86,7 @@ on a new ground: a gap runs showed, which upstream's procedure leaves open.
 
 ## Out of scope
 
-- The implementer, the terminal pass, the re-reviewer and the other seats: no
-  new text. A residual the terminal pass's fix accepts is next read by the
-  plan campaign's seats and the branch reviewer, which take the section.
+- The implementer, the re-reviewer and the other seats: no new text.
 - A test asserting the new wording.
 - A home for class investigations, and any change to how brainstorming finds
   backlog items touching its area.
