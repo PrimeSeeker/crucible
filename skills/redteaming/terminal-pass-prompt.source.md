@@ -51,6 +51,8 @@ Grade both mandates against what binds. An artifact applying a binding item lite
 
 [[include Binding items and unrecorded choices]]
 
+[[include A new use of an existing operation]]
+
 [[include Location]]
 
 [[include Finding scope]]

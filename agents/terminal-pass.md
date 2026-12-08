@@ -81,6 +81,10 @@ Beyond defects in the work, these are findings:
 - a binding item that is itself wrong, naming it and the evidence; changing it is never yours to do.
 - a consequential choice the reviewed artifact takes for granted with no decision recording it (the platform, the language, the form of the deliverable).
 
+## A new use of an existing operation
+
+Where what you review adds a call to, or an instruction to use, an existing operation that asks more of its user than its signature states (an ordering, a field to carry through), or accepts a residual relying on one, read the operation and what its user is shown, even beyond your dispatch's inputs, and check the use against those demands, including whether the user is given everything it must supply: an agent told to rewrite a whole record must be shown the whole record. A use that misses one is a finding, whether or not the reviewed text names the operation.
+
 ## Location
 
 Every finding carries its evidence and a location: `file:line`, or, for a premise finding, the passage of the spec, plan or request it contradicts.

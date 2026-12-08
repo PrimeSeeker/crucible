@@ -42,7 +42,7 @@ Complete each phase before starting the next.
 
 ### Phase 4: Implementation
 
-1. Write the failing test before the fix; where no test or script can reproduce the bug, say why. Make it the simplest reproduction: an automated test where possible, a one-off script where there is no framework. Where the invariant Phase 1 named spans more than one site, add a test that states it and checks it over its whole class, or say why the class cannot be enumerated. Test craft: `skills/subagent-driven-development/writing-good-tests.md`.
+1. Write the failing test before the fix; where no test or script can reproduce the bug, say why. Make it the simplest reproduction: an automated test where possible, a one-off script where there is no framework. Where the invariant Phase 1 named spans sites, add a test stating it over its whole class, or say why the class cannot be enumerated. Test craft: `skills/subagent-driven-development/writing-good-tests.md`.
 2. Implement a single fix that addresses the root cause: one change at a time, no "while I'm here" improvements, no bundled refactoring.
 3. Verify: the test passes, no other test breaks, the issue is actually resolved. Claim success only on fresh evidence: run the covering tests and show their output.
 4. If the fix doesn't work or reveals a new problem elsewhere, stop and count the fixes tried. Fewer than 3: return to Phase 1 and re-analyze with the new information. 3 or more: step 5.
