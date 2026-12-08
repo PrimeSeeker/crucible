@@ -8,9 +8,9 @@
   (`docs/decisions/brainstorming-first.md`).
 - A search on 2026-11-04 found no request for it in the repository's issues
   or records, and no brainstorm on record going wrong for lack of a mockup.
-- On one reading, `crucible:brainstorming` § Context gathering already allows
-  a throwaway mockup in the host's temporary directory, as a probe answering
-  a question; only the offer is missing.
+- On one reading, `crucible:brainstorming` § Context gathering (before any
+  question) already allows a throwaway mockup in the host's temporary
+  directory, as a probe answering a question; only the offer is missing.
 
 ## Follow-up
 

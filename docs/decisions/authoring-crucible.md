@@ -129,10 +129,12 @@ heading, and the reference scanner is the guard. In them a bare
 `hooks/` it means `hooks/README.md`. An upstream path carries the prefix
 `superpowers/` (`superpowers/skills/executing-plans/`), and the upstream
 name followed by a colon, its namespace form, is never written: the
-retired-namespace check bans it. The reference scanner (`tests/test_references.py`) checks records and
-the map as it checks the skills: every crucible path resolves and every
-citation's text after `§` begins with a heading of the cited file, while
-prefixed upstream paths and URLs are skipped.
+retired-namespace check bans it. The reference scanner (`tests/test_references.py`) checks records,
+the map and the backlog items as it checks the skills: every crucible path
+resolves and every citation's text after `§` begins with a heading of the
+cited file, while prefixed upstream paths and URLs are skipped. Backlog
+items cite as the records do, and in all three a bare `AGENTS.md` cites the
+root file.
 `docs/authoring.md` § Reference convention states these rules.
 
 **Line endings.** Every text file is LF: `.gitattributes` sets
@@ -636,6 +638,7 @@ the build-history rule included (`skills/using-crucible/SKILL.md`).
 
 ## Changes
 
+- 2026-12-08: the reference scanner also checks the backlog items, which cite as the records do, and a bare `AGENTS.md` in the records, the map or the backlog cites the root file; because backlog items cite skill and record headings that move, and a stale one was caught only by a reader (the first run found one).
 - 2026-12-04: the pass cutting duplicates and other superfluous text is recorded: 46 removals of the 137 three searches proposed took the skills from 47,750 words to 47,068, no rule retired, and `TOTAL_CAP` stays at 47,750 on the maintainer's ruling; because the skills stood at the cap, and room can still come from restatements, not only from retiring rules or raising the cap.
 - 2026-12-03: `TOTAL_CAP` is 47,750, raised by 62 words on the maintainer's ruling for the Repeat hits rewrite in a scoped amendment and the wave a change adopted from a fresh look opens (`docs/decisions/fix-verification-and-merge.md` § Repeat hits; `docs/decisions/branch-review.md` § Changes that ride a wave); because the skills stood at the cap.
 - 2026-12-03: `TOTAL_CAP` is 47,688, raised by 143 words on the maintainer's ruling for setting an earlier campaign's records aside (`docs/decisions/records-and-workspace.md` § The workspace), the maintainer again choosing the raise over retiring `crucible:requesting-code-review`'s one-row rationalization table, its redundancy left to separate work; because the skills stood at the cap. The same commit records the three raises below, which landed without their lines.

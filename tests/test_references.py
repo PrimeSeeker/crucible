@@ -2,7 +2,8 @@
 
 Scanned surface: all ``skills/**/*.md``, ``hooks/**`` prose (any text
 file under hooks/, e.g. README.md, hooks.json), the decision
-records ``docs/decisions/*.md`` and the upstream map ``docs/upstream.md``.
+records ``docs/decisions/*.md``, the upstream map ``docs/upstream.md``
+and the backlog items ``docs/backlog/*.md``.
 Deliberately NOT ``tests/`` -- test files legitimately contain enforcement
 vocabulary (tests/test_router.py names ``superpowers`` strings precisely in
 order to ban them).
@@ -41,8 +42,10 @@ Scoping decisions:
   the dropped-skill and anchor checks skip them, and the dropped-skill
   check skips URLs too; the root-path check never matches a path after
   ``/``. A dropped skill named without the prefix is still caught.
-- In the records and the map a bare ``README.md § Heading`` cites the
-  root README; in skills/ and hooks/ it cites ``hooks/README.md``.
+- In the records, the map and the backlog a bare ``README.md § Heading``
+  cites the root README, and a bare ``AGENTS.md § Heading`` the root
+  AGENTS.md; in skills/ and hooks/ a bare ``README.md`` cites
+  ``hooks/README.md``.
 - Bare sibling-file mentions (backticked ``seat-prompt.md``) are not a
   dangling-check surface here (the convention's citable form is the
   plugin-root-anchored path); they are covered by test_structure.py's
@@ -72,10 +75,12 @@ DROPPED_SKILLS = (
 
 ROOT_DIRS = ("skills", "hooks", "tests", "docs")
 
-#: The decision records and the upstream map: scanned with the skills and
-#: hooks, and cite the root README by its bare name.
+#: The decision records, the upstream map and the backlog items: scanned
+#: with the skills and hooks, and cite the root README and AGENTS.md by
+#: their bare names.
 DECISIONS_DIR = "docs/decisions"
 UPSTREAM_MAP = "docs/upstream.md"
+BACKLOG_DIR = "docs/backlog"
 
 #: Upstream paths carry this prefix (``superpowers/skills/executing-plans/``)
 #: so the dropped-skill and anchor checks can tell them from crucible's own.
@@ -93,9 +98,10 @@ PROVENANCE_ALLOWLIST: set[tuple[str, str]] = set()
 def iter_scan_files(root: Path) -> list[tuple[Path, str]]:
     """All (path, text) scan targets under *root*.
 
-    skills/**/*.md plus every text file under hooks/ (``__pycache__``
-    excluded). Files that do not decode as UTF-8 are skipped -- the
-    scanner must tolerate binary strays without crashing.
+    skills/**/*.md, every text file under hooks/ (``__pycache__``
+    excluded), docs/decisions/*.md, docs/upstream.md and
+    docs/backlog/*.md. Files that do not decode as UTF-8 are skipped --
+    the scanner must tolerate binary strays without crashing.
     """
     candidates: list[Path] = []
     skills = root / "skills"
@@ -110,6 +116,7 @@ def iter_scan_files(root: Path) -> list[tuple[Path, str]]:
     candidates.extend(sorted((root / DECISIONS_DIR).glob("*.md")))
     if (root / UPSTREAM_MAP).is_file():
         candidates.append(root / UPSTREAM_MAP)
+    candidates.extend(sorted((root / BACKLOG_DIR).glob("*.md")))
     out: list[tuple[Path, str]] = []
     for path in candidates:
         try:
@@ -324,13 +331,17 @@ _FROZEN_BASENAMES = {
     "README.md": "hooks/README.md",
 }
 
-#: The records and the map cite the root README by its bare name; the
-#: skills and hooks keep the frozen meaning above.
-_DOCS_SURFACE_BASENAMES = {**_FROZEN_BASENAMES, "README.md": "README.md"}
+#: The records, the map and the backlog cite the root README and AGENTS.md
+#: by their bare names; the skills and hooks keep the frozen meaning above.
+_DOCS_SURFACE_BASENAMES = {
+    **_FROZEN_BASENAMES, "README.md": "README.md", "AGENTS.md": "AGENTS.md",
+}
 
 
 def _is_docs_surface(rel: str) -> bool:
-    return rel == UPSTREAM_MAP or rel.startswith(DECISIONS_DIR + "/")
+    return rel == UPSTREAM_MAP or rel.startswith(
+        (DECISIONS_DIR + "/", BACKLOG_DIR + "/")
+    )
 
 
 def _headings(path: Path) -> list[str]:
@@ -570,11 +581,14 @@ def _seed_docs_tree(tmp_path: Path, text: str, surface: str) -> Path:
 
     The tree also carries a root ``README.md`` and a ``hooks/README.md``
     with distinct headings, so a bare ``README.md §`` citation shows which
-    of the two it resolved to.
+    of the two it resolved to, and a root ``AGENTS.md``.
     """
     root = _seed_tree(tmp_path, "## Real heading\n\nSkill prose.\n")
     (root / "README.md").write_text(
         "# demo\n\n## Root heading\n", encoding="utf-8"
+    )
+    (root / "AGENTS.md").write_text(
+        "# Working on demo\n\n## Agents heading\n", encoding="utf-8"
     )
     (root / "hooks").mkdir()
     (root / "hooks" / "README.md").write_text(
@@ -586,7 +600,11 @@ def _seed_docs_tree(tmp_path: Path, text: str, surface: str) -> Path:
     return root
 
 
-_DOCS_SURFACES = ("docs/decisions/demo-record.md", "docs/upstream.md")
+_DOCS_SURFACES = (
+    "docs/decisions/demo-record.md",
+    "docs/upstream.md",
+    "docs/backlog/demo-item.md",
+)
 
 
 @pytest.mark.parametrize("surface", _DOCS_SURFACES)
@@ -677,6 +695,21 @@ def test_docs_surface_bare_readme_citation_targets_root_readme(
 ) -> None:
     root = _seed_docs_tree(
         tmp_path, f"See `README.md` § {heading} for more.\n", surface
+    )
+    hits = find_dangling_anchor_citations(root)
+    assert (hits == []) is resolves, hits
+
+
+@pytest.mark.parametrize("surface", _DOCS_SURFACES)
+@pytest.mark.parametrize(
+    ("heading", "resolves"),
+    [("Agents heading", True), ("Missing heading", False)],
+)
+def test_docs_surface_bare_agents_citation_targets_root_agents(
+    tmp_path: Path, surface: str, heading: str, resolves: bool
+) -> None:
+    root = _seed_docs_tree(
+        tmp_path, f"See `AGENTS.md` § {heading} for more.\n", surface
     )
     hits = find_dangling_anchor_citations(root)
     assert (hits == []) is resolves, hits

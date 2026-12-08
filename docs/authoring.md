@@ -35,8 +35,8 @@ in the same commit.
 
 The positive format every crucible author follows. Its classes are what
 crucible's reference scanner (`tests/test_references.py`) validates against,
-in the skills, the hooks, the decision records (`docs/decisions/`) and the
-upstream map (`docs/upstream.md`).
+in the skills, the hooks, the decision records (`docs/decisions/`), the
+upstream map (`docs/upstream.md`) and the backlog items (`docs/backlog/`).
 
 ### 1. Skill invocations
 
@@ -91,11 +91,13 @@ cannot catch words appended to a real heading.
 
 ### 4. Decision records and the upstream map
 
-The records and the map follow classes 1–3, with these differences:
+The records and the map, and the backlog items with them, follow classes
+1–3, with these differences:
 
-- They cite each other as `docs/decisions/<slug>.md`.
-- In them a bare `README.md § <heading>` cites the root `README.md`; in
-  `skills/` and `hooks/` it cites `hooks/README.md`.
+- They cite the records as `docs/decisions/<slug>.md`.
+- In them a bare `README.md § <heading>` cites the root `README.md`, and a
+  bare `AGENTS.md § <heading>` the root `AGENTS.md`; in `skills/` and
+  `hooks/` a bare `README.md` cites `hooks/README.md`.
 - An upstream path carries the prefix `superpowers/`, as
   `superpowers/skills/executing-plans/`. The scanner's dropped-skill and
   anchor checks skip a prefixed path, and its dropped-skill check skips
