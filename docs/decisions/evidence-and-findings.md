@@ -338,8 +338,9 @@ redteam seat take it, the seats reading a use where it is added. The
 terminal pass, like the implementer and the re-reviewer, takes no new
 text: a residual its fix accepts binds later work rather than coming
 under review, and the use it relies on is checked where a plan task or
-the code adds it. Reviewing for uses was the maintainer's direction; the
-trigger and the seats were an agent's proposal, which the maintainer
+the code adds it. Hunting for missing invariants in review was the
+maintainer's direction; keying it on a use, the trigger, and the seats
+were an agent's proposal, which the maintainer
 accepted. (Basis: the maintainer's preference, for the direction;
 judgment, accepted by the maintainer, for the trigger and the seats.)
 

@@ -39,8 +39,9 @@ point, the other forbids it);
 `skills/systematic-debugging/condition-based-waiting.md` says its example
 is a pattern to copy, not a runnable script. On the ground of a gap runs
 showed, the root-cause phase names the invariant a defect breaks and
-checks its other touch sites as far as it reaches, not always wide; the
-one fix spans those sites, and the failing test of a fix whose invariant
+checks its other touch sites as far as it reaches, not always wide; a
+breach found at one is answered by the defect's one fix or named left
+open, and the failing test of a fix whose invariant
 spans sites also states it over its class
 (`crucible:systematic-debugging § Phase 1: Root Cause Investigation`,
 step 6, and `§ Phase 4: Implementation`, step 1).
@@ -216,7 +217,7 @@ accepted by the maintainer.)
 
 ## Changes
 
-- 2026-12-08: a gap that runs showed upstream's procedure leaves open is a departure ground; on it, systematic-debugging's root-cause phase names the invariant a defect breaks and checks its other touch sites as far as it reaches, the one fix spans them, and a fix's failing test states a spanning invariant over its class; because on one code project fixes to a whole-record overwrite patched it one field at a time while nothing asked which invariant they broke.
+- 2026-12-08: a gap that runs showed upstream's procedure leaves open is a departure ground; on it, systematic-debugging's root-cause phase names the invariant a defect breaks and checks its other touch sites as far as it reaches, a breach found at one is answered by the defect's one fix or named left open, and a fix's failing test states a spanning invariant over its class; because on one code project fixes to a whole-record overwrite patched it one field at a time while nothing asked which invariant they broke.
 - 2026-11-03: the rationalization row "Test first proves it" is recorded as merged into the red flag "Skip the test", where the compaction put it.
 - 2026-11-03: systematic-debugging and dispatching-parallel-agents keep upstream's procedure, compacted: one statement of each rule, no session examples, impact figures, quick-reference tables, repeated lists or partner signals; closeness to upstream's wording no longer keeps duplicates.
 - 2026-11-03: redteaming's panels no longer leave fan-out mechanics to dispatching-parallel-agents, and the router's index scopes the skill to fan-outs outside crucible's own seat dispatches: a panel needs only the rule it states itself, and loading the skill for it cost the skill's whole text.
