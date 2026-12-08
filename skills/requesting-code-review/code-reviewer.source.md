@@ -110,6 +110,8 @@ Production readiness:
 
 [[include Silence is not permission]]
 
+[[include A new use of an existing operation]]
+
 [[include Tests in review]]
 
 [[include Findings]]

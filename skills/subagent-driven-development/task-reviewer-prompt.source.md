@@ -98,6 +98,8 @@ Defects, not style:
 
 [[include Silence is not permission]]
 
+[[include A new use of an existing operation]]
+
 [[include Findings]]
 
 MAJOR means this task cannot be trusted until fixed: incorrect or fragile behavior, a missed requirement, or maintainability damage you would block a merge over, such as verbatim duplication of a logic block, swallowed errors or tests that assert nothing. "Coverage could be broader" and polish suggestions are MINOR. A defect the plan explicitly mandates is still a finding: report it as MAJOR, labeled plan-mandated; plan-conflict findings are ruled on separately.

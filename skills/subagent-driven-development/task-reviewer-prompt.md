@@ -142,6 +142,10 @@ Comments and docstrings follow project conventions; absent any, a comment states
 
 A failure on an input the requirements imply but never name (an empty file, a path with spaces, a second run) is a defect, graded by its effect on a reasonable person using the software, not by whether the requirements mention its trigger.
 
+## A new use of an existing operation
+
+Where what you review adds a use of an operation that already exists (a new caller, an instruction telling an agent to use it, a field it must carry through), or accepts a residual that relies on one, read the operation itself, even beyond the inputs your dispatch enumerates, and check the use against what the operation requires of its user, including whether that user is given everything it must supply: an agent told to rewrite a whole record must be shown the whole record. A use that misses a requirement is a finding, whether or not the reviewed text names the operation.
+
 ## Findings
 
 Stake a severity on every finding (BLOCKER, MAJOR or MINOR, no other vocabulary) and give its evidence. A BLOCKER without evidence is a question: downgrade it or phrase it as one.

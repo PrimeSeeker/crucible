@@ -66,6 +66,10 @@ Beyond defects in the work, these are findings:
 - a binding item that is itself wrong, naming it and the evidence; changing it is never yours to do.
 - a consequential choice the reviewed artifact takes for granted with no decision recording it (the platform, the language, the form of the deliverable).
 
+## A new use of an existing operation
+
+Where what you review adds a use of an operation that already exists (a new caller, an instruction telling an agent to use it, a field it must carry through), or accepts a residual that relies on one, read the operation itself, even beyond the inputs your dispatch enumerates, and check the use against what the operation requires of its user, including whether that user is given everything it must supply: an agent told to rewrite a whole record must be shown the whole record. A use that misses a requirement is a finding, whether or not the reviewed text names the operation.
+
 [[when goal-check = on]]
 ## The goal check
 

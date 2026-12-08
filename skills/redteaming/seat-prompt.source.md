@@ -36,6 +36,8 @@ An artifact applying a binding item literally to a case its author plainly did n
 
 [[include Binding items and unrecorded choices]]
 
+[[include A new use of an existing operation]]
+
 [[when goal-check = on]]
 [[include The goal check]]
 [[end]]
