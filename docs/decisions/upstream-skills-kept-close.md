@@ -21,7 +21,7 @@ independent run one at a time, whatever the host permits; and its
 review steps, where each agent's diff is checked, not only its summary, a check from upstream's verification-before-completion.
 It carries none of crucible's seat machinery, and crucible's own seat dispatches do not use it: the router's Skill Index scopes it to fan-outs outside them, and redteaming's panels state the one rule they need, every seat the host admits started before waiting for any (`crucible:redteaming § Panels`).
 
-**systematic-debugging** is upstream's procedure except two lines of its
+**systematic-debugging** is upstream's procedure except three lines of its
 `SKILL.md`, a note in each of two references, and root-cause-tracing's
 script invocation and dead-end edges. Test-first reads "Write
 the failing test before the fix; where no test or script can reproduce
@@ -37,10 +37,11 @@ dead-ends to instrumentation and then to `SKILL.md`'s "No Root Cause"
 section, where upstream's two diagrams disagree (one fixes at the symptom
 point, the other forbids it);
 `skills/systematic-debugging/condition-based-waiting.md` says its example
-is a pattern to copy, not a runnable script. On the last ground, the
-root-cause phase names the invariant a defect breaks and checks its other
-touch sites as far as it reaches, not always wide, and the failing test
-of a fix whose invariant spans sites also states it over its class
+is a pattern to copy, not a runnable script. On the ground of a gap runs
+showed, the root-cause phase names the invariant a defect breaks and
+checks its other touch sites as far as it reaches, not always wide; the
+one fix spans those sites, and the failing test of a fix whose invariant
+spans sites also states it over its class
 (`crucible:systematic-debugging § Phase 1: Root Cause Investigation`,
 step 6, and `§ Phase 4: Implementation`, step 1).
 
@@ -215,7 +216,7 @@ accepted by the maintainer.)
 
 ## Changes
 
-- 2026-12-08: a gap that runs showed upstream's procedure leaves open is a departure ground; on it, systematic-debugging's root-cause phase names the invariant a defect breaks and checks its other touch sites as far as it reaches, and a fix's failing test states a spanning invariant over its class; because on one code project fixes to a whole-record overwrite patched it one field at a time while nothing asked which invariant they broke.
+- 2026-12-08: a gap that runs showed upstream's procedure leaves open is a departure ground; on it, systematic-debugging's root-cause phase names the invariant a defect breaks and checks its other touch sites as far as it reaches, the one fix spans them, and a fix's failing test states a spanning invariant over its class; because on one code project fixes to a whole-record overwrite patched it one field at a time while nothing asked which invariant they broke.
 - 2026-11-03: the rationalization row "Test first proves it" is recorded as merged into the red flag "Skip the test", where the compaction put it.
 - 2026-11-03: systematic-debugging and dispatching-parallel-agents keep upstream's procedure, compacted: one statement of each rule, no session examples, impact figures, quick-reference tables, repeated lists or partner signals; closeness to upstream's wording no longer keeps duplicates.
 - 2026-11-03: redteaming's panels no longer leave fan-out mechanics to dispatching-parallel-agents, and the router's index scopes the skill to fan-outs outside crucible's own seat dispatches: a panel needs only the rule it states itself, and loading the skill for it cost the skill's whole text.

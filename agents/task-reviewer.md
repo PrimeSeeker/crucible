@@ -151,7 +151,7 @@ A failure on an input the requirements imply but never name (an empty file, a pa
 
 ## A new use of an existing operation
 
-Where what you review adds a use of an operation that already exists (a new caller, an instruction telling an agent to use it, a field it must carry through), or accepts a residual that relies on one, read the operation itself, even beyond the inputs your dispatch enumerates, and check the use against what the operation requires of its user, including whether that user is given everything it must supply: an agent told to rewrite a whole record must be shown the whole record. A use that misses a requirement is a finding, whether or not the reviewed text names the operation.
+Where what you review adds a use of an existing operation (a new caller, an instruction telling an agent to use it, a field it must carry through), or accepts a residual relying on one, read the operation and what its user is shown, even beyond your dispatch's inputs, and check the use against what the operation requires of its user, including whether it is given everything it must supply: an agent told to rewrite a whole record must be shown the whole record. A use that misses a requirement is a finding, whether or not the reviewed text names the operation.
 
 ## Findings
 

@@ -16,7 +16,7 @@
 
 **What the requirements leave unsaid.** The execution reviewers read the requirements' silence as no permission: a failure on an input they imply but never name is a defect, graded by its effect on a reasonable person using the software (`skills/subagent-driven-development/references/seat-rules.md` § Silence is not permission). A redteam seat, the terminal pass, the branch reviewer and an umbrella's closing-review seats report a consequential choice the artifact takes for granted with no decision recording it, for the branch reviewer one the code makes, and a binding item that is itself wrong; the task reviewer and the implementer do not read that section (`skills/subagent-driven-development/references/seat-rules.md` § Binding items and unrecorded choices). The implementer's test evidence names every failing test, whether its change caused it or not (`skills/subagent-driven-development/implementer-prompt.md` § Report Format), and the task reviewer and the re-reviewer re-read evidence that looks truncated before reporting it missing (`skills/subagent-driven-development/references/seat-rules.md` § Review evidence).
 
-**A new use of an existing operation.** Where the work under review adds a use of an existing operation or accepts a residual relying on one, the task reviewer, the branch reviewer and the redteam seat read the operation, beyond the inputs their dispatch enumerates, and check the use against what it requires of its user (`skills/subagent-driven-development/references/seat-rules.md` § A new use of an existing operation). The implementer, the terminal pass and the re-reviewer do not take the section.
+**A new use of an existing operation.** Where the work under review adds a use of an existing operation or accepts a residual relying on one, the task reviewer, the branch reviewer and the redteam seat read the operation and what its user is shown, beyond the inputs their dispatch enumerates, and check the use against what it requires of its user (`skills/subagent-driven-development/references/seat-rules.md` § A new use of an existing operation). The implementer, the terminal pass and the re-reviewer do not take the section.
 
 ## Why
 
@@ -332,13 +332,16 @@ Each change checked its own write path, while the defect lay in what the
 operation needs from its user, which no seat was asked to read, and in
 two of the four the reviewed text did not name the operation. So the
 check keys on the use, not on the text naming the operation, and the
-seat reads the operation beyond its enumerated inputs. The task
-reviewer, the branch reviewer and the redteam seat take it, the seats
-reading a use where it is added; a residual the terminal pass's fix
-accepts is next read by the plan campaign's seats and the branch
-reviewer, so the terminal pass, like the implementer and the
-re-reviewer, takes no new text. An agent's proposal, which the
-maintainer accepted. (Basis: judgment, accepted by the maintainer.)
+seat reads the operation and what its user is shown beyond its
+enumerated inputs. The task reviewer, the branch reviewer and the
+redteam seat take it, the seats reading a use where it is added. The
+terminal pass, like the implementer and the re-reviewer, takes no new
+text: a residual its fix accepts binds later work rather than coming
+under review, and the use it relies on is checked where a plan task or
+the code adds it. Reviewing for uses was the maintainer's direction; the
+trigger and the seats were an agent's proposal, which the maintainer
+accepted. (Basis: the maintainer's preference, for the direction;
+judgment, accepted by the maintainer, for the trigger and the seats.)
 
 ### The audit of the hypothesis-specs umbrella
 
@@ -385,7 +388,7 @@ records that cite "the audit" draw on these figures. (Basis: measured.)
 
 ## Changes
 
-- 2026-12-08: the task reviewer, the branch reviewer and the redteam seat check a new use of an existing operation, or a residual relying on one, against what the operation requires of its user, reading the operation beyond their enumerated inputs, and mapping spec invariants to standing tests is rejected; because on one code project four changes added or accepted uses of a whole-record overwrite by an agent not shown the whole record, with no seat asked to check them, and the invariant they broke was in no spec.
+- 2026-12-08: the task reviewer, the branch reviewer and the redteam seat check a new use of an existing operation, or a residual relying on one, against what the operation requires of its user, reading the operation and what its user is shown beyond their enumerated inputs, and mapping spec invariants to standing tests is rejected; because on one code project four changes added or accepted uses of a whole-record overwrite by an agent not shown the whole record, with no seat asked to check them, and the invariant they broke was in no spec.
 
 - 2026-12-07: execution's fix waves are no longer left out of the consumer sweep: a fix report's reach answers it there (`docs/decisions/task-loop.md` § A fix's reach); because four fixes on record closed the named site while the scoped re-review, one of the reasons given for leaving them out, was not placed to hold the finding open at the other sites, and the full-scope pass, the other, found three of them only at later passes, once with the cap spent, the re-review staking the fourth as a new minor.
 - 2026-12-01: the outcome of the read of 2026-11-30 for the lane's goal check is recorded: 29 checks called no note a mismatch while 3 of 12 notes departed from the approved design, each disclosed. No position changes.
