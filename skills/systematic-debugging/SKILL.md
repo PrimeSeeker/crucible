@@ -24,6 +24,7 @@ Complete each phase before starting the next.
 3. Check recent changes: git diff, recent commits, new dependencies, config changes, environmental differences.
 4. In a system of several components (CI → build → signing, API → service → database), instrument every component boundary before proposing fixes: log the data entering and leaving each component, verify environment and config propagate, check state at each layer. Run once to see where it breaks, analyze that evidence to find the failing component, then investigate that component. Example: in CI signing, check at each layer (workflow, build script, keychain, codesign call) whether the identity is present.
 5. When the error is deep in the call stack, trace backward: where does the bad value originate, and what called this code with it? Keep tracing up until you find the source, and fix there, not at the symptom. The full technique: `root-cause-tracing.md`.
+6. Name the invariant the defect breaks (a bound, an ordering, "every X is Y", what an operation requires of its user) and check its other touch sites as far as it reaches: an invariant inside one function needs no sweep; one spanning files or components needs each site that produces or relies on what it constrains. A breach found there is part of this defect: the fix answers it, or you name it as left open.
 
 ### Phase 2: Pattern Analysis
 
@@ -41,7 +42,7 @@ Complete each phase before starting the next.
 
 ### Phase 4: Implementation
 
-1. Write the failing test before the fix; where no test or script can reproduce the bug, say why. Make it the simplest reproduction: an automated test where possible, a one-off script where there is no framework. Test craft: `skills/subagent-driven-development/writing-good-tests.md`.
+1. Write the failing test before the fix; where no test or script can reproduce the bug, say why. Make it the simplest reproduction: an automated test where possible, a one-off script where there is no framework. Where the invariant Phase 1 named spans more than one site, add a test that states it and checks it over its whole class, or say why the class cannot be enumerated. Test craft: `skills/subagent-driven-development/writing-good-tests.md`.
 2. Implement a single fix that addresses the root cause: one change at a time, no "while I'm here" improvements, no bundled refactoring.
 3. Verify: the test passes, no other test breaks, the issue is actually resolved. Claim success only on fresh evidence: run the covering tests and show their output.
 4. If the fix doesn't work or reveals a new problem elsewhere, stop and count the fixes tried. Fewer than 3: return to Phase 1 and re-analyze with the new information. 3 or more: step 5.

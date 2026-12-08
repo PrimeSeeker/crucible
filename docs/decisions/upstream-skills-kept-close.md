@@ -6,8 +6,9 @@ Two craft skills keep superpowers' text (v6.2.0) and change it only
 where it names one host's mechanics or crucible's own machinery, points
 at an upstream skill crucible folded, or prints a secret, where a
 shipped script or example needs its platform limit stated, where
-upstream's text is defective, and where it takes in a check from an
-upstream skill crucible folded that nothing else covers there. Since 2026-11-03 both carry it compacted: one statement of each step, gate and rule, without upstream's session examples, impact figures, quick-reference tables, repeated lists or partner signals. A third,
+upstream's text is defective, where it takes in a check from an
+upstream skill crucible folded that nothing else covers there, and where
+runs showed a gap that upstream's procedure leaves open. Since 2026-11-03 both carry it compacted: one statement of each step, gate and rule, without upstream's session examples, impact figures, quick-reference tables, repeated lists or partner signals. A third,
 receiving-review, rewrites upstream's skill for feedback from outside
 crucible's loops, keeping its core.
 
@@ -36,7 +37,12 @@ dead-ends to instrumentation and then to `SKILL.md`'s "No Root Cause"
 section, where upstream's two diagrams disagree (one fixes at the symptom
 point, the other forbids it);
 `skills/systematic-debugging/condition-based-waiting.md` says its example
-is a pattern to copy, not a runnable script.
+is a pattern to copy, not a runnable script. On the last ground, the
+root-cause phase names the invariant a defect breaks and checks its other
+touch sites as far as it reaches, not always wide, and the failing test
+of a fix whose invariant spans sites also states it over its class
+(`crucible:systematic-debugging § Phase 1: Root Cause Investigation`,
+step 6, and `§ Phase 4: Implementation`, step 1).
 
 **receiving-review** takes the place of upstream's receiving-code-review,
 for review feedback from outside crucible's own loops: the operator, a
@@ -137,6 +143,34 @@ Until 2026-11-03 redteaming's panels left the rest of the fan-out mechanics to d
 
 Closeness to upstream's wording had kept duplicates and anecdotes that every load pays for: systematic-debugging stated its rules up to three times (body, red flags, rationalizations, quick reference), and both skills retold sessions with their statistics. The 2026-11-03 compaction kept each rule once and cut the rest: systematic-debugging's four files from 3,417 to 1,898 words, dispatching-parallel-agents from 938 to 409. The cost is a larger difference from upstream's text, so a later upstream release is compared by rule, not by line. Step 4's example, whose secret-printing lines had been fixed, went with the other examples. (Basis: measured, for the counts; judgment, an agent's call under the operator's standing authorization for the compaction, revertible as its own commit.)
 
+### The invariant a defect breaks, 2026-12-08
+
+Upstream's root-cause phase stops at the defect's cause; it does not ask
+which invariant the defect breaks or where else that invariant is
+touched. On one code project, a whole-record overwrite operation was used
+by an agent shown a projection of the record that lacked fields it had to
+restate, an invariant never written down. Over about nine months fixes
+patched it one field at a time, each making the next look normal, while
+later changes added
+uses of the operation (`docs/decisions/evidence-and-findings.md` § A new
+use of an existing operation). (Basis: measured, by reads of the
+project's committed records and history on 2026-12-06 and 2026-12-08.)
+Crucible's review fix waves already ask a fix answering an invariant
+finding for every producer of what it constrains and a test stating it
+(`docs/decisions/task-loop.md` § A fix's reach); debugging outside the
+review loops asked nothing of the kind.
+
+None of the departure grounds above covered a gap in upstream's
+procedure; the maintainer approved the departure on a new ground:
+"basically, we didn't have a reason to rewrite it, now we do". The reach
+stays proportional to the invariant's, never always wide, on the
+maintainer's view that always-wide "is probably too sharp a personal
+preference to deploy as an opinionated rule" (2026-12-06); the simplest
+reproduction stays the first test, the test over the class added beside
+it, with an exit where the class cannot be enumerated. (Basis: judgment, an
+agent's proposal the maintainer accepted, for the ground and the
+wording; the maintainer's preference, for the reach.)
+
 ### Receiving review
 
 The first design dropped upstream's receiving-code-review: "No human code
@@ -181,6 +215,7 @@ accepted by the maintainer.)
 
 ## Changes
 
+- 2026-12-08: a gap that runs showed upstream's procedure leaves open is a departure ground; on it, systematic-debugging's root-cause phase names the invariant a defect breaks and checks its other touch sites as far as it reaches, and a fix's failing test states a spanning invariant over its class; because on one code project fixes to a whole-record overwrite patched it one field at a time while nothing asked which invariant they broke.
 - 2026-11-03: the rationalization row "Test first proves it" is recorded as merged into the red flag "Skip the test", where the compaction put it.
 - 2026-11-03: systematic-debugging and dispatching-parallel-agents keep upstream's procedure, compacted: one statement of each rule, no session examples, impact figures, quick-reference tables, repeated lists or partner signals; closeness to upstream's wording no longer keeps duplicates.
 - 2026-11-03: redteaming's panels no longer leave fan-out mechanics to dispatching-parallel-agents, and the router's index scopes the skill to fan-outs outside crucible's own seat dispatches: a panel needs only the rule it states itself, and loading the skill for it cost the skill's whole text.
