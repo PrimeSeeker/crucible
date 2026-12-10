@@ -32,11 +32,13 @@ verification`).
 
 **Small fix lists.** Every fix list (round 0's, a numbered round's, the
 plan phase's, the spec terminal pass's follow-up wave's) and a
-plan-phase repair take, of the findings, BLOCKER and MAJOR ones and
+plan-phase repair take, of the findings, BLOCKER and MAJOR ones,
 MINORs against binding text, those whose fix changes the artifact's own
 binding content (in a spec what
 `skills/subagent-driven-development/references/review-terms.md` § What binds in a spec states binds, in a plan its
-inter-task contracts and a task's Contract and Acceptance); a
+inter-task contracts and a task's Contract and Acceptance), and MINORs
+whose fix corrects or deletes a statement of fact their evidence shows
+false, wherever it sits; a
 child's fix list changes no umbrella content but a clarification or
 correction of its own entry (`docs/decisions/umbrellas.md`). Deferral markers,
 adopted improvements, operator rulings and contained amendments ride it
@@ -235,6 +237,33 @@ undetermined, from the records' own words and, for 8, from the artifact
 at its round-1 revision in git; in four campaigns a later round reversed
 an earlier round's fix. (Basis: measured, the classes a reader's
 judgment.)
+
+Since 2026-12-10 a fix list also takes a MINOR whose fix corrects or
+deletes a statement of fact the finding's evidence shows false, wherever
+the statement sits. On one code project two features' controllers, in
+the same week, took such MINORs into a fix list as a departure written
+into the record: ten corrections in one feature's round 0, five fix-list
+items in the other's. Their recorded reasons: every seat of the next
+panel finds a false sentence again, and the operator's approval reads
+the premise. The triage the other MINORs go to cannot serve these: it
+judges a deferred MINOR by its effect on the code
+(`docs/decisions/branch-review.md`), a false sentence in a spec's
+premise has none, and a shipped spec is not edited, so the sentence
+would stay. By a script's count over twelve of that project's campaigns'
+merged lists, 247 of 265 MINORs were applied; how many were against
+binding text was not separated, so the count does not say how often the
+rule was departed from. The read of 2026-12-03 (§ What a fix adds) found
+no later BLOCKER or MAJOR on the 27 items with no design content;
+whether a correction of a sentence behaves as those did is an inference.
+The cost: such a MINOR raised by a terminal pass takes that pass's one
+further fix wave, with its verifier and second read, where before it was
+deferred; how often a pass raises one and nothing else a fix list takes
+was not measured. A MINOR against a plan's file census or a task's Files
+that shows an omission and no false statement is still deferred
+(`docs/backlog/plan-census-gaps-stay-deferred.md`). (Basis: measured,
+for the two records and the count; judgment, accepted by the maintainer,
+for the rule; judgment, an agent's call the maintainer has not ruled on,
+for the rule holding at the terminal pass.)
 
 ### Repeat hits
 
@@ -804,6 +833,7 @@ judgment.)
 
 ## Changes
 
+- 2026-12-10: a fix list takes a MINOR whose fix corrects or deletes a statement of fact its evidence shows false, wherever the statement sits; because two features' controllers on one code project took such MINORs as recorded departures, every seat of the next panel finding the sentence again, and the branch review's triage, which judges a deferred MINOR by its effect on the code, would leave a false sentence in a shipped spec (§ Small fix lists).
 - 2026-12-07: the blind verifier's card takes a pointer to the project's rules for every seat, and its fix list and diff may come as files where too long to paste; because a controller had to add the rules after a card forbidding other input, and a round's diff did not fit a dispatch.
 - 2026-12-07: a child's fix list may change its own umbrella entry by a clarification or correction its spec states, as the umbrella record allows, the blind verifier's diff carrying that entry's hunks; because the rule here and the umbrella's lightly held edits read at odds.
 - 2026-12-03: a scoped amendment to a passage an earlier amendment or a round's fix list changed takes the Repeat hits rewrite, because four of six borderline corrections after a campaign's close had patched a rule again; the same rewrite for branch-review fix waves was tested and is listed as rejected, today's fix dispatch reproducing neither recorded failure in 20 samples and the rule moving no fix toward a rewrite (§ Repeat hits).
