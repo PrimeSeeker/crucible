@@ -46,7 +46,8 @@ note, each in a line, or none where their instructions say so
 file; `skills/subagent-driven-development/references/dispatch-composition.md`,
 item 5). The notes are deleted with the workspace. Before SDD's
 Finish uses finishing, whose worktree removal can take the workspace, the
-controller rereads the notes written since the close readout
+controller rereads the notes written since the close readout and holds
+a later one for its final reply
 (`skills/subagent-driven-development/references/finish.md`, step 6).
 
 ## Why
@@ -377,7 +378,7 @@ is the controller's call, which the maintainer has not ruled on. (Basis:
 the maintainer's preference; judgment, an agent's call the maintainer has
 not ruled on, for the silence.)
 
-The rule costs 214 words, 1,230 characters, in text every session loads;
+The rule costs 214 words, 1,239 characters, in text every session loads;
 until 2026-12-10 it cost 141 words, 851 characters, with a 73-word
 reference read before the full list. (Basis: measured, for the words.)
 
@@ -425,6 +426,12 @@ offer had lapsed. The reread was the controller's proposal, over
 accepting the loss and saying so, which the maintainer accepted; the
 clause left the router's Process notes paragraph and its reference as
 they were, the maintainer not having ruled then on their unused parts.
+Since 2026-12-11 the controller also holds a note made after that reread
+for its final reply. While finishing runs the workspace still exists, so
+such a note went to its file and was removed with the worktree: the part
+of the loss the reread had left. Two readers of the branch that narrowed
+the notes found it, and the maintainer chose the fix, the controller's
+recommendation, over keeping a backlog item or accepting the loss.
 (Basis: judgment, accepted by the maintainer.)
 
 Since 2026-12-10 a note is written only where someone could change what
@@ -491,8 +498,9 @@ instructions asked for the full list every time gets the same lines as
 any other, and a note the test leaves out is never written, so it cannot
 be asked for later. (Basis: the maintainer's preference, for the
 direction and the issue offer's place; judgment, accepted by the
-maintainer, for the form, the dropped offer, the reference and the
-break.)
+maintainer, for the form, the dropped offer and the break; judgment, an
+agent's call the maintainer has not ruled on, for the reference, given
+as probable in the approved design.)
 
 ## Rejected
 
@@ -550,6 +558,7 @@ lines as any other (§ Why).
 
 ## Changes
 
+- 2026-12-11: a note made after SDD's Finish rereads the notes is held for the controller's final reply; because while finishing runs the workspace still exists, so such a note went to its file and was removed with the worktree, unread.
 - 2026-12-10: a process note is written only where someone could change what it is about, saying where the change would go, a controller's own slip or a seat's only as what would have caught it and others of its kind without relying on anyone's care, a step's cost being no kind of its own; the operator is given every note, each in a line, with the draft-issue offer for those crucible caused, and the offer of the rest, the full list and its reference go; the positions of 2026-11-23 on broad collection and on leaving in what cannot be fixed are withdrawn; because about half the notes were the controller's slips, which gave their reader nothing to act on, the maintainer found no line between notes worth reporting and the rest, and two agents applying the test to 254 past notes agreed on 93% of them.
 - 2026-12-07: each part of a decision ask appears where it applies, in every ask: a recommendation and the strongest case against it where the options differ on their merits, a forced course stated as forced with neither, options differing only by the operator's preference laid out with no pick, and what a change withdraws stated where it withdraws something; the landing ask, where the project says how work integrates, is a go-ahead naming anything unusual against landing now; because a landing ask's case against had to be made up, as the maintainer ruled on 2026-12-06, and a forced course's recommendation is ritual.
 - 2026-12-02: SDD's Finish rereads the notes written since the close readout before it uses finishing, giving the operator the line on them where one deserves it; because on a local merge or a confirmed discard finishing's worktree removal took the workspace first, and notes written after the readout went unread.

@@ -251,7 +251,8 @@ worktrees, name a worktree directory, or change a review's size.
 in the process that someone could change (you, crucible's maintainers or
 your host's makers), and where the change would go: a rule missing or at
 odds, a tool or host not behaving as told, a defect that passed the
-checks meant to catch it, or a hunch, named as one. A slip of its own,
+checks meant to catch it, or a hunch, named as one; a step's cost alone
+is not one. A slip of its own,
 or one its reviewers and implementers report of themselves, is noted
 only as what would have caught it and others like it without relying on
 anyone's care, such as a check that runs; a call for more care is not
