@@ -29,5 +29,4 @@ premise is measured: name the production routes that reach the
 behaviour, and measure on each, or state the ones not measured. The same
 clause would bind a decision ask that states a change's reach (the
 router's § Decision asks). One feature's two slips are thin ground: wait
-for a second feature's, or for a read of process notes that finds the
-pattern again, before adding words to an always-read skill.
+for a second feature's before adding words to an always-read skill.

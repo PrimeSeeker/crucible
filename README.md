@@ -247,20 +247,23 @@ another folder for feature folders, name a home for the work a
 feature leaves open, say to work in place rather than in
 worktrees, name a worktree directory, or change a review's size.
 
-**Process notes.** As it works, crucible's controller notes whatever was
-off in the process (a rule missing or at odds, a costly step, a host
-failure, its own slips), each with its cause, and its reviewers and
-implementers say what was off in their own instructions or tools. When
-the work ends you see one line: what in the notes deserves your
-attention, a hunch included and named as one, and an offer of the rest;
-when nothing does, only a feature's close says so. A line in your
-instruction file can ask for the
-full list every time, or for none. The full list states each note as an
-observation about the work; the agent's own preferences, and remarks on
-your steering, appear only where your instructions invite them. For a
-note crucible caused, it offers a draft issue for crucible's maintainers
-without your project's details, and sends nothing without your word.
-Notes you don't take are deleted with the workspace.
+**Process notes.** As it works, crucible's controller notes what is off
+in the process that someone could change (you, crucible's maintainers or
+your host's makers), and where the change would go: a rule missing or at
+odds, a tool or host not behaving as told, a defect that passed the
+checks meant to catch it, or a hunch, named as one. A slip of its own,
+or one its reviewers and implementers report of themselves, is noted
+only as what would have caught it and others like it without relying on
+anyone's care, such as a check that runs; a call for more care is not
+one. Its reviewers and implementers also say what was off in their own
+instructions or tools. When the work ends you see every note, each in a
+line, similar ones merged; when there are none, only a feature's close
+says so. For a note crucible caused, it offers a draft issue for
+crucible's maintainers without your project's details, and sends nothing
+without your word. The agent's own preferences, and remarks on your
+steering, appear only where your instructions invite them, and a line in
+your instruction file can ask for no notes at all. The notes are deleted
+with the workspace.
 
 **A reviewer from the other model family.** Crucible's review panels run
 on one model family, which can share blind spots. If you use both hosts,

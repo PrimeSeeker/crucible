@@ -35,18 +35,16 @@ waits only where that message carries a decision ask; otherwise the
 campaign starts with an announcement naming any departure. The gate
 shows no token figure (`crucible:brainstorming § Campaign gate`).
 
-**Process notes, offered in a line.** A controller always notes what is
-off in the process, with its cause, as it happens, and every seat says in
-its final reply what was off in its own instructions or tools. When the
-work ends the controller gives the operator one line saying what in the
-notes deserves their attention and offering the rest or, in a feature's
-close readout, saying that nothing does; the operator's instructions set
-what more they see, or that they see none
+**Process notes, only what someone could change.** A controller notes,
+as it happens, what is off in the process that someone could change,
+saying where the change would go, and its own slips only as what would
+have caught them; every seat says in its final reply what was off in its
+own instructions or tools. When the work ends the operator is given every
+note, each in a line, or none where their instructions say so
 (`skills/using-crucible/SKILL.md`, its Process notes paragraph;
-`skills/using-crucible/references/process-notes.md`;
 `skills/subagent-driven-development/references/seat-rules.md` § Report
 file; `skills/subagent-driven-development/references/dispatch-composition.md`,
-item 5). Notes nobody takes are deleted with the workspace. Before SDD's
+item 5). The notes are deleted with the workspace. Before SDD's
 Finish uses finishing, whose worktree removal can take the workspace, the
 controller rereads the notes written since the close readout
 (`skills/subagent-driven-development/references/finish.md`, step 6).
@@ -287,21 +285,23 @@ was not measured. (Basis: the maintainer's preference, for the feedback;
 measured, by a keyword search over session transcripts this repository
 does not hold, for the counts.)
 
-A note's causes follow the maintainer's own split, crucible and the
-project's or the operator's instructions, alone or with crucible, with the
-host and the agent added in the approved note. The maintainer's third
-cause, the operator themselves, is met by remarks on the operator's
-steering, which wait for an invitation (below). (Basis: the maintainer's
-preference, for the split; judgment, accepted by the maintainer, for the
-additions.)
+Until 2026-12-10 a note stated its cause, following the maintainer's own
+split, crucible and the project's or the operator's instructions, alone or
+with crucible, with the host and the agent added in the approved note;
+where the change would go has since replaced the cause (below). The
+maintainer's third cause, the operator themselves, is still met by remarks
+on the operator's steering, which wait for an invitation (below). (Basis:
+the maintainer's preference, for the split; judgment, accepted by the
+maintainer, for the additions.)
 
 The maintainer's first outline left the report to the agent's discretion,
 since some users should not be shown unfiltered feedback. The controller
 argued that a controller's own account leans toward "it went fine" and
 that the agent cannot tell which user it has, so notes are always made,
-the operator's instruction files set how much of them they see, and the
-agent judges only the kind of item: its own preferences and remarks on
-the operator's steering wait for an invitation. (Basis: judgment, accepted
+the operator's instruction files set whether they see them, and the
+agent judges the kind of item: its own preferences and remarks on
+the operator's steering wait for an invitation, and since 2026-12-10 it
+writes only what someone could change (below). (Basis: judgment, accepted
 by the maintainer.)
 
 The default for an operator who has said nothing was at first one line
@@ -309,32 +309,33 @@ with the count, the main note and an offer of the rest, the controller's
 proposal, which the maintainer accepted tentatively ("tentatively agree").
 (Basis: judgment, accepted by the maintainer, tentatively.)
 
-Since 2026-11-23 the line says what in the notes deserves the operator's
-attention, and the count is gone. On three features built back to back on
+From 2026-11-23 to 2026-12-10 the line said what in the notes deserved
+the operator's attention, and the count went. On three features built back to back on
 crucible itself, one controller made six to nine notes each, most of them
 routine: expected costs, the session running an older installed copy,
 small slips. Each close reported a count and one note. Shown a count of
 nine, the maintainer asked "anything significant? This starts to look
-infinite as well". Collection stays broad, since a line in a file costs
-little and what looks routine once may recur; the judgment moves to the
+infinite as well". Collection stayed broad, since a line in a file costs
+little and what looks routine once may recur; the judgment moved to the
 report. The maintainer's own filter, "actionable and, informally, not
 having an air-bubble-under-a-film quality", they found too narrow:
 "something like 'this has bad vibes' is not normally even a finding, but
-then it's actually valuable". So a hunch is reported, named as one, and a
-routine note is reported once it has recurred or its cost is material.
-Excluding what cannot be fixed the maintainer considered and left out as
-"too finicky". What a controller knows of earlier features is its own
+then it's actually valuable". So a hunch was reported, named as one, and a
+routine note once it had recurred or its cost was material.
+Excluding what cannot be fixed the maintainer then considered and left out as
+"too finicky". Both positions, broad collection and leaving in what cannot
+be fixed, were withdrawn on 2026-12-10 (below). What a controller knows of earlier features is its own
 memory of one project, a limit the maintainer accepted. Three features,
 one controller and crucible's own text are all this rests on. (Basis: the
 maintainer's observation and preferences; judgment, the controller's
 proposal, accepted by the maintainer, for the line's form.)
 
-With nothing that deserves attention, a feature's close readout says so
-and other work says nothing; until 2026-11-23 the case was no notes
-made. A branch review asked what the line is then. The controller
+With no notes, a feature's close readout says so and other work says
+nothing; from 2026-11-23 to 2026-12-10 the case was nothing deserving
+attention. A branch review asked what the line is then. The controller
 proposed this answer, since at a close silence cannot be told from a
 skipped step, while elsewhere the line would be process talk nobody asked
-for. The statement is part of the one line, so an operator's instruction
+for. The statement is part of the report on the notes, so an operator's instruction
 asking for no process notes silences it too: as first written it stood
 outside that exception, and a later full-scope pass, reading it literally,
 found that such an operator would still see it. It is owed in the close
@@ -360,9 +361,9 @@ an umbrella closing review's seats), at first took no such sentence. Asked
 at the build's close, the maintainer agreed that they should, and the duty
 now sits in the return contract every dispatch carries, in place of a list
 of exceptions; a composed dispatch copies the template's sentence, so it
-keeps "normally nothing was" and the two wordings cannot drift. For a note crucible caused, the full list offers a draft
+keeps "normally nothing was" and the two wordings cannot drift. For a note crucible caused, the controller offers a draft
 issue for crucible's maintainers, without the project's details, sent only
-on the operator's word. The running notes, the seat sentence and the issue
+on the operator's word; until 2026-12-10 the full list made the offer. The running notes, the seat sentence and the issue
 offer were the controller's proposals. (Basis: judgment, accepted by the
 maintainer.)
 
@@ -370,10 +371,15 @@ No store keeps notes beyond the workspace. The controller proposed none and
 named the loss as a limit; the maintainer's view: "Losing ignored notes is
 kind of a feature here, I think". (Basis: judgment, accepted by the
 maintainer, for building no store; the maintainer's preference, for the
-loss.)
+loss.) On 2026-12-10 the maintainer added: "Cross-feature knowledge has a
+natural home in memory"; that crucible says nothing about a host's memory
+is the controller's call, which the maintainer has not ruled on. (Basis:
+the maintainer's preference; judgment, an agent's call the maintainer has
+not ruled on, for the silence.)
 
-The rule costs 141 words, 851 characters, in text every session loads.
-(Basis: measured, for the words.)
+The rule costs 214 words, 1,230 characters, in text every session loads;
+until 2026-12-10 it cost 141 words, 851 characters, with a 73-word
+reference read before the full list. (Basis: measured, for the words.)
 
 The read of 2026-11-30 (its scope and limits in
 `docs/decisions/fix-verification-and-merge.md` § Blind verification)
@@ -402,11 +408,11 @@ was highlighted (various flavours of oops, which are on priors
 unfruitful to fight), I wasn't inclined to look further, maybe I should
 eventually", and, asked whether that ruled on cutting the unused parts:
 "For now I'm unsure if "unused" in notes means in principle or
-incidentally". So nothing is ruled; on 2026-12-02 the maintainer gave the
-question an item of its own, to look at the notes further
-(`docs/backlog/process-notes-unused-parts.md`). (Basis: measured, by one
-reader, the classes and what reached the notes that reader's judgment;
-the maintainer's words, quoted.)
+incidentally". So nothing was ruled then; on 2026-12-02 the maintainer
+gave the question a backlog item of its own, to look at the notes
+further, which the change of 2026-12-10 (below) answered. (Basis:
+measured, by one reader, the classes and what reached the notes that
+reader's judgment; the maintainer's words, quoted.)
 
 Since 2026-12-02 SDD's Finish rereads the notes written since the close
 readout before it uses finishing. Finish deletes the workspace after
@@ -417,9 +423,76 @@ Finish restarts and the next readout carries them. The read above saw
 what the deletion costs: the two controllers telling the operator the
 offer had lapsed. The reread was the controller's proposal, over
 accepting the loss and saying so, which the maintainer accepted; the
-clause leaves the router's Process notes paragraph and its reference as
-they are, since the maintainer has not ruled on their unused parts.
+clause left the router's Process notes paragraph and its reference as
+they were, the maintainer not having ruled then on their unused parts.
 (Basis: judgment, accepted by the maintainer.)
+
+Since 2026-12-10 a note is written only where someone could change what
+it is about: the operator in their instructions or project, crucible's
+maintainers or the host's makers, the note saying where the change would
+go. Asking what to do about the notes, the maintainer observed that
+"Lots of notes describe, basically, what LLMs occasionally do", that most
+of those relayed and some of those withheld were addressable findings,
+and "I'm not seeing clear separating criteria"; in the read above, 102 of
+213 notes were the controller's own slips. On reading such notes: "if
+nothing can be acted upon, then nothing was learned, and all of this
+feels basically hopeless", and "Apparently, offering people reports they
+couldn't plausibly act upon is a bad idea in retrospect". So the line is
+drawn where a note is written, not where it is reported: the controller's
+proposal, from those words, which the maintainer accepted. (Basis: the
+maintainer's observations, quoted; judgment, accepted by the maintainer,
+for the test.)
+
+A controller's own slip is not written as such: the maintainer believes
+recurring slips "to be mostly non-actionable", "make no mistakes" being
+"a meme for a reason", and the controller withdrew its objection that a
+slip recurring at one step is a finding about the step. A slip is a note
+only as the thing that would have caught it and others of its kind
+without relying on anyone's care: a check that runs, an input a seat was
+not given, two texts at odds; an instruction to take more care is not
+one, and neither is a check for the one case. A slip a seat reports of
+itself takes the same test. Against invented levers, the maintainer
+proposed asking whether a slip is isolated and whether the lever is
+general enough to catch its siblings; the controller folded isolation
+into "others of its kind" and added the second half, against
+instructions to take care. (Basis: the maintainer's preference, for the
+sibling test; judgment, accepted by the maintainer, for not writing
+slips as such, the folded form and the second half.)
+
+The test was replayed before its approval, on 2026-12-10: two fresh
+agents on different models each applied a draft of it to the notes kept
+on past features, 254 notes that both took as real. They agreed on
+keeping or dropping 236 (93%): 95 kept by both, 141 dropped by both, 18
+split, 17 of those on rows one of them had marked unsure. Half the splits
+were over a step's cost, so a step's cost is no kind of note of its own.
+Of the 12 findings an earlier reader had picked from the same notes as
+the ones a maintainer would most want, 10 were kept, among them some no
+close had reported; one, a slip recurring across five features, was
+dropped by both; one was not found in the extract. Both agents were
+models of one family, and judging a written note is easier than judging
+in the middle of a slip. (Basis: measured, by two agents over notes this
+repository does not hold; judgment, accepted by the maintainer, for
+cost.)
+
+With less written, the operator is given every note, each in a line,
+similar ones merged: the maintainer's direction ("We probably need to
+expand somewhat the reported notes"), in a form the controller proposed.
+The offer of the rest, made 19 times and taken none, and the full list
+go: the controller's proposal, which the maintainer accepted ("dropping
+the rest is probably acceptable"). The draft issue for a note crucible
+caused moved into those lines, the maintainer's choice between the
+controller's two options ("the issue offer should indeed be moved").
+The reference that held the full list's form, which no controller had
+read, went too, its rule on preferences and steering moving into the
+router's paragraph: the controller's proposal, given as probable in the
+approved design and made firm as the controller's call. The break is
+permanent and stated in the approved design: an operator whose
+instructions asked for the full list every time gets the same lines as
+any other, and a note the test leaves out is never written, so it cannot
+be asked for later. (Basis: the maintainer's preference, for the
+direction and the issue offer's place; judgment, accepted by the
+maintainer, for the form, the dropped offer, the reference and the
+break.)
 
 ## Rejected
 
@@ -442,14 +515,18 @@ they are, since the maintainer has not ruled on their unused parts.
 - **No process report unless the operator asks**: the situation before
   process notes, which reaches no operator who does not think to ask
   (§ Why).
-- **The full list of process notes by default**: an operator's instruction
-  files can ask for it, and some operators should not be shown unfiltered
-  feedback (§ Why).
+- **An offer of the rest of the notes, or a full list on request**:
+  offered 19 times and taken none, and with only what someone could
+  change written there is little rest (§ Why).
 - **The count of notes in the closing line**, the default until
   2026-11-23: a count says nothing about whether anything in the notes
   matters (§ Why).
-- **Noting less, or leaving out what cannot be fixed**: a hunch is worth
-  having, and the test for what cannot be fixed would be finicky (§ Why).
+- **Noting whatever is off, the controller's own slips and a step's cost
+  included**, the rule until 2026-12-10: about half the notes were slips
+  their reader could not act on, and readers split most over cost (§ Why).
+- **An instruction to take more care, or a check for the one case, as
+  what would have caught a slip**: neither catches the slips of its kind
+  without relying on someone's care (§ Why).
 - **An independent reader of a session's records or transcript as a
   standard step**: a strong-model run per feature; one can still be asked
   for.
@@ -467,11 +544,13 @@ The operator's instruction files and direct requests outrank the skills
 (`skills/using-crucible/SKILL.md`, the precedence line), so an operator
 who wants to read and approve every spec or plan says so, and crucible
 shows them; nothing is ever withheld. Their instruction files can likewise
-ask for the full list of process notes every time, or for none, and can
-invite the agent's own preferences and remarks on their steering.
+ask for no process notes, and can invite the agent's own preferences and
+remarks on their steering; one asking for the full list gets the same
+lines as any other (§ Why).
 
 ## Changes
 
+- 2026-12-10: a process note is written only where someone could change what it is about, saying where the change would go, a controller's own slip or a seat's only as what would have caught it and others of its kind without relying on anyone's care, a step's cost being no kind of its own; the operator is given every note, each in a line, with the draft-issue offer for those crucible caused, and the offer of the rest, the full list and its reference go; the positions of 2026-11-23 on broad collection and on leaving in what cannot be fixed are withdrawn; because about half the notes were the controller's slips, which gave their reader nothing to act on, the maintainer found no line between notes worth reporting and the rest, and two agents applying the test to 254 past notes agreed on 93% of them.
 - 2026-12-07: each part of a decision ask appears where it applies, in every ask: a recommendation and the strongest case against it where the options differ on their merits, a forced course stated as forced with neither, options differing only by the operator's preference laid out with no pick, and what a change withdraws stated where it withdraws something; the landing ask, where the project says how work integrates, is a go-ahead naming anything unusual against landing now; because a landing ask's case against had to be made up, as the maintainer ruled on 2026-12-06, and a forced course's recommendation is ritual.
 - 2026-12-02: SDD's Finish rereads the notes written since the close readout before it uses finishing, giving the operator the line on them where one deserves it; because on a local merge or a confirmed discard finishing's worktree removal took the workspace first, and notes written after the readout went unread.
 - 2026-12-01: the outcomes of the read of 2026-11-30 are recorded: 174 asks, 32% housekeeping in a unit unlike the earlier counts, 3 of them leaks of the narrowed test; 24 of 103 stated calls or bundles made alone judged the operator's, 13 of them borderline, none of which the operator said should have been asked; the case against given in 119 of 174 asks; and what process notes did, their offer never taken, with the maintainer's words on them. No position changes.

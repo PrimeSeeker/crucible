@@ -243,6 +243,7 @@ NON_REPO_FILE_MENTIONS = {
     "ledger.md",              # SDD ledger, created in the feature workspace
     "record.md",              # round record, feature workspace
     "brainstorm-decisions.md",  # brainstorm record, feature workspace
+    "process-notes.md",       # process notes, feature workspace
     "CLAUDE.md",              # host-project instruction files
     "AGENTS.md",
     "GEMINI.md",
