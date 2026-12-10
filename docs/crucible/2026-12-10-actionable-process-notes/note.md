@@ -36,6 +36,10 @@ After it:
   name, paths and content, and sends nothing without the operator's word.
   With no notes, a feature's close readout says so and other work says
   nothing, as before. The operator's instructions can still ask for none.
+- A note made after Finish's last reread, while finishing runs, is held
+  for the controller's final reply, where before it went to the
+  workspace's file and was removed with the worktree (added on the
+  operator's decision of 2026-12-11).
 - Nothing offers "the rest" of the notes or a separate full list, and no
   shipped text describes either.
 
@@ -108,6 +112,7 @@ report: only the operator moves the cap.
 - A store for notes beyond the workspace, and any rule about a host's
   memory: what a controller knows of earlier features stays its own
   memory.
-- Where notes are kept, the reread before a workspace is deleted, and the
+- Where notes are kept and the reread before a workspace is deleted,
+  apart from the note held after Finish's last reread (Intent); and the
   statement at a feature's close that there are none.
 - Any version change, trial or install update.
