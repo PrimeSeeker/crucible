@@ -317,9 +317,10 @@ reach the router, but the maintainer does not run it as a host and plans
 no further measurement. On codex-cli 0.172.0, fresh sessions on the model
 Codex now lists first, each given a small feature request, read
 crucible's router and then, in five of six, edited the code without the
-design approval the workflow requires. On the default model of crucible's
-Codex host map, which Codex now describes as previous generation, three
-of three stopped for the approval (`docs/codex.md` § Status). The use of
+design approval the workflow requires. On the model that was then the
+default of crucible's Codex host map, which Codex now describes as
+previous generation, three of three stopped for the approval
+(`docs/codex.md` § Status). The use of
 Codex that is maintained is a review seat started from a Claude Code
 session (§ Configuration, a reviewer from the other model family).
 

@@ -121,7 +121,7 @@ read from the event stream:
   brainstorming requires, and one stopped to ask for it. Three of the five
   ran each in a clone of its own; the other two shared a repository with
   the session that stopped.
-- **`gpt-6.1-sol`,** the default role in crucible's host map
+- **`gpt-6.1-sol`,** then the default role in crucible's host map
   (`skills/using-crucible/references/codex.md`): all three sessions, each
   in a clone of its own, read the router first and stopped to ask for the
   approval.
@@ -131,12 +131,12 @@ an interactive session and everything past the design gate are unmeasured.
 
 **The models.** A session runs on the model you start it with, or on
 Codex's own default; the host map names models only for the seats a
-session starts. Those are the models read on codex-cli 0.164.0. Codex's
-list now describes two of them, the default and the alternate roles', as
-previous generation, which crucible's own floor excludes. They stay for
-now: on these first reports the 6.2 line is deemed inadequate for a
-review-driven loop, pending further evidence. Once Codex retires them,
-crucible names no Codex model on which its gate is known to hold.
+session starts. Since 2026-12-10 its default and alternate roles name the
+6.2 line's two models (read on codex-cli 0.174.0), on the evidence of
+`gpt-6.2-sol` as a review seat started from Claude Code
+(`docs/decisions/model-roles-and-effort.md`). So crucible names no Codex
+model on which its gate is known to hold: it held only on `gpt-6.1-sol`,
+which Codex describes as previous generation.
 
 Two checks failed earlier, on codex-cli 0.162.1:
 

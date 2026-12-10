@@ -145,7 +145,7 @@ edited the code
 without the design approval brainstorming's gate requires, and one
 stopped to ask for it. Three of the five ran each in a clone of its own;
 the other two shared a repository with the session that stopped. On
-`gpt-6.1-sol`, the host map's default role, three sessions, each in its
+`gpt-6.1-sol`, then the host map's default role, three sessions, each in its
 own clone, read the router first and stopped to ask. It was one request,
 small enough to invite a direct edit; `gpt-6.2-astra`, an interactive
 session and everything past the design gate were not measured. What
@@ -246,13 +246,14 @@ preference.)
   unused by the maintainer.
 - **Telling Codex users to run crucible on the host map's models**, as
   the way to keep the host experimental: a session runs on the model its
-  user starts it with, and the models named are ones Codex now labels
-  previous generation.
+  user starts it with, and the gate held only on a model Codex now labels
+  previous generation, which the host map no longer names.
 - **A cutover runbook** with a flip record, obligations and a capability
   smoke: built for one project's cutover, not for a newcomer's install.
 
 ## Changes
 
+- 2026-12-10: telling Codex users to run the host map's models stays rejected for a changed reason; because the map's default and alternate roles moved to the 6.2 line (`docs/decisions/model-roles-and-effort.md`), on whose default the design gate failed, and the model it held on is one the map no longer names.
 - 2026-11-27: Codex as a host is labelled unmaintained, no longer experimental, and the seat started from Claude Code is named as the maintained use; because on the model Codex lists first since its 6.2 line the design gate failed in five sessions of six, the maintainer does not run Codex as a host and plans no further measurement, and telling users to run the host map's models was found inadequate.
 - 2026-11-04: the dispatch reference gains a seat on another host (`docs/decisions/spec-campaign.md`): the command on Claude Code, and on Codex that none is on record, since host mechanics live in the adapter pair.
 - 2026-11-04: on Claude Code a session the host marks unattended gets the host map's path in a note instead of the host map inlined, since it gets no router either (`docs/decisions/session-start-hook.md`).

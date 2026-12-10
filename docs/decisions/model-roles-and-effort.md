@@ -19,9 +19,7 @@ Each host map's Model roles entry names that host's model for each role
 and the floor (`skills/using-crucible/references/claude-code.md`,
 `skills/using-crucible/references/codex.md`): never a weak, fast or mini
 tier, nor an earlier generation by the host's own labels, and every
-model the entry names qualifies. One exception: Codex's entry stays as
-read on codex-cli 0.164.0, though that host has since labelled its
-default and alternate roles' models previous generation (§ Why). The one
+model the entry names qualifies. The one
 other site naming models is the
 agent generator's alias map, `MODELS` in `tools/instrument_agents.py`;
 the claude-ism scanner flags model names anywhere else in shipped text.
@@ -115,33 +113,47 @@ the exclusion; judgment, accepted by the maintainer, for the structure
 and the move to the middle tier.)
 
 On 2026-11-27 Codex's model list (codex-cli 0.172.0) put a 6.2 line
-first and described `gpt-6.1-sol` and `gpt-6-astra`, the default and
-alternate roles' models, as previous generation. By the floor's own test
-both roles would move to the new line, a model release being an edit to
-the host's entry (`docs/dual-runtime.md` § Model floor and effort
-policy). The default role's model stays, on the maintainer's ruling: "6.1
-is kept for now with
-the justification that 6.2 is deemed inadequate for a review-driven loop
-on first reports pending further evidence". The first reports are two.
-On `gpt-6.2-sol` the design gate failed in five fresh sessions of six,
-and on `gpt-6.1-sol` it held in three of three; and a public roundup of
-the new line's users describes it reading instructions against their
-intent (`docs/decisions/runtime-adapters.md` § Codex as a host). Neither
+first and described `gpt-6.1-sol` and `gpt-6-astra`, then the default and
+alternate roles' models, as previous generation. Both stayed until
+2026-12-10, an exception to the floor, on the maintainer's ruling: "6.1
+is kept for now with the justification that 6.2 is deemed inadequate for
+a review-driven loop on first reports pending further evidence". The
+first reports were two: a design-gate check, in which fresh sessions
+failed the gate in five of six on `gpt-6.2-sol` and held it in three of
+three on `gpt-6.1-sol`, and a public roundup of the new line's users
+(`docs/decisions/runtime-adapters.md` § Codex as a host). Neither
 measured a review seat, which is what the roles govern in practice: Codex
-as a host is unmaintained, and a seat started from Claude Code takes the
+as a host is unmaintained, a seat started from Claude Code takes the
 default role's model
-(`skills/using-crucible/references/claude-code-dispatch.md`). The
-alternate's model, of the line before 6.1, stays too: the new line's
-other model was not run, and in the maintainer's words "the alternate is
-dormant for now, as it isn't invoked from CC", a seat started from Claude
-Code taking the default role alone. Since 2026-12-02 the host map's
-sentence that every model it names qualifies states the exception. The
-further evidence would
-be a review seat run on both lines
-(`docs/backlog/codex-seat-model-trial.md`); what crucible does when Codex
-retires the two models is open. (Basis: measured; external, for the
-reports; the maintainer's preference, for the default role; judgment,
-accepted by the maintainer, for the alternate staying.)
+(`skills/using-crucible/references/claude-code-dispatch.md`), and a
+session's own model, which the check measured, is its user's setting and
+no role's.
+
+On 2026-12-10 both roles moved to the 6.2 line, `gpt-6.2-sol` and
+`gpt-6.2-astra` (read on codex-cli 0.174.0), which ends the exception.
+The evidence is the round records of one code project's spec campaigns of
+2026-11-27 to 2026-12-09, in which its operator had a `gpt-6.2-sol` seat
+added. By the controllers' merged finding lists that seat raised 7.6
+findings a seat-round over 12 seat-rounds, 3.2 of them alone, and the
+`gpt-6.1-sol` seat 1.6 over 8, 0.1 alone; in the four first rounds where
+both read one spec revision, 7, 10, 7 and 7 against 1, 2, 1 and 1.
+Whether the paired cards matched was not checked. The spec changes that
+followed findings only the 6.2 seat raised (36) and findings only Claude
+seats raised (33) were each judged by two judges blind to the source: one
+vote of 72 called a change of the first group overbuild and none of 66 one
+of the second, both judges called 7 changes needed in each group, and
+both called 18 of the 36 an added case or guard, against 4 of the 33. The
+maintainer ruled on the default, "Given that 6.1 is basically dominated,
+I'd replace it right away (usage limits are a thing)", and on the
+alternate, which no measurement covers and no seat started from Claude
+Code takes: "Sol 6.2/Astra 6 split doesn't make much sense on development
+loads anyway". Unmeasured: how much of either line's reports holds
+against the files, from one card; the branch-review passes a 6.2 seat sat
+on; `gpt-6.2-astra` as a seat; a Codex session dispatching on either
+model; and the default's weak-spots note, written for an earlier default
+and carried over. Those campaigns all ran under their operator's standing
+caution about the line, so its effect is not separated. (Basis: measured;
+external, for the roundup; the maintainer's preference, for both moves.)
 
 ### The seats
 
@@ -468,6 +480,7 @@ operator's config key.
 
 ## Changes
 
+- 2026-12-10: Codex's default and alternate roles move to `gpt-6.2-sol` and `gpt-6.2-astra`, which ends the floor's exception, on the maintainer's rulings; because in one code project's campaigns the 6.2 seat raised several times the 6.1 seat's findings, blind judges found the changes its lone findings led to no more overbuilt than the Claude seats', and the gate check of 2026-11-27 measured a session's own model, which no role sets.
 - 2026-12-02: the very-small lane's re-reviewer runs on the default role, its reasons recorded in `docs/decisions/routes.md`; because on the lane it checks the controller's own fix.
 - 2026-12-01: the outcome of the read of 2026-11-30 for fresh looks is recorded: 9 ran, three re-shaping a design, and controllers' notes found them late after their sign in five features. No position changes.
 - 2026-11-27: Codex's roles stay for now on the models read on codex-cli 0.164.0, an exception to the floor now that Codex labels two of them previous generation; because the maintainer deems the line that replaced them inadequate for a review-driven loop on the first reports, pending further evidence, and a seat started from Claude Code takes the default role's model.

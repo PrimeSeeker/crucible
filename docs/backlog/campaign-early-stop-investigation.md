@@ -21,6 +21,15 @@
   below (`docs/decisions/spec-campaign.md` § Stop rule and cap). So
   stopping earlier is not shown to cost; whether stopping later pays is
   still untested.
+- A read of 2026-12-10 found the first rounds on record run past a called
+  stop: in three of that project's campaigns the record states that one
+  more round ran, at the operator's request, after the controller had
+  judged the campaign stopped. Those rounds merged 3, 1 and 4 major
+  findings and 4, 9 and 5 minor ones, by the controllers' grades, and each
+  record states that the round's fixes re-shaped no mechanism. In the
+  third, three of the four majors came from a seat on another host, by
+  its controller's count. None was scored against what the work met after
+  code, so the follow-up's question is still open.
 - Whether a child's change to its umbrella's decision counts against the
   umbrella's stop is unsettled: an umbrella lets its children flip its
   decisions, and the one such case in that read stayed undetermined.
