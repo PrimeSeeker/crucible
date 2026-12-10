@@ -11,6 +11,14 @@
 - Two probes backed the change, each a fresh `codex exec` session handed
   a filled card: a redteam seat and a task reviewer. Both read the template
   and wrote its report shape.
+- A read of 2026-12-10 checked 27 reports of seats started with
+  `codex exec` from Claude Code sessions, in one code project's campaigns
+  and branch reviews, against their templates' report shape. Of 18
+  redteam seat reports, 17 had it in full and one had two sections out of
+  order. Of 9 branch reviewer reports, 7 had it in full, one lacked its
+  coverage line and one was free-form, with none of the template's
+  sections; whether that seat's dispatch named the template was not
+  determined.
 - A branch reviewer started by a Codex controller's `spawn_agent` on a
   docs-only lane (2026-11-06): its first command named its template and its
   report has the template's shape; whether it read the template in full was

@@ -283,6 +283,25 @@ second feature already reached. (Basis: measured, for the second feature;
 judgment, the controller's call in the spec campaign, for the cap; the
 fresh look's analysis, for the two shapes.)
 
+A read of 2026-12-10 counted what opened each branch-review wave in ten
+of one code project's features of 2026-11-27 to 2026-12-09, at least six
+of them reviewed with a seat on another host beside the branch reviewer.
+Of 24 waves, a BLOCKER or MAJOR of a full-scope pass opened 13, a cleanup
+of minors 7, and the operator's ruling, a fresh look or what a scoped
+re-review left the other 4; in the read of 2026-11-30 a MAJOR had opened
+2 of 26 (§ An iterative loop with a floor and a cap). In 11 of the 13
+the seat on the other host alone raised the opening finding, the branch
+reviewer's report of the same pass listing no BLOCKER or MAJOR; in one
+both raised it, in one the branch reviewer alone. No fix report of those
+11 waves answered a finding NOT CONFIRMED, by keyword. Two of the
+features passed the cap of three waves, each on the operator's answer.
+What the count does not show: nobody judged the findings; five of the
+eleven are one feature's, read from its wave lists because that seat's
+reports were not recovered; the seats ran on two of the other host's
+models, not separated; and which features got the seat was their
+operator's choice. (Basis: measured, by one reader, a sample of whose
+rows the controller checked against the files.)
+
 Every seat on another host, in a branch review or a spec campaign, is
 told in its dispatch that it is stopped after 30 minutes, a limit that
 stays 30 minutes for branch reviews. The two features' seats returned
@@ -525,7 +544,14 @@ nothing (`docs/decisions/evidence-and-findings.md`). In the read of
 2026-11-30 (§ An iterative loop with a floor and a cap) three defects
 the passes before them had missed in one feature were found by the
 controller's own runs on real data, which no reviewer may make, two of
-them at a process boundary the test suite mocks. (Basis: measured.)
+them at a process boundary the test suite mocks. (Basis: measured.) The
+read of 2026-12-10 (§ Extra seats in a full-scope pass) found no wave
+opened by a controller's own run in ten later features of that project:
+three features' controllers made a run on real data after the task
+loop, and none found a defect. Whether those runs crossed a boundary the
+suite mocks was not checked. No stage asks for such a run. (Basis:
+measured, by one reader; judgment, accepted by the maintainer, for
+asking no stage for one.)
 
 Leads carry what task reviewers and implementers voice to the one seat
 that sees every task. The trace question comes from the umbrella-specs
@@ -683,6 +709,7 @@ accepted by the maintainer.)
 
 ## Changes
 
+- 2026-12-10: a read of what opened 24 branch-review waves is recorded (§ Extra seats in a full-scope pass, § The last line of defence): a seat on another host alone raised the finding that opened 11 of the 13 waves a full-scope pass's BLOCKER or MAJOR opened, and in three features a controller's run on real data found no defect; no position changes, and the open question whether a stage should ask for such a run closes on that null.
 - 2026-12-07: a later pass's finding that a wave's fix was incomplete stays a new finding, at its own severity, not the earlier finding reopened; because the scoped re-review now re-runs the fix's reach searches (`docs/decisions/task-loop.md`), and of the two cases on record, one cost the operator one exchange and the other nothing.
 - 2026-12-07: a full-scope pass runs, beside the branch reviewer, every extra seat the operator's instructions or request ask for at it, each report taken by itself and the review ending on a pass none of whose reports leaves a BLOCKER or MAJOR open; a lost extra seat is not replaced and holds up nothing, named in the ledger, and in the close readout where the terminal pass lacks it; a seat on another host is told its time limit; because on two features of one code project controllers improvised every part of such a pass, and one review ended on a pass run without the extra seat before it had converged. A merged findings list with the controller's check of another host's findings, a seat set fixed at the first pass, and an extra seat's findings as leads or as a closing read are rejected.
 - 2026-12-03: a change the controller adopts from a fresh look opens a wave, counted against the cap, no longer only riding one; because on one lane a fresh look's restructure waited a full-scope pass for a lead to be confirmed before a wave could take it.

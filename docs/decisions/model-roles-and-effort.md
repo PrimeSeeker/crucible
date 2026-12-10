@@ -149,7 +149,9 @@ alternate, which no measurement covers and no seat started from Claude
 Code takes: "Sol 6.2/Astra 6 split doesn't make much sense on development
 loads anyway". Unmeasured: how much of either line's reports holds
 against the files, from one card; the branch-review passes a 6.2 seat sat
-on; `gpt-6.2-astra` as a seat; a Codex session dispatching on either
+on, beyond a count of the waves a seat on that host opened, which does
+not separate its models (`docs/decisions/branch-review.md` § Extra seats
+in a full-scope pass); `gpt-6.2-astra` as a seat; a Codex session dispatching on either
 model; and the default's weak-spots note, written for an earlier default
 and carried over. Those campaigns all ran under their operator's standing
 caution about the line, so its effect is not separated. (Basis: measured;
