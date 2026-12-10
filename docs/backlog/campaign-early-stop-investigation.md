@@ -32,7 +32,8 @@
   code, so the follow-up's question is still open.
 - Whether a child's change to its umbrella's decision counts against the
   umbrella's stop is unsettled: an umbrella lets its children flip its
-  decisions, and the one such case in that read stayed undetermined.
+  decisions, and the one such case in the read of 2026-12-03 stayed
+  undetermined.
 
 ## Follow-up
 

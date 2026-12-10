@@ -132,8 +132,9 @@ an interactive session and everything past the design gate are unmeasured.
 **The models.** A session runs on the model you start it with, or on
 Codex's own default; the host map names models only for the seats a
 session starts. Since 2026-12-10 its default and alternate roles name the
-6.2 line's two models (read on codex-cli 0.174.0), on the evidence of
-`gpt-6.2-sol` as a review seat started from Claude Code
+6.2 line's two models (read on codex-cli 0.174.0): the default on the
+evidence of `gpt-6.2-sol` as a review seat started from Claude Code, the
+alternate on the maintainer's ruling, unmeasured
 (`docs/decisions/model-roles-and-effort.md`). So crucible names no Codex
 model on which its gate is known to hold: it held only on `gpt-6.1-sol`,
 which Codex describes as previous generation.
