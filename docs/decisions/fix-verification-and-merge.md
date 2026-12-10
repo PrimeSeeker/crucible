@@ -207,7 +207,7 @@ source of the defects the process itself introduces: late-round
 findings often corrected earlier waves' text, at least six campaign
 MAJORs in one set of runs and six of ten correctness clusters of one
 after-the-fact audit in another. A MINOR fixed in a campaign buys
-little and risks such a defect, so fix lists keep only what must be
+little and risks such a defect, so fix lists keep what must be
 right before code: BLOCKER and MAJOR findings, and MINORs against
 binding text, which no later stage may edit silently. Other MINORs go
 to the branch review, whose triage judges each against the code that

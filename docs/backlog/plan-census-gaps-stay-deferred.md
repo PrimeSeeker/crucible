@@ -8,8 +8,10 @@
   binding content there is its Inter-task contracts and each task's
   Contract and Acceptance, so a MINOR showing a row missing from the
   plan's census, or a file missing from a task's Files, is
-  `deferred-minor`: an omission is no false statement
-  (`skills/redteaming/references/merge-and-finding-hygiene.md`).
+  `deferred-minor` wherever the gap makes no statement of the plan false
+  (`skills/redteaming/references/merge-and-finding-hygiene.md`). Whether
+  a census that omits a row states something false is left to the
+  controller's reading.
 - On one code project's feature (2026-12-04), the plan phase's findings
   named three rows missing from the plan's census, tests that two of its
   tasks would break. The controller repaired them as its own departure,
