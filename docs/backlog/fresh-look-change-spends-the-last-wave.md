@@ -18,6 +18,12 @@
 - The fresh look was dispatched late as well: the second patch to the
   passage, a regression of the first, was already the sign the router
   names; the controller waited for the third.
+- On the same project's later branch review (2026-12-11), a change
+  adopted from a fresh look rode wave 2, which a MAJOR had opened. The
+  wave's re-review found a MAJOR in that change, and wave 3, the last
+  under the cap, went to it. A finding a later review seat staked MAJOR
+  was then BLOCKED at the cap, and the operator's answer opened a fourth
+  wave. Here the adopted change opened no wave; its defect spent one.
 
 ## Follow-up
 
@@ -26,4 +32,5 @@ should count as the cleanup wave where that is unspent, or wait for the
 pass that can still raise one, so that the cap's last wave is not spent on
 a matter no finding forced. Weigh against it that the adopted change does
 change code, and every wave that changes code owes a full-scope pass
-anyway. One instance so far.
+anyway. Two instances, the second of another kind: the adopted change
+rode an open wave and its own defect took the next.
