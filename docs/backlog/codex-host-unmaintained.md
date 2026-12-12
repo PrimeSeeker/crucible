@@ -14,12 +14,11 @@
   under. The seat on another host needs part of this whatever is decided:
   it reads the same templates, and takes its model from the Codex host
   map.
-- Since 2026-12-10 the host map's default and alternate roles name the
-  6.2 line's models, the default on the evidence of a review seat and the
-  alternate on the maintainer's ruling
-  (`docs/decisions/model-roles-and-effort.md`); the design gate held only
-  on `gpt-6.1-sol`, which Codex labels previous generation and the map no
-  longer names.
+- The host map's default role names `gpt-6.2-sol`, on the evidence of a
+  review seat, and its alternate `gpt-6.3-astra`, on the maintainer's
+  ruling (`docs/decisions/model-roles-and-effort.md`); the design gate
+  held only on `gpt-6.1-sol`, which Codex labels previous generation and
+  the map no longer names.
 - Two items wait on a Codex-hosted run, which nothing now schedules:
   `docs/backlog/codex-template-path-live-run.md` and
   `docs/backlog/codex-wait-cadence.md`.

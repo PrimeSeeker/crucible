@@ -18,10 +18,10 @@ Plan Mode is not the checklist tool below, which is refused while it runs; the r
 
 ## Model roles
 
-Read on codex-cli 0.174.0.
+Read on codex-cli 0.177.1.
 
 - **Default** — `gpt-6.2-sol`; weak spots: visual and graphics work.
 - **Bounded** — `gpt-6.1-terra`.
-- **Alternate** — `gpt-6.2-astra`.
+- **Alternate** — `gpt-6.3-astra`.
 
-Never a weak, fast or mini tier, Luna-class included, nor a model this host lists as previous, older or legacy (on 0.174.0, `gpt-6.1-sol`, `gpt-6-astra`, `gpt-6-sol` and the 5.x models). Every model named here qualifies.
+Never a weak, fast or mini tier, Luna-class included, nor a model this host lists as previous, older or legacy (`gpt-6.2-astra`, `gpt-6.1-sol`, `gpt-6-astra`, `gpt-6-sol` and the 5.x models). Every model named here qualifies.

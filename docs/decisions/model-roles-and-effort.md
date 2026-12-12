@@ -157,6 +157,15 @@ and carried over. Those campaigns all ran under their operator's standing
 caution about the line, so its effect is not separated. (Basis: measured;
 external, for the roundup; the maintainer's preference, for both moves.)
 
+On 2026-12-12 the alternate role moved to `gpt-6.3-astra`, at the
+maintainer's request: "Please bump the Astra version to 6.3". Codex's
+list (codex-cli 0.177.1) put that model first and described
+`gpt-6.2-astra` as previous generation, which the floor excludes. The
+list held no 6.3 model of the default's line and labelled neither
+`gpt-6.2-sol` nor `gpt-6.1-terra` previous or legacy, so the default and
+bounded roles stayed. Unmeasured: `gpt-6.3-astra` in any role. (Basis:
+measured, for the list; the maintainer's preference, for the move.)
+
 ### The seats
 
 The blind verifier dropped to the bounded role on 2026-09-28, its mandate
@@ -482,6 +491,7 @@ operator's config key.
 
 ## Changes
 
+- 2026-12-12: Codex's alternate role moves to `gpt-6.3-astra`, at the maintainer's request; because Codex's list now puts that model first and labels `gpt-6.2-astra` previous generation, which the floor excludes.
 - 2026-12-10: Codex's default and alternate roles move to `gpt-6.2-sol` and `gpt-6.2-astra`, which ends the floor's exception, on the maintainer's rulings; because in one code project's campaigns the 6.2 seat raised several times the 6.1 seat's findings, blind judges found the changes its lone findings led to no more overbuilt than the Claude seats', and the gate check of 2026-11-27 measured a session's own model, which no role sets.
 - 2026-12-02: the very-small lane's re-reviewer runs on the default role, its reasons recorded in `docs/decisions/routes.md`; because on the lane it checks the controller's own fix.
 - 2026-12-01: the outcome of the read of 2026-11-30 for fresh looks is recorded: 9 ran, three re-shaping a design, and controllers' notes found them late after their sign in five features. No position changes.
