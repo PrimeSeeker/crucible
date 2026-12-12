@@ -8,19 +8,26 @@
   role).
 - A move still edits texts outside the host map and the decision record,
   because they restate which models the roles name. Moving the Codex
-  alternate role (2026-12-12) changed one line of the host map and
-  edited `docs/codex.md` § Status and
+  alternate role (2026-12-12) changed the host map's Model roles entry
+  and edited `docs/codex.md` § Status and
   `docs/backlog/codex-host-unmaintained.md` to follow. The move of
   2026-12-10 edited those two, `README.md` § Codex and
   `docs/decisions/runtime-adapters.md`.
-- The decision record's own paragraph and its `## Changes` line are not
-  restatement: a move changes the decision.
+- Both moves also added a paragraph and a `## Changes` line to the
+  decision record, each resting on a ruling and a measurement.
+  `docs/dual-runtime.md` § Model floor and effort policy says a model
+  release that keeps the roles is an edit to one host's Model roles
+  entry, and sends to the decision records only a change to the roles,
+  the seats' assignments or the alternate's triggers.
 
 ## Follow-up
 
 Reword the texts outside the host map and the decision record to point at
 the host map's Model roles entry and to state only what does not move
 with a model, such as what the design-gate check measured, by date and
-model. A later move then edits the host map and the decision record
-alone. The maintainer agreed to the direction and deferred it
+model. The maintainer agreed to that direction and deferred it
 (2026-12-12): "Agreed on the optimization, backlog it for later, please".
+Open with it: whether a model move takes a decision-record paragraph,
+settled either by bringing `docs/dual-runtime.md` § Model floor and
+effort policy into line with the two moves' practice or by saying when a
+move takes one.
