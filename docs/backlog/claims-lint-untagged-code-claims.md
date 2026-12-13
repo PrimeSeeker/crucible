@@ -9,6 +9,15 @@ code, files or tool behaviour carries its evidence or the tag
 rules shipped: a lint built before the rules are seen eroding spends the
 effort on a problem that may not exist.
 
+One place the prose rules do not name is a dispatch's own text. On one
+code project's feature (2026-12-13) the controller wrote into an
+implementer card's [CONTEXT] a claim about which committed files cite a
+new item, copied from an earlier implementer's report without a check.
+It was false; the implementer checked it, found it false and said so,
+and nothing was built on it. Record hygiene binds "every record, readout
+and decision ask" (`skills/redteaming/SKILL.md` § Merge and finding
+hygiene); a card's context slot is none of these.
+
 ## Follow-up
 
 Conditional, not scheduled. Open this item only if the prose rules are
