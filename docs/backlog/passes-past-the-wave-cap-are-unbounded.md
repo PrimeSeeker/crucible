@@ -33,6 +33,14 @@
   controller when an extra seat's findings have moved from the branch's
   defects to the limits of the format the branch works in; the dispute
   path does that work after the fact.
+- On another feature of the same project (2026-12-16), five passes and
+  four waves ran, both seats in every pass. The other-host seat staked
+  one MAJOR in each of passes 1 to 4, the first three fixed in waves 1
+  to 3; the default-role
+  reviewer staked none and said Yes from pass 2 on. Pass 4's MAJOR, at
+  the spent cap, restated a change a fixer had declined in wave 2
+  (`declined-change-returns-as-a-major.md`); the operator's ruling
+  opened wave 4, and pass 5 ended the review with no BLOCKER or MAJOR.
 - Related: `fresh-look-change-spends-the-last-wave.md` (how the cap's
   last wave was spent on this review and an earlier one).
 

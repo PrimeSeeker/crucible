@@ -15,10 +15,19 @@
   briefs were. The reports themselves stayed unread.
 - The message arranged a review; it changed nothing in what the feature
   was asked to do.
+- The ledger is a second route. On another feature of the same project
+  (2026-12-16), an other-host branch-review seat opened `sdd/ledger.md`
+  whole, though its card names only its report and scratch paths in the
+  workspace. It read `## Questions`, which no seat is handed, including
+  the line naming the held-back review's report files. Its log shows no
+  read of those reports. Nothing stops a seat from listing or reading
+  the workspace; the isolation rests on seats not browsing it.
 
 ## Follow-up
 
 Say whether a message that only arranges how the work is reviewed
 belongs in the request file, or in the decision record alone, which no
-seat is handed whole. One instance, on a trial the maintainer was
+seat is handed whole. Weigh, too, where a held-back review's reports and
+the ledger lines naming them live, given that a seat can read any file
+in the workspace. Two instances, both on a trial the maintainer was
 running.
