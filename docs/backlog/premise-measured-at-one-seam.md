@@ -21,6 +21,12 @@
   unfixed route, so the ruling was asked again.
 - Both times a later seat caught it (the implementer, then the branch
   reviewer), at the cost of a premise ask and a re-asked ruling.
+- On a second code project's feature (2026-12-14, folded route), the spec
+  campaign's round-0 pre-pass staked a BLOCKER on a route claim (that one
+  route's handler goes through a composed component) from the function's
+  own docstring and a probe of the function, naming no production caller.
+  The controller applied it as fact; a round-1 seat found that no
+  production caller reaches the function on that route.
 
 ## Follow-up
 
@@ -28,5 +34,7 @@ Weigh one clause in `crucible:brainstorming` § The dialogue, where the
 premise is measured: name the production routes that reach the
 behaviour, and measure on each, or state the ones not measured. The same
 clause would bind a decision ask that states a change's reach (the
-router's § Decision asks). One feature's two slips are thin ground: wait
-for a second feature's before adding words to an always-read skill.
+router's § Decision asks) and the round-0 pre-pass's claim table
+(`crucible:redteaming` § Round 0 — mechanical pre-pass), where a claim
+that a function serves a route would cite the route's caller at its call
+site. Two features now show the slip, at three different steps.

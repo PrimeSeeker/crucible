@@ -23,6 +23,11 @@
   report file was missing on return. The controller's notes for the
   campaign half record no dropped file either; that half was not
   re-checked.
+- On a second feature of a code project (2026-12-14 to 2026-12-16, Claude
+  Code host), a panel seat and a task reviewer named the conflict again
+  in the same line ("the host's generic 'do not write report .md files'
+  note conflicts with the seat template; I followed the template and
+  wrote the file"). No report file was missing on return.
 
 ## Follow-up
 
