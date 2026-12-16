@@ -19,6 +19,13 @@
     it.
   - Without it, about half the open items written would have described
     defects that no longer existed.
+- Again on another feature of the same project (closed 2026-12-17, six
+  full-scope passes, five waves, 55 deferred-minor lines). The last
+  pass's other-host seat triaged the ledger lines it was handed against
+  the tree. The controller's close readout, assembled from the ledger,
+  still proposed filing three minors the branch had already fixed, two of
+  them answered fixed in one wave's fix report; a check against the tree
+  while writing the open item at step 4 caught them.
 - The same ledger lines go, verbatim, to every full-scope pass as leads
   (the branch reviewer's card), so a pass after several waves is also
   handed leads the branch has already answered.

@@ -41,6 +41,22 @@
   the spent cap, restated a change a fixer had declined in wave 2
   (`declined-change-returns-as-a-major.md`); the operator's ruling
   opened wave 4, and pass 5 ended the review with no BLOCKER or MAJOR.
+- On a third feature of the same project (2026-12-14 to 2026-12-17), six
+  passes and five waves ran, both seats in every pass; waves 4 and 5 were
+  opened past the cap by the operator's answers. The other-host seat
+  staked a BLOCKER or MAJOR in every pass (four, five, two, two, two,
+  two; pass 2's five include one restating an open decision ask). The
+  default-role reviewer staked two in pass 1 and none after, its verdict
+  Yes in passes 4 to 6. Past the cap the other-host seat's MAJORs were
+  ever narrower edges: a simulated mix of call costs, a native call
+  started just past a deadline, a race already latent in the base path,
+  most staked as drift against literal binding text. Pass 4's was the
+  fourth on one invariant and was settled by amending the spec
+  (`invariant-halves-not-checked-together.md`). The review ended by the
+  operator's ruling with pass 6's two MAJORs open: one accepted under the
+  spec's own allowance, one parked to an open item. A hunch from it: the
+  controller weighs how a run reaches a MAJOR (its reach) before it puts
+  a wave past the cap to the operator.
 - Related: `fresh-look-change-spends-the-last-wave.md` (how the cap's
   last wave was spent on this review and an earlier one).
 

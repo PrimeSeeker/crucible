@@ -21,6 +21,17 @@
   its result correctly.
 - The other half, which rested on counts a single offline run could
   take, went through the same rounds with no mechanism re-shaped.
+- On another feature of the same project (2026-12-14), the spec
+  campaign's round 2 raised the third consecutive major finding on a
+  process-kill mechanism's text, each against the previous round's fix.
+  A fresh look built a toy in about twenty minutes and ran it: the
+  existing mechanism left 30 to 42 survivors, two of three drafted
+  designs did far worse, the held-handle design none. The spec took the
+  measured design. Nothing in the campaign asked for the toy; the fresh
+  look's trigger (a second patch to one passage) reached it only through
+  the controller's judgment. The same mechanism's time bound later took
+  three branch-review waves and a spec amendment
+  (`invariant-halves-not-checked-together.md`).
 
 ## Follow-up
 
