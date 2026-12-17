@@ -15,6 +15,13 @@
   it and went on. Its remark: "the scratch directory named in the dispatch
   did not exist, so my first background test run failed on a missing
   directory; I created it."
+- On a code project's folded-lane feature (2026-12-16), the same
+  happened to a task's implementer: the dispatch named a scratch
+  directory the controller had not created, the first redirected test
+  run exited 1 on it, and the seat created it. A branch-review seat on
+  that feature also found that a probe script run from its scratch
+  directory could not import the project's package, which resolves only
+  from the repository root, and ran it from the root instead.
 
 ## Follow-up
 

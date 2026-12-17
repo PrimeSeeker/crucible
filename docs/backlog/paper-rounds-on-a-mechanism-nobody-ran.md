@@ -32,6 +32,19 @@
   the controller's judgment. The same mechanism's time bound later took
   three branch-review waves and a spec amendment
   (`invariant-halves-not-checked-together.md`).
+- A third feature's campaign (2026-12-14 to 2026-12-15, three numbered
+  rounds) repeated the pattern on a deterministic mechanism nobody had
+  run: a new reading of a text, built from existing functions. Each
+  round found a major in the text the round before had written for it
+  (round 1 one of its input cases, round 2 the change round 1's fix
+  called for, round 3 that change again). The fresh-look trigger (a second
+  patch to one passage) fired at round 2's merge and was acted on only
+  after round 3: the fix list's repeat-hits rule
+  (`skills/redteaming/references/fix-application.md`) runs only where the
+  controller notices the repeat. A fresh look then built the reading as a
+  prototype and ran it on the project's real and generated inputs, and
+  the campaign closed without a fourth round. No mechanism was
+  overturned after code.
 
 ## Follow-up
 

@@ -25,6 +25,12 @@
   the review, reading the spec and the diff cold after the review ended,
   found it. The operator accepted the stage-wide stop and the records were
   corrected.
+- A third feature (2026-12-14) showed a neighbouring gap. Its design
+  changed the characters a stored text may hold. The sweep searched the
+  readers of that text and missed a second stored record that copies
+  some of its lines and is compared with it byte for byte at a later
+  step, which would have refused every changed input. The round-0
+  pre-pass caught it as a BLOCKER, before any panel.
 
 ## Follow-up
 

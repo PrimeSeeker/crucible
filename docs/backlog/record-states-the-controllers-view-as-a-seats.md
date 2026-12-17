@@ -25,6 +25,13 @@
   hand-back message.
 - Both lean the same way, toward the controller's recommendation, which
   the template tells the pass to expect.
+- A second feature (2026-12-15) showed the same lean in a decision ask.
+  The terminal pass found that a third-round ask had dropped half of the
+  earlier premise finding it claimed to restate, priced the option the
+  controller did not recommend at its worst case, and that the record
+  then attributed the controller's own reading to the operator's ruling.
+  The operator had already answered; the pass's findings were put to them
+  again before execution. Again only the terminal pass ran the check.
 
 ## Follow-up
 

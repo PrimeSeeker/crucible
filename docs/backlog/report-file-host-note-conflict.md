@@ -28,6 +28,11 @@
   in the same line ("the host's generic 'do not write report .md files'
   note conflicts with the seat template; I followed the template and
   wrote the file"). No report file was missing on return.
+- On a third feature (2026-12-14 to 2026-12-16, same host), two panel seats in consecutive rounds named it again, one in
+  these words: "The dispatch's harness note said not to write report .md
+  files, while the seat template requires one. I followed the template."
+  No report file was missing on return across that feature's campaign,
+  build and branch review.
 
 ## Follow-up
 

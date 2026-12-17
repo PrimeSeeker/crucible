@@ -17,10 +17,20 @@
   Telling a host-side failure from a seat's empty verdict without reading
   the captured output, which the round's rules kept unread, took counting
   a fixed error marker in its log.
+- On a third feature (2026-12-14 to 2026-12-16, same host) a seat on the
+  other host stopped at once on the account's usage limit three times: a
+  third-round panel seat, an extra review seat and a branch-review seat.
+  Each run exited 1 with an empty saved report, and its end fired the
+  controller's completion notice as a finished seat's would. The dispatch
+  reference has the controller add the controller-saved mark to the file
+  `-o` saved (`skills/using-crucible/references/claude-code-dispatch.md`,
+  **Seat on another host**) and says nothing a run must show first. The
+  controller checked the exit code and the report's size before the mark,
+  and retried each seat after the reset.
 
 ## Follow-up
 
-Candidates, from one feature:
+Candidates, from two features:
 
 - The task loop names the order for a cut-off implementer: resume the same
   seat where the host can; otherwise the tree check before the next

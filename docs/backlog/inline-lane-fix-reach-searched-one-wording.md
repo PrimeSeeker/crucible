@@ -23,6 +23,13 @@
 - The fixer here is the controller, who writes the fix report itself and
   is checked only by the re-review; on other routes an implementer seat
   writes it under the template's own reminder.
+- The same shortfall showed off the lane, in a spec campaign
+  (2026-12-15): the controller's rulings list for an operator ruling that
+  narrowed one rule named nine sites stating it and missed a tenth, a
+  bullet in the spec's list of breaks. The blind verifier caught it as a
+  residual. The sites had been gathered by reading, not by searching the
+  rule's key terms, the consumer sweep brainstorming asks of the spec's
+  author.
 
 ## Follow-up
 
