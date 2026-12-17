@@ -24,6 +24,16 @@ controllers and seats write and point at the skills for process rules;
 `docs/authoring.md` holds the rules for crucible's authors (anchor
 stability, the reference convention, the paired texts).
 
+**What earns a sentence its place.** Crucible's text states the goal and a
+few hard limits and leaves the rest to the agent. A sentence stays only
+where a capable agent who knows the goal would still go wrong without it: a
+fact it cannot see, a guard where its judgment is known to lean, the
+operator's authority, a method that helps and is not reached for
+unprompted. A rule that blocks the sensible move is cut or widened, never
+given an exception (`crucible:writing-skills § Reader cost`). Both model
+families are presumed equally capable on average; only a quirk observed in
+one earns it text of its own.
+
 **Where each shared rule lives.** A controller skill keeps the steps its
 controller takes and the inputs it fills; a seat's rubric and verdicts
 live in its template and a card's inputs on its card. The rules every
@@ -199,6 +209,17 @@ On 2026-11-03 its § Round record format and the per-round directory listing mov
 The same day the umbrellas reference split by reader. A child's brainstorm loaded all of it, 2,302 words, though a child acts on its § Children, § Edits, § Marks and § Resuming alone, and a child's execution read `skills/redteaming/references/flip-paths.md` for the step that takes in a binding change at each boundary, a 263-word section. Those four sections and flip-paths' § Under an umbrella moved into `skills/brainstorming/references/umbrella-children.md`, which a stub of its own sends a child's controller to: 1,218 words at the split and 1,333 after its § Marks took in, from SDD's finish, the procedure for a feature with no umbrella line; `skills/brainstorming/references/umbrellas.md`, then 1,381 words, keeps what the umbrella's own controller and the landing that completes it act on. The umbrella's own controller reads both, its load rising by the moved flip-paths section. An agent's proposal, on which the maintainer left the call to the agent. (Basis: measured, for the words; judgment, accepted by the maintainer.)
 
 Then flip-paths' § Premise findings moved into `skills/redteaming/references/premise-asks.md`, then 499 words, with a stub of its own in redteaming that takes the premise trigger the flip-paths stub had carried. Seats raise premise findings at every phase, and a controller handling one loaded all of flip-paths, 1,413 words after the umbrella move, for that section; a flip then read 918; the per-file compaction the same day cut all four files further. The citers of the section, in the skills and the records, point at the new file. An agent's proposal, on which the maintainer left the call to the agent. (Basis: measured, for the words; judgment, accepted by the maintainer.)
+
+### What earns a sentence its place
+
+The maintainer expected, on 2026-12-17, that crucible had "already gone
+overboard" with detail and could relax it in places; adding a rule per gap
+had not ended the gaps. The branch-review loop was the first text cut by
+this test (`docs/decisions/branch-review.md` § Purposes in place of lists).
+The case against: a capable agent's judgment has leant before, so a guard
+with a recorded lean behind it stays, and a cut is tried on cases that
+invite the lean. (Basis: the maintainer's expectation, quoted; judgment,
+the controller's proposal, accepted by the maintainer.)
 
 ### References read on demand
 
@@ -638,6 +659,7 @@ the build-history rule included (`skills/using-crucible/SKILL.md`).
 
 ## Changes
 
+- 2026-12-17: a sentence earns its place only where a capable agent who knows the goal would still go wrong without it, and a rule that blocks the sensible move is cut or widened, never given an exception; because adding a rule per gap had not ended the gaps, and lists of exceptions blocked sensible moves (§ What earns a sentence its place).
 - 2026-12-08: the reference scanner also checks the backlog items, which cite as the records do, and a bare `AGENTS.md` in the records, the map or the backlog cites the root file; because backlog items cite skill and record headings that move, and a stale one was caught only by a reader (the first run found one).
 - 2026-12-04: the pass cutting duplicates and other superfluous text is recorded: 46 removals of the 137 three searches proposed took the skills from 47,750 words to 47,068, no rule retired, and `TOTAL_CAP` stays at 47,750 on the maintainer's ruling; because the skills stood at the cap, and room can still come from restatements, not only from retiring rules or raising the cap.
 - 2026-12-03: `TOTAL_CAP` is 47,750, raised by 62 words on the maintainer's ruling for the Repeat hits rewrite in a scoped amendment and the wave a change adopted from a fresh look opens (`docs/decisions/fix-verification-and-merge.md` § Repeat hits; `docs/decisions/branch-review.md` § Changes that ride a wave); because the skills stood at the cap.

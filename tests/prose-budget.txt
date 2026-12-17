@@ -12,4 +12,4 @@ systematic-debugging 1964
 using-crucible 2526
 using-git-worktrees 923
 writing-plans 1304
-writing-skills 2106
+writing-skills 2189

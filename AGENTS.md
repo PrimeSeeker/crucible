@@ -28,7 +28,9 @@ to install it: `README.md`; the layout: `docs/dual-runtime.md`.
   the GitHub issue where one exists. An item states the current state,
   not a progress log. An item is a record, not a ruling: only a ruling it
   quotes from the maintainer is settled. A resolved item is deleted; a
-  partly resolved one keeps only what remains open. An open item joins
+  partly resolved one keeps only what remains open. What a run noticed
+  about the process becomes an item only where the next agent would
+  probably not notice it and handle it cheaply. An open item joins
   the item it belongs to, or takes a file of its own; before committing
   open items, the controller checks them against the no-local-context
   rule (below).

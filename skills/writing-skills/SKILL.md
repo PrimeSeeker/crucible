@@ -15,12 +15,14 @@ A text costs its tokens times its reads, for each reader: an orchestrating agent
 - Judge cost by counting the written text, never by a design-time estimate: those run low.
 - Always-loaded text (descriptions, session-start injections) is budgeted by its host.
 - Load each rule where its reader acts on it: text every session or dispatch loads holds only what each reader needs; a long step body goes in a file read at that step.
+- State the goal and the few hard limits, and leave the rest to the reader. A sentence earns its place only where a capable agent who knows the goal would still go wrong without it: a fact it cannot see, a guard where its judgment is known to lean, the operator's authority, a method that helps and is not reached for unprompted.
 - State each rule once and point to it from elsewhere. For one sentence in a file its reader would not otherwise load, state the sentence: a pointer pays only where its reader already loads the target. Never a pointer longer than its rule.
 - Split by reader a file one of its readers mostly skips.
 - Retire a rule whose reason has lapsed (its incident fixed elsewhere, its mechanism removed): every load pays for it until it goes.
 - A rule gives the action, its observable signal and at most one clause of why.
 - How a rule was learned goes in the project's decision records, or its docs where it keeps none.
 - Write siblings in one list or section at the same grain; detail that breaks the grain goes to a supporting file or a tool's `--help`.
+- Where a rule blocks the sensible move, cut or widen the sentence that blocks it; never add an exception.
 - A fix revises the sentence that owns the case, restated over its whole class where that covers the case; any words it adds are the rule's new condition or action, stated as the sentence states its others, while the finding's reasons, its failure scenario and what a pointer already defines stay out of the text.
 - A review counts excess as a finding, as it counts an omission: text no reader acts on, a restatement of what its reader already loads, a pointer longer than its rule, a second clause of why.
 - Before compacting a text, **read `skills/writing-skills/compacting.md` in full**.
