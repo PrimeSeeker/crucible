@@ -661,6 +661,7 @@ the build-history rule included (`skills/using-crucible/SKILL.md`).
 
 ## Changes
 
+- 2026-12-17: `TOTAL_CAP` is 48,304, lowered by 62 words on the maintainer's ruling; because the purpose-over-letter change left 48,302 words in the skills, and the same 2 words of room stay under it.
 - 2026-12-17: a sentence earns its place only where a capable agent who knows the goal would still go wrong without it, and a rule that blocks the sensible move is cut or widened, never given an exception; because adding a rule per gap had not ended the gaps, and lists of exceptions blocked sensible moves (§ What earns a sentence its place).
 - 2026-12-08: the reference scanner also checks the backlog items, which cite as the records do, and a bare `AGENTS.md` in the records, the map or the backlog cites the root file; because backlog items cite skill and record headings that move, and a stale one was caught only by a reader (the first run found one).
 - 2026-12-04: the pass cutting duplicates and other superfluous text is recorded: 46 removals of the 137 three searches proposed took the skills from 47,750 words to 47,068, no rule retired, and `TOTAL_CAP` stays at 47,750 on the maintainer's ruling; because the skills stood at the cap, and room can still come from restatements, not only from retiring rules or raising the cap.
