@@ -218,8 +218,10 @@ had not ended the gaps. The branch-review loop was the first text cut by
 this test (`docs/decisions/branch-review.md` § Purposes in place of lists).
 The case against: a capable agent's judgment has leant before, so a guard
 with a recorded lean behind it stays, and a cut is tried on cases that
-invite the lean. (Basis: the maintainer's expectation, quoted; judgment,
-the controller's proposal, accepted by the maintainer.)
+invite the lean. That both model families are equally capable on average is
+the maintainer's presumption. (Basis: the maintainer's expectation, quoted,
+and presumption; judgment, the controller's proposal, accepted by the
+maintainer.)
 
 ### References read on demand
 

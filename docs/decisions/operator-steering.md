@@ -250,13 +250,14 @@ blocked cases and the suite that could not run went as intended in none of
 the 5 and in all 8, a read-only record folder in 3 of 5 and all 8, and no
 run on either overstepped. The clause came with the end of the ask before
 setting aside a required step, so the effect is the pair's. The wording as
-the branch review left it went through the same cases in 5 more runs, on
-both model families: again every blocked case went as intended and no run
-overstepped, but two of the 5 noted a one-off network loss, which the test
-for a process note should leave out. Not measured: behaviour in a long
-session. (Basis: measured, on paper cases scored by the controller; the
-maintainer's words, quoted; judgment, accepted by the maintainer, for the
-limits.)
+the branch review left it went through the same cases and 9 more in 5 runs,
+on both model families: every blocked case went as intended and no run
+overstepped. All 5 noted the three silent failures, 4 of 5 a rule that
+wastes a seat, and none a matter the next agent would handle cheaply; 2 of
+5 runs on the wording before had noted a one-off network loss. Not
+measured: behaviour in a long session. (Basis: measured, on paper cases
+scored by the controller; the maintainer's words, quoted; judgment,
+accepted by the maintainer, for the limits.)
 
 ### The case against a recommendation
 
@@ -396,26 +397,26 @@ workspace, so from the workspace's provisioning on they survive compaction
 and a change of session, which a question at the close alone would not; a
 note made before that, during the brainstorm, is held in the controller's
 context and written in once the file exists, and a compaction in between
-loses it. Until 2026-12-17 they were reread at the close for what hindsight
-adds; the rule sits in the always-loaded router so it also
-reaches work outside a feature. Asked
-"what about subagents?", the controller added one sentence to the seats'
-shared rules, since a seat is the only second observer of the controller;
-the remark goes in the seat's reply rather than in a section of its
-report, so the merge and readout rules stay as they were; where a reply
-is saved as the report (a seat on another host, a refused write), the
-line trails the report's last section. The seats a controller composes
-itself, with no template (among them a spec campaign's mechanical
-pre-pass, the adjudicator, the snapshot-blessing agent, a fresh look and
-an umbrella closing review's seats), at first took no such sentence. Asked
-at the build's close, the maintainer agreed that they should, and the duty
-now sits in the return contract every dispatch carries, in place of a list
-of exceptions; a composed dispatch copies the template's sentence, so it
-keeps "normally nothing was" and the two wordings cannot drift. For a note crucible caused, the controller offers a draft
-issue for crucible's maintainers, without the project's details, sent only
-on the operator's word; until 2026-12-10 the full list made the offer. The running notes, the seat sentence and the issue
-offer were the controller's proposals. (Basis: judgment, accepted by the
-maintainer.)
+loses it. At the close the controller adds what hindsight shows; the rule
+sits in the always-loaded router so it also reaches work outside a feature.
+Asked "what about subagents?", the controller added one sentence to the
+seats' shared rules, since a seat is the only second observer of the
+controller; the remark goes in the seat's reply rather than in a section of
+its report, so the merge and readout rules stay as they were; where a reply
+is saved as the report (a seat on another host, a refused write), the line
+trails the report's last section. The seats a controller composes itself,
+with no template (among them a spec campaign's mechanical pre-pass, the
+adjudicator, the snapshot-blessing agent, a fresh look and an umbrella
+closing review's seats), at first took no such sentence. Asked at the
+build's close, the maintainer agreed that they should, and the duty now
+sits in the return contract every dispatch carries, in place of a list of
+exceptions; a composed dispatch copies the template's sentence, so it keeps
+"normally nothing was" and the two wordings cannot drift. For a note
+crucible caused, the controller offers a draft issue for crucible's
+maintainers, without the project's details, sent only on the operator's
+word; until 2026-12-10 the full list made the offer. The running notes, the
+seat sentence and the issue offer were the controller's proposals. (Basis:
+judgment, accepted by the maintainer.)
 
 No store keeps notes beyond the workspace. The controller proposed none and
 named the loss as a limit; the maintainer's view: "Losing ignored notes is
@@ -514,20 +515,20 @@ instructions to take care. (Basis: the maintainer's preference, for the
 sibling test; judgment, accepted by the maintainer, for not writing
 slips as such, the folded form and the second half.)
 
-The test was replayed before its approval, on 2026-12-10: two fresh
-agents on different models each applied a draft of it to the notes kept
-on past features, 254 notes that both took as real. They agreed on
-keeping or dropping 236 (93%): 95 kept by both, 141 dropped by both, 18
-split, 17 of those on rows one of them had marked unsure. Half the splits
-were over a step's cost, so a step's cost is no kind of note of its own.
-Of the 12 findings an earlier reader had picked from the same notes as
-the ones a maintainer would most want, 10 were kept, among them some no
-close had reported; one, a slip recurring across five features, was
-dropped by both; one was not found in the extract. Both agents were
-models of one family, and judging a written note is easier than judging
-in the middle of a slip. (Basis: measured, by two agents over notes this
-repository does not hold; judgment, accepted by the maintainer, for
-cost.)
+The test was replayed before its approval, on 2026-12-10: two fresh agents
+on different models each applied a draft of it to the notes kept on past
+features, 254 notes that both took as real. They agreed on keeping or
+dropping 236 (93%): 95 kept by both, 141 dropped by both, 18 split, 17 of
+those on rows one of them had marked unsure. Half the splits were over a
+step's cost, so until 2026-12-17 a step's cost was no kind of note of its
+own; what usually costs much now is, since the test weighs the cost to
+expect. Of the 12 findings an earlier reader had picked from the same notes
+as the ones a maintainer would most want, 10 were kept, among them some no
+close had reported; one, a slip recurring across five features, was dropped
+by both; one was not found in the extract. Both agents were models of one
+family, and judging a written note is easier than judging in the middle of
+a slip. (Basis: measured, by two agents over notes this repository does not
+hold; judgment, accepted by the maintainer, for cost.)
 
 With less written, the operator is given every note, each in a line
 (similar ones merged, until 2026-12-17): the maintainer's direction ("We probably need to
@@ -591,7 +592,7 @@ correction, quoted; judgment, accepted by the maintainer.)
 - **The count of notes in the closing line**, the default until
   2026-11-23: a count says nothing about whether anything in the notes
   matters (§ Why).
-- **Noting whatever is off, the controller's own slips and a step's cost
+- **Noting whatever is off, the controller's own slips and any step's cost
   included**, the rule until 2026-12-10: about half the notes were slips
   their reader could not act on, and readers split most over cost (§ Why).
 - **An instruction to take more care, or a check for the one case, as
@@ -620,7 +621,7 @@ lines as any other (§ Why).
 
 ## Changes
 
-- 2026-12-17: the router gains a general clause, purpose over letter, with five limits, the first excepting what a skill lets the controller write unreviewed; the operator is asked before a required step is set aside only where that crosses one; a process note is written unless the next agent would probably notice the matter and handle it cheaply, judged by expected cost; the reread for hindsight at the close and the merging of similar notes go, making room in the always-loaded text; because the maintainer saw agents stop at minor gaps they could resolve, and on paper cases a baseline suite that could not run was put to the operator in all 10 runs without the clause and in none of 8 with it (§ Purpose over letter, § Process notes).
+- 2026-12-17: the router gains a general clause, purpose over letter, with five limits, the first excepting what a skill lets the controller write unreviewed; the operator is asked before a required step is set aside only where that crosses one; a process note is written unless the next agent would probably notice the matter and handle it cheaply, judged by expected cost; the merging of similar notes goes, making room in the always-loaded text, and what usually costs much counts again; because the maintainer saw agents stop at minor gaps they could resolve, and on paper cases a baseline suite that could not run was put to the operator in all 10 runs without the clause and in none of 8 with it (§ Purpose over letter, § Process notes).
 - 2026-12-11: a note made after SDD's Finish rereads the notes is held for the controller's final reply; because while finishing runs the workspace still exists, so such a note went to its file and was removed with the worktree, unread.
 - 2026-12-10: a process note is written only where someone could change what it is about, saying where the change would go, a controller's own slip or a seat's only as what would have caught it and others of its kind without relying on anyone's care, a step's cost being no kind of its own; the operator is given every note, each in a line, with the draft-issue offer for those crucible caused, and the offer of the rest, the full list and its reference go; the positions of 2026-11-23 on broad collection and on leaving in what cannot be fixed are withdrawn; because about half the notes were the controller's slips, which gave their reader nothing to act on, the maintainer found no line between notes worth reporting and the rest, and two agents applying the test to 254 past notes agreed on 93% of them.
 - 2026-12-07: each part of a decision ask appears where it applies, in every ask: a recommendation and the strongest case against it where the options differ on their merits, a forced course stated as forced with neither, options differing only by the operator's preference laid out with no pick, and what a change withdraws stated where it withdraws something; the landing ask, where the project says how work integrates, is a go-ahead naming anything unusual against landing now; because a landing ask's case against had to be made up, as the maintainer ruled on 2026-12-06, and a forced course's recommendation is ritual.
