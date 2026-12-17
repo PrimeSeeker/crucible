@@ -302,21 +302,22 @@ naming any route not measured. On a code project's very-small lane
 incoming backlog item named; on two production routes other layers sat
 in front of it, and the fix reached one route only. A wording test
 rebuilt the case from the project's history, five fresh agents per
-variant, each given the whole skill. With the earlier text no run
-measured or found a layer in front; one named a host-side check that
-might sit in front as not measured. With the clause alone all five
-measured each route from its real entry and found the layer in front. A
-first variant, which carried the clause beside other new clauses, had
-three such runs and two that named the routes but entered at least one
-below its first layer. That variant also tried two consumer-sweep
-clauses, the handlers of a raise that fires on more paths and decision
-records searched by where a mechanism sits, on cases rebuilt from two
-other misses; neither case showed a gain (the handlers case: the variant
-0 of 5, the existing text 1 of 5; the records case: none of either, the
-variant 2 partial and the existing text 1), so neither clause was
-written, and neither was tested alone. (Basis: measured, 2026-12-17,
-thirty-five runs scored by hand against a key written before the first
-returned.)
+variant, each given the whole skill, all on one host; the other host's
+agents were not measured. With the earlier text no run measured or found
+a layer in front; one named a host-side check that might sit in front as
+not measured. With the clause alone all five measured each route from
+its real entry and found the layer in front. A first variant, which
+carried the clause beside other new clauses, had three such runs and two
+that named the routes but entered at least one below its first layer.
+That variant also tried two consumer-sweep clauses, the handlers of a
+raise that fires on more paths and decision records searched by where a
+mechanism sits, on cases rebuilt from two other misses; neither case
+showed a gain (the handlers case: the variant 0 of 5, the existing text
+1 of 5; the records case: none of either, the variant 2 partial and the
+existing text 1), so neither clause was written, and neither was tested
+alone. (Basis: measured, 2026-12-17, thirty-five runs scored by hand
+against a key written before the first returned; the clause shipped
+alone on an agent's proposal accepted by the maintainer, 2026-12-17.)
 
 ## Rejected
 

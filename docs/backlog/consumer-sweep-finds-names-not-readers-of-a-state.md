@@ -48,10 +48,10 @@ stage-wide stop in 1 of 5 runs and the clause in none. The runs returned
 nine to thirteen findings each; none of the clause's runs treated the
 widened raise as a raise on more paths, and the trace to its handlers
 was one cross-file trace among many. The variant also carried other new
-clauses beside this one, so the clause was not tested alone. A form that
-might move which trace gets done, tested the same way: a required output
-of the self-review, such as each raise the design widens listed with the
-handlers found for it.
+clauses beside this one, so the clause was not tested alone. A form not
+yet tried, which might move which trace gets done, to test the same way:
+a required output of the self-review, such as each raise the design
+widens listed with the handlers found for it.
 
 The same trace could sit in the branch reviewer's mandate: each new or
 widened raise followed to the code that catches it. The second instance
