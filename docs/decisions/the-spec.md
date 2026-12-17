@@ -22,7 +22,7 @@
 
 **A break is stated.** A landing that leaves the base unable to do what it did, or a path someone can reach failing, says so in its Intent; the operator sees it at the design presentation and again before the landing, and the branch reviewer labels an unstated one that follows from what the branch sets out to do, which is restored to what the base did with the operator told, where that gives up nothing they approved, and is otherwise put to them (`crucible:brainstorming § Spec contract`; `skills/subagent-driven-development/references/finish.md`; `skills/requesting-code-review/code-reviewer.md` § What to Check; `crucible:requesting-code-review § The branch-review loop`). A permanent removal counts, stated as permanent. Work nobody can reach yet is not a break.
 
-**The premise is stated.** The design presentation and the Intent, a lane note's included, state the observation a feature rests on and whether it was measured; a measurement a context-gathering probe can take runs before the design is presented, on each production route that reaches the behaviour, and a paid or production-touching one is a decision ask (`crucible:brainstorming § The dialogue`, § Spec contract).
+**The premise is stated.** The design presentation and the Intent, a lane note's included, state the observation a feature rests on and whether it was measured; a measurement a context-gathering probe can take runs before the design is presented, on each production route that reaches the behaviour, naming any not measured, and a paid or production-touching one is a decision ask (`crucible:brainstorming § The dialogue`, § Spec contract).
 
 ## Why
 
@@ -302,17 +302,21 @@ naming any route not measured. On a code project's very-small lane
 incoming backlog item named; on two production routes other layers sat
 in front of it, and the fix reached one route only. A wording test
 rebuilt the case from the project's history, five fresh agents per
-variant, each given the whole skill: with the earlier text none of five
-found a layer in front (one named it as not measured); with the clause
-three of five measured per route and found it, and the other two named
-the routes but entered each below its first layer. The same test found
-two consumer-sweep clauses, the handlers of a raise that fires on more
-paths and decision records searched by where a mechanism sits, no better
-than the existing text on cases rebuilt from two other misses (the
-handlers case: the clause 0 of 5, the existing text 1 of 5; the records
-case: none of either, the clause 2 partial and the existing text 1), so
-neither was written. (Basis: measured, 2026-12-17, thirty runs scored by
-hand against a key written before the first returned.)
+variant, each given the whole skill. With the earlier text no run
+measured or found a layer in front; one named a host-side check that
+might sit in front as not measured. With the clause alone all five
+measured each route from its real entry and found the layer in front. A
+first variant, which carried the clause beside other new clauses, had
+three such runs and two that named the routes but entered at least one
+below its first layer. That variant also tried two consumer-sweep
+clauses, the handlers of a raise that fires on more paths and decision
+records searched by where a mechanism sits, on cases rebuilt from two
+other misses; neither case showed a gain (the handlers case: the variant
+0 of 5, the existing text 1 of 5; the records case: none of either, the
+variant 2 partial and the existing text 1), so neither clause was
+written, and neither was tested alone. (Basis: measured, 2026-12-17,
+thirty-five runs scored by hand against a key written before the first
+returned.)
 
 ## Rejected
 
