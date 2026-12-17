@@ -248,18 +248,18 @@ feature leaves open, say to work in place rather than in
 worktrees, name a worktree directory, or change a review's size.
 
 **Process notes.** As it works, crucible's controller notes what is off
-in the process, unless the next agent would probably notice it and
-handle it cheaply: a tool that fails silently, say, or a rule that
-blocks the sensible move. A note says who could change it (you,
-crucible's maintainers or your host's makers). Its reviewers and
-implementers also say what was off in their own instructions or tools.
-When the work ends you see every note, each in a line; when there are
-none, only a feature's close says so. For a note crucible caused, it
-offers a draft issue for crucible's maintainers without your project's
-details, and sends nothing without your word. The agent's own
-preferences, and remarks on your steering, appear only where your
-instructions invite them, and a line in your instruction file can ask
-for no notes at all. The notes are deleted with the workspace.
+in the process, such as a tool that fails silently or a rule that blocks
+the sensible move, unless the next agent would probably notice it and
+handle it cheaply. A note says who could change it (you, crucible's
+maintainers or your host's makers). Its reviewers and implementers also
+say what was off in their own instructions or tools. When the work ends
+you see every note, each in a line; when there are none, only a
+feature's close says so. For a note crucible caused, it offers a draft
+issue for crucible's maintainers without your project's details, and
+sends nothing without your word. The agent's own preferences, and
+remarks on your steering, appear only where your instructions invite
+them, and a line in your instruction file can ask for no notes at all.
+The notes are deleted with the workspace.
 
 **A reviewer from the other model family.** Crucible's review panels run
 on one model family, which can share blind spots. If you use both hosts,

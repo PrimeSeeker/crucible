@@ -178,10 +178,13 @@ that asked for an open item which would have been false. An undisputed
 minor was already the controller's to leave, so a seat to dismiss one
 guarded nothing. A lead confirmed as an intent gap, which opens a wave, is
 among them: its dismissal is a ruling in the controller's own favour, and
-the safeguard left is that the operator is shown it. The change was first
-written for every route; the branch review found that this passed what the
-maintainer had approved. (Basis: a single incident; judgment, the
-controller's proposal, accepted by the maintainer.)
+the safeguard left is that the operator is shown it. The exception opens
+the adjudicator's sentence: put at its end, 4 of 5 agents given the case on
+paper read it as covering the last clause only and dispatched the seat; put
+first, none of 5 did. The change was first written for every route; the
+branch review found that this passed what the maintainer had approved.
+(Basis: a single incident; judgment, the controller's proposal, accepted by
+the maintainer.)
 
 ### Literal-reading findings
 
