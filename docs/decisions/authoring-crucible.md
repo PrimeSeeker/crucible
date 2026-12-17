@@ -30,7 +30,7 @@ where a capable agent who knows the goal would still go wrong without it: a
 fact it cannot see, a guard where its judgment is known to lean, the
 operator's authority, a method that helps and is not reached for
 unprompted. A rule that blocks the sensible move is cut or widened, never
-given an exception (`crucible:writing-skills § Reader cost`). Both model
+given a one-case exception (`crucible:writing-skills § Reader cost`). Both model
 families are presumed equally capable on average; only a quirk observed in
 one earns it text of its own.
 
