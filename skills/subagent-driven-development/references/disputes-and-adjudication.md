@@ -2,8 +2,8 @@
 
 **Who rules** on a disputed finding (an implementer's NOT CONFIRMED, one you judge wrong, or a plan conflict: it collides with plan text, or a reviewer finds a binding item's literal reading reaches a case its author did not consider; is the plan or the work wrong?):
 
-- you, with your evidence, a literal-reading finding included, and on the very-small lane any MINOR or lead;
-- instead, save for a MINOR or lead on the very-small lane, a fresh adjudicator seat, where it touches binding content or the Intent, a literal-reading finding only where you conclude the binding text itself must change, and on every dispute about a diff you wrote: any commit of yours, such as an inline task (`Task <N>: inline`) or Finish's open items, and any lane diff;
+- you, with your evidence, a literal-reading finding included, and on the very-small lane any MINOR;
+- instead, save for a MINOR on the very-small lane, a fresh adjudicator seat, where it touches binding content or the Intent, a literal-reading finding only where you conclude the binding text itself must change, and on every dispute about a diff you wrote: any commit of yours, such as an inline task (`Task <N>: inline`) or Finish's open items, and any lane diff;
 - the operator, as a decision ask, on a plan conflict that is a design judgment.
 
 A finding that fails a verdict and collides with plan text is ruled on first as a plan conflict; if the plan is upheld, the verdict failure stands and enters the loop.

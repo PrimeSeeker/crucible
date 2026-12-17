@@ -60,7 +60,7 @@ Your dispatch's description summarizes what was built; its requirements source i
 Your dispatch lists the ledger's deferred items, each labelled with its source: its task, or `Spec` or `Plan` for the spec and plan reviews' deferred minors. It lists the adjudication rulings too, execution's and this branch review's own.
 
 Leads are deferred items marked `lead:` after their prefix (`Task <N>: lead:`). Rule on each; a lead left unruled is a missing verdict:
-- CONFIRMED: write it as a finding, naming it an intent gap (a requirement of its task missing, extra or misunderstood) or a scope gap (a change neither its task nor its Decision Log accounts for) where it is one; on a gap the controller opens a fix wave whatever its severity.
+- CONFIRMED: write it as a finding. Where a requirement of its task is missing, extra or misunderstood, or neither its task nor its Decision Log accounts for a change, stake MAJOR unless the operator would plainly let it land so: a MINOR may be left unfixed.
 - RECOMMENDED: an improvement you back, which the controller may adopt.
 - LEFT: one line of reasoning.
 
@@ -157,7 +157,7 @@ The items § Questions describes, one per line, numbered `Q1`, `Q2`, …; `none`
 
 ### Ledger Triage
 
-One line each. Per lead: CONFIRMED (naming the issue it became, and `intent gap` or `scope gap` where it is one), RECOMMENDED or LEFT. Per other deferred item: PROMOTE / FIX-IN-WAVE / LEAVE-PARKED. Per ruling: CONSISTENT or CONTRADICTED (file:line). Per ask still open with the operator: OPEN. "None provided" if the dispatch carried no ledger items.
+One line each. Per lead: CONFIRMED (naming the issue it became), RECOMMENDED or LEFT. Per other deferred item: PROMOTE / FIX-IN-WAVE / LEAVE-PARKED. Per ruling: CONSISTENT or CONTRADICTED (file:line). Per ask still open with the operator: OPEN. "None provided" if the dispatch carried no ledger items.
 
 ### Assessment
 

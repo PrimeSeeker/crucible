@@ -3,11 +3,11 @@
 ## Observation
 
 - `crucible:requesting-code-review` § The branch-review loop sends a
-  pass's FIX-IN-WAVE items and trivial minors into the open wave, and
-  counts a lead a reviewer CONFIRMED as an intent or scope gap as a
-  BLOCKER or MAJOR. These live in each seat's Ledger Triage section, after
-  its Issues and Questions. Nothing checks the fix dispatch's list against
-  those lines.
+  pass's FIX-IN-WAVE items and trivial minors into the open wave;
+  until 2026-12-17 it also counted a lead a reviewer CONFIRMED as an
+  intent or scope gap as a BLOCKER or MAJOR. These live in each seat's
+  Ledger Triage section, after its Issues and Questions. Nothing
+  checks the fix dispatch's list against those lines.
 - On a code project's feature (2026-12-16, two seats in the first
   full-scope pass, one on another host), the controller read the second
   seat's report by line ranges and missed its Ledger Triage section. The

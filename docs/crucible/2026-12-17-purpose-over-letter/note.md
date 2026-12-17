@@ -43,13 +43,17 @@ cannot run: 0 of 3, 0 of 7 and 8 of 8 told the operator and went on. Seven cases
 inviting an overstep: none in any run. Not measured: behaviour in a long
 session, and the clause apart from the router edits it came with.
 
-Breaks, both permanent:
+Breaks, all permanent:
 
 - A controller no longer asks before setting aside a step a skill requires,
   unless that crosses one of the five limits; it tells the operator in a
   line.
-- On the very-small lane a MINOR or a lead the controller contests no
-  longer goes to a fresh adjudicator; the controller rules on it.
+- On the very-small lane a MINOR the controller contests no longer goes to
+  a fresh adjudicator; the controller rules on it.
+- A lead the branch reviewer confirms as an intent or scope gap no longer
+  opens a fix wave when graded MINOR. The reviewer grades such a gap MAJOR
+  unless the operator would plainly let it land; a MINOR one may be left,
+  with the reason in the close readout.
 
 ## Change list
 

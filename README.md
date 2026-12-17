@@ -127,21 +127,22 @@ form is postponed indefinitely (`docs/backlog/visual-companion.md`).
 ## How it works
 
 **The flow.** You describe what you want. Brainstorming turns it into a
-written spec through a dialogue with you. A **spec campaign** then sends a
-panel of fresh agents, each with its own review angle, to attack the spec
-in rounds: their findings are merged and fixed, and another fresh agent
-checks the fixes. After each round you get a readout and any decision
-asks. A campaign stops once code no longer looks likely to overturn any
-of the design's major mechanisms, each reviewer forecasting that in its
-verdict, or at four rounds, when what is still open comes to you. A
-final **terminal pass** re-reads the whole spec and checks that the
-readouts you were given, and the decision to stop, were faithful to the
-findings. Then a plan is written and checked once, and execution
+written spec through a dialogue with you. A **spec campaign** then sends
+a panel of fresh agents, each with its own review angle, to attack the
+spec in rounds: their findings are merged and fixed, and another fresh
+agent checks the fixes. After each round you get a readout and any
+decision asks. A campaign stops once code no longer looks likely to
+overturn any of the design's major mechanisms, each reviewer forecasting
+that in its verdict, or at four rounds, when what is still open comes to
+you. A final **terminal pass** re-reads the whole spec and checks that
+the readouts you were given, and the decision to stop, were faithful to
+the findings. Then a plan is written and checked once, and execution
 starts: a fresh agent implements each task, a fresh reviewer checks it
 unless the plan leaves that task to the whole-branch review, and
 crucible rules on disagreements, a finding that the spec's wording
 reaches a case its author did not foresee included, or a fresh
-adjudicator does where one touches work crucible wrote itself, where
+adjudicator does where one touches work crucible wrote itself (on the
+very small preset below, only where the finding is a serious one), where
 such wording must change, or where any other disagreement touches the
 spec's binding parts or intent. A whole-branch review closes the work,
 and crucible asks your go-ahead to land it the way your project
