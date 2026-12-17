@@ -81,7 +81,7 @@ A third, a definition of each severity keyed on what must change before
 landing (a defect on input the project meets, a requirement missed),
 was tested on 2026-12-18 on 42 findings of these reviews and one more,
 and not written (`docs/decisions/branch-review.md` § A severity
-definition, tested and not written). The other host's model staked all
+definition, tested and not written). Codex's model staked all
 42 BLOCKER or MAJOR on today's text and moved only omission-only findings
 under the definition, treating any breach of binding text as a missed
 requirement, reachable or not. A lever on these passes, if there is one,

@@ -65,7 +65,7 @@ Leads are deferred items marked `lead:` after their prefix (`Task <N>: lead:`). 
 - LEFT: one line of reasoning.
 - GONE: the tree no longer has what it describes; give the file:line that shows it.
 
-Triage every other deferred item; nothing after you looks at them again: PROMOTE (it compounds across tasks or is worse than its label; restake the severity), FIX-IN-WAVE (trivial, rides along), LEAVE-PARKED (one line of reasoning) or GONE (as for a lead). Judge a `Spec` or `Plan` item by its effect on the code alone: PROMOTE or FIX-IN-WAVE where the code went wrong because of it, otherwise LEAVE-PARKED. Spec and plan text are never edited for it.
+Triage every other deferred item; nothing after you looks at them again: PROMOTE (it compounds across tasks or is worse than its label; restake the severity), FIX-IN-WAVE (trivial, rides along), LEAVE-PARKED (one line of reasoning) or GONE (as for a lead). Judge a `Spec` or `Plan` item by its effect on the code alone: PROMOTE or FIX-IN-WAVE where the code went wrong because of it, otherwise LEAVE-PARKED or GONE. Spec and plan text are never edited for it.
 
 Check each ruling against the code it covers: one the final code contradicts is a finding.
 
@@ -117,7 +117,7 @@ Production readiness:
 
 [[include Findings]]
 
-In an open item the branch files for later work, a site or case its list leaves out is a MINOR, a lead for that work, unless the spec or lane note promises the list complete; what the item does state, each row of its list included, is reviewed as any other text.
+In an open item the branch files for later work, a site or case its list leaves out is a MINOR, a lead for that work, unless the spec, plan or lane note promises the list complete; what the item does state, each row of its list included, is reviewed as any other text.
 
 Not everything is a BLOCKER. Where the plan itself, not the implementation, is at fault, say so.
 

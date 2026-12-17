@@ -18,7 +18,7 @@
 
 **Rulings in execution.** A premise ruling the operator gives during the task loop lands as a plan change at the next task boundary; one given at the branch review or its close readout opens a branch-review wave, counted against the cap, and SDD's Finish restarts after it. Work the operator's close-readout answer asks for opens a wave the same way or is a feature of its own, as What a wave is for decides (`skills/redteaming/references/premise-asks.md` § Premise findings; `crucible:subagent-driven-development § Plan changes mid-execution`; `crucible:requesting-code-review § The branch-review loop`, What a wave is for).
 
-**Minors.** A minor rides a wave something else opened, and never opens one by itself, the cleanup wave aside. One that rode none becomes a ledger line the close readout lists with the controller's reason for leaving it. A line a pass's report rules or triages GONE, the tree no longer having what it describes, is marked in the ledger where no report of that pass promotes it, confirms it or sends it into a wave, and goes to no later pass and into no list of work left open (§ Why, Lines the tree no longer has). A site or case missing from a list in an open item the branch files for later work is a MINOR, unless the spec or lane note promises the list complete; what the item states is reviewed as any text (§ Why, Lists in open items). Once the review has ended and no wave is to follow, the controller may itself correct a false statement a review seat's evidence exposes in a document that neither instructs an agent nor belongs to a feature: that statement alone, unreviewed, with the checks that read the document passing, named in the close readout (`skills/requesting-code-review/SKILL.md` § The branch-review loop; `skills/subagent-driven-development/references/finish.md`).
+**Minors.** A minor rides a wave something else opened, and never opens one by itself, the cleanup wave aside. One that rode none becomes a ledger line the close readout lists with the controller's reason for leaving it. A line all of a pass's reports rule or triage GONE, the tree no longer having what it describes, is marked in the ledger, and goes to no later pass and into no list of work left open (§ Why, Lines the tree no longer has). A site or case missing from a list in an open item the branch files for later work is a MINOR, unless the spec, plan or lane note promises the list complete; what the item states is reviewed as any text (§ Why, Lists in open items). Once the review has ended and no wave is to follow, the controller may itself correct a false statement a review seat's evidence exposes in a document that neither instructs an agent nor belongs to a feature: that statement alone, unreviewed, with the checks that read the document passing, named in the close readout (`skills/requesting-code-review/SKILL.md` § The branch-review loop; `skills/subagent-driven-development/references/finish.md`).
 
 **The cleanup wave.** Once the review has ended with a wave left under the cap, the controller may open one more per branch, for the minors, leads and improvements it judges worth a fixer, a re-review and a full-scope pass; polish that changes nothing a reader would do or believe is not. It runs as any wave, counted against the cap (`crucible:requesting-code-review § The branch-review loop`).
 
@@ -752,11 +752,11 @@ by later waves and 10 partly fixed; on another feature, the close
 readout, assembled from the ledger, proposed filing three minors the
 branch had fixed, though the last pass's seat on another host had
 triaged those lines against the tree. The triage now has `GONE`, with
-the location that shows it, and the controller marks the line. One
-report's `GONE` marks it only where no report of the same pass promotes
-it, confirms it or sends it into a wave, so that, as for findings, no
-report lowers another's: a line left standing costs a stale entry, a
-line wrongly marked could lose a defect. Not wording-tested: it adds a
+the location that shows it, and the controller marks the line where
+all of the pass's reports say `GONE`, so that, as for
+findings, no report lowers another's: a line left standing costs a stale
+entry, a line wrongly marked could lose a defect. A seat added to that
+pass later still sees the line, and its other verdict lifts the mark. Not wording-tested: it adds a
 value to a field every seat already fills. (Basis: measured, for the two
 features; judgment, the controller's proposal, accepted by the
 maintainer, for the outcome and its marking.)
@@ -769,7 +769,7 @@ a BLOCKER or MAJOR against the census, and the review ran five waves,
 two past the cap. The later work the item hands on re-checks every site
 anyway. A wording test of 2026-12-18 graded that review's nine findings
 on the whole rendered template, three runs on each host's default-role
-model: on today's text the other host's model staked the one
+model: on today's text Codex's model staked the one
 omission-only finding MAJOR in 3 of 3 runs; with the sentence, all six
 runs graded it MINOR, and all six kept MAJOR on the two findings naming a
 wrong row or a wrong stated answer. A first wording, which did not say
@@ -790,18 +790,18 @@ defect on input the project meets, a requirement missed; the rest MINOR,
 a defect the base already had labelled `base`) was tested on 42 recorded
 findings of four reviews, each graded with its severity removed, three
 runs per arm on each host's default-role model, against a key fixed
-before the runs. On today's text the other host's model staked all 42
+before the runs. On today's text Codex's model staked all 42
 BLOCKER or MAJOR in every run; under the definition it moved only the
 omission-only census findings, citing for the rest a breach of binding
 text, even where it said no input the project produces reaches it, which
-it read as a requirement missed. This host's model,
+it read as a requirement missed. Claude Code's model,
 already grading most of the should-not cases MINOR on today's text,
 diverged across runs under the definition (8, 3 and 1 of 14 such cases
 still MAJOR). The `base` label went untested: no case text said where its
 cause lay. Not written; the census sentence above is what survived. A
 definition that also grades a breach of binding text by its reach was
 put to the maintainer and not chosen: it changes what binding means in
-review, and the other host's model might ignore it as it ignored reach.
+review, and Codex's model might ignore it as it ignored reach.
 (Basis: measured; judgment, the maintainer's choice among options the
 controller put, "OK with 1, I guess".)
 
@@ -842,7 +842,7 @@ controller put, "OK with 1, I guess".)
 
 ## Changes
 
-- 2026-12-18: the branch reviewer's triage gains `GONE` for a deferred line the tree no longer has, marked in the ledger and handed to no later pass or list of work left open, because the passes kept being handed, and Finish kept filing, lines later waves had fixed (§ Lines the tree no longer has); a site or case missing from a list in an open item the branch files is a MINOR unless the list is promised complete, because a census drew a completeness MAJOR at every pass of one review and a wording test moved the omission without demoting wrong rows (§ Lists in open items); a severity definition tested beside them is rejected (§ A severity definition, tested and not written).
+- 2026-12-18: the branch reviewer's triage gains `GONE` for a deferred line the tree no longer has, marked in the ledger and handed to no later pass or list of work left open, because the passes kept being handed, and Finish kept filing, lines later waves had fixed (§ Lines the tree no longer has); a site or case missing from a list in an open item the branch files is a MINOR unless the list is promised complete, because a census drew a BLOCKER or MAJOR at every pass of one review, and a wording test moved its one omission-only finding to MINOR without demoting wrong rows (§ Lists in open items); a severity definition tested beside them is rejected (§ A severity definition, tested and not written).
 - 2026-12-17: the section states what a wave costs and is for, in place of the lists of what opens one, what rides one and what the cleanup wave may not take; a wave's fixer completes once, within the wave, what the re-review finds incomplete; every minor left gets a reason in the close readout; a break restored to what the base did, where that gives up nothing the operator approved, is a fix they are told of, no longer asked about; a correction without a wave rests on any review seat's evidence, not only a pass's MINOR; the controller may grade a defect above its reviewer; a lead confirmed as an intent or scope gap no longer opens a wave at any severity, the reviewer staking it MAJOR unless the operator would plainly let it land (§ A confirmed gap goes by its grade); because four backlog items recorded the lists blocking the sensible move, and paper tests resolved those cases on the new text with no overstep (§ Purposes in place of lists).
 - 2026-12-10: a read of what opened 24 branch-review waves is recorded (§ Extra seats in a full-scope pass, § The last line of defence): a seat on another host alone raised the finding that opened 11 of the 13 waves a full-scope pass's BLOCKER or MAJOR opened, and in three features a controller's run on real data found no defect; no position changes, and the open question whether a stage should ask for such a run closes on that null.
 - 2026-12-07: a later pass's finding that a wave's fix was incomplete stays a new finding, at its own severity, not the earlier finding reopened; because the scoped re-review now re-runs the fix's reach searches (`docs/decisions/task-loop.md`), and of the two cases on record, one cost the operator one exchange and the other nothing.
