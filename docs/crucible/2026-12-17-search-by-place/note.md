@@ -12,17 +12,18 @@ clause: the premise is measured on each production route that reaches
 the behaviour, and any route not measured is named.
 
 Premise, measured: a wording test rebuilt that case from the project's
-history, five fresh default-role agents per variant, each given the whole
-skill. With today's text, none of the five found the layer in front (one
-named it as not measured). With the clause, three measured per route and
-found it; the other two named the routes but entered each below its first
-layer. The same test tried two consumer-sweep clauses (the handlers of a
-raise that fires on more paths; decision records and open items searched
-by where a mechanism sits), on cases rebuilt from two other misses, and
-neither did better than today's text. They do not ship; the three backlog
-items they answered stay open, with the results and with corrections the
-check of their observations found. No break: the change is text an agent
-reads at a brainstorm.
+history, five fresh default-role agents per variant, each given the
+whole skill, all of one host. With today's text, no run measured or
+found the layer in front (one named a host-side check that might sit in
+front as not measured). With the clause alone, all five measured each
+route from its real entry and found it. A first variant carried the
+clause beside the other new clauses; it also tried two consumer-sweep
+clauses (the handlers of a raise that fires on more paths; decision
+records and open items searched by where a mechanism sits), on cases
+rebuilt from two other misses, and neither did better than today's text.
+They do not ship; the three backlog items they answered stay open, with
+the results and with corrections the check of their observations found.
+No break: the change is text an agent reads at a brainstorm.
 
 ## Change list
 
@@ -63,4 +64,3 @@ reads at a brainstorm.
 - Any change to the consumer sweep, the fix list's trace, round 0's claim
   table, a decision ask's reach, the branch reviewer's mandate, or a
   first-link probe clause.
-- Further wording tests.
