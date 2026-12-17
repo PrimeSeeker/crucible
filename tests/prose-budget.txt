@@ -9,7 +9,7 @@ redteaming 12001
 requesting-code-review 3668
 subagent-driven-development 15771
 systematic-debugging 1964
-using-crucible 2526
+using-crucible 2581
 using-git-worktrees 923
 writing-plans 1304
 writing-skills 2189
