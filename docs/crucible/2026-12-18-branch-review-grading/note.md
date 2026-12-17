@@ -11,9 +11,10 @@ anything:
   reviewer already triages every such line against the code at each pass,
   but its outcomes (PROMOTE, FIX-IN-WAVE, LEAVE-PARKED; CONFIRMED,
   RECOMMENDED, LEFT) have no word for "the tree no longer has it". The
-  triage gains `GONE`, with the location that shows it. The controller
-  marks such a line in the ledger, and it then reaches no later pass and
-  no list of work left open.
+  triage gains `GONE`, with the location that shows it. At Finish, a
+  line every report of the branch review's terminal pass gives `GONE`
+  goes into no list of work left open; every pass is still handed every
+  line, since a later pass reads a tree a wave has changed.
 - A site or case missing from a list in an open item the branch files
   for later work was staked MAJOR at every pass of one review, though the
   later work re-checks every site anyway. The branch reviewer's template
@@ -59,15 +60,9 @@ No break: the change is text the branch reviewer and the controller read.
   - After the Findings splice: the census sentence, in the wording the
     test ran.
   - Then `python tools/instrument_agents.py write`.
-- `skills/requesting-code-review/SKILL.md`, ledger lines: a line one of
-  a pass's reports triages `GONE`, where no report of that pass promotes
-  it, confirms it or sends it into a wave, gets ` — gone (pass <k>)`
-  appended; a gone line goes to no later pass and into no list of work
-  left open.
-- `skills/requesting-code-review/code-reviewer.slots.md`,
-  `[LEDGER_MINORS]`: lines marked gone left out.
 - `skills/subagent-driven-development/references/finish.md`, step 2: the
-  deferred minors and leads listed are those not marked gone.
+  deferred minors and leads listed leave out those every report of the
+  terminal pass gives `GONE`.
 - `docs/decisions/branch-review.md`: the Decision's leads paragraph names
   `GONE`; § Why gains the stale lines, the census sentence and the
   severity definition tested and not written; `## Changes` lines.
