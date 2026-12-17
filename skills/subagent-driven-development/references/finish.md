@@ -8,14 +8,14 @@
    - dismissed BLOCKER/MAJOR findings and ruled premise findings, with their rulings
    - every ruling you made yourself, with its reason: disputes and plan conflicts, the plan patches they led to, contained amendments, the plan phase's included
    - every improvement you adopted, named as a lightly held change
-   - each record correction you made
+   - each correction you made without a wave, and each `unstated break` restored
    - each fresh look (`<workspace>/fresh-look-<k>.md`), with what you did with it
    - each ruling or requested change a fixer declined, as an ask
    - the lane's departures and the record-check gaps
    - each seat the branch review's terminal pass lacks, from its `Branch review pass <k>: without seat` line and with no report of its own for that pass holding `### Assessment`, which the answer may ask for
    - after loop activity that followed an earlier answer, what changed since
    - `crucible:using-crucible`'s lines on `process-notes.md`
-   - then the work left open, each item with its source: parked BLOCKER/MAJOR findings with their rulings, premise asks still unruled and `unstated break` asks still open, each with your proposal to keep or drop it, and why, only the operator's answer dropping one; then deferred minors and leads (a RECOMMENDED lead you did not adopt, with its verdict; where a cleanup wave ran, why it left each one) and the `## Questions` items not listed above (declined improvements and what earlier phases carried among them), each with your call to keep or drop it, and why, which the operator's answer may change
+   - then the work left open, each item with its source: parked BLOCKER/MAJOR findings with their rulings, premise asks still unruled and `unstated break` asks still open, each with your proposal to keep or drop it, and why, only the operator's answer dropping one; then deferred minors and leads, each with why you left it (a RECOMMENDED lead with its verdict), and the `## Questions` items not listed above (declined improvements and what earlier phases carried among them), each with your call to keep or drop it, and why, which the operator's answer may change
    - where the project's instructions name no home for open items and something is left open, an ask where it goes or whether to drop it, offering to record the answer (`skills/redteaming/references/formats.md` § Open items)
    - where this feature's landing could complete its umbrella, what `skills/brainstorming/references/umbrellas.md` § Closing review has the readout say
    - each break the spec, folded document or lane note states (`crucible:brainstorming` § Spec contract) or an operator's ruling accepted, and until when, or an `unstated break` still open

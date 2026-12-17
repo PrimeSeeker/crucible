@@ -248,18 +248,13 @@ feature leaves open, say to work in place rather than in
 worktrees, name a worktree directory, or change a review's size.
 
 **Process notes.** As it works, crucible's controller notes what is off
-in the process that someone could change (you, crucible's maintainers or
-your host's makers), and where the change would go: a rule missing or at
-odds, a tool or host not behaving as told, a defect that passed the
-checks meant to catch it, or a hunch, named as one; a step's cost alone
-is not one. A slip of its own,
-or one its reviewers and implementers report of themselves, is noted
-only as what would have caught it and others like it without relying on
-anyone's care, such as a check that runs; a call for more care is not
-one. Its reviewers and implementers also say what was off in their own
-instructions or tools. When the work ends you see every note, each in a
-line, similar ones merged; when there are none, only a feature's close
-says so. For a note crucible caused, it offers a draft issue for
+in the process where the next agent would probably not notice it and
+handle it cheaply, such as a tool that fails silently or a rule that
+blocks the sensible move, and who could change it (you, crucible's
+maintainers or your host's makers). Its reviewers and implementers also
+say what was off in their own instructions or tools. When the work ends
+you see every note, each in a line; when there are none, only a
+feature's close says so. For a note crucible caused, it offers a draft issue for
 crucible's maintainers without your project's details, and sends nothing
 without your word. The agent's own preferences, and remarks on your
 steering, appear only where your instructions invite them, and a line in

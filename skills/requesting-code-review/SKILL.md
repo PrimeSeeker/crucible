@@ -25,7 +25,7 @@ Where the spec's preamble (on the lane, the note's) carries an `Umbrella:` line,
 
 Where the operator's instructions or request ask for extra seats in the review, read [extra-seats.md](extra-seats.md) in full before the next full-scope pass and after compaction.
 
-1. **A full-scope pass** reads the whole branch. One that leaves no open or new BLOCKER or MAJOR ends the review; one that raises one opens a fix wave. A premise finding or an `unstated break` (below) is a decision ask, not an open BLOCKER or MAJOR (`skills/redteaming/references/premise-asks.md` § Premise findings): a pass leaving only those open ends the review too. The pass that ends it is **the branch review's terminal pass**, a `branch-reviewer` dispatch, never the campaign's terminal-pass instrument; earlier passes are not terminal.
+1. **A full-scope pass** reads the whole branch. One that leaves no open or new BLOCKER or MAJOR ends the review; one that raises one opens a fix wave. A premise finding, or an `unstated break` put to the operator (below), is a decision ask, not an open BLOCKER or MAJOR (`skills/redteaming/references/premise-asks.md` § Premise findings): a pass leaving only those open ends the review too. The pass that ends it is **the branch review's terminal pass**, a `branch-reviewer` dispatch, never the campaign's terminal-pass instrument; earlier passes are not terminal.
 2. **A fix wave**, one fix dispatch plus its scoped re-review, takes what a pass left open. Record FIX_BASE (`git rev-parse HEAD`) as it opens. Dispatch one fresh instrument `implementer` with the complete findings list, its card `skills/subagent-driven-development/implementer-prompt.slots.md` filled by its branch-review fix-wave rules: never per-finding fixers, and off the very-small lane never your own fixes. It answers each finding fixed or NOT CONFIRMED, and each labelled change applied or declined.
    - Findings answered fixed, and changes applied, get the scoped re-review: instrument `re-reviewer`, its card `skills/subagent-driven-development/re-review-prompt.slots.md` filled for a branch-review wave. New BLOCKER or MAJOR breakage joins the open findings; out-of-scope observations go to the ledger as deferred minors.
    - Findings answered NOT CONFIRMED go to Disputes (below). A wave that only disputes has no re-review but counts as a wave; its fix report's concerns become leads for the next full-scope pass.
@@ -35,33 +35,15 @@ Where the operator's instructions or request ask for extra seats in the review, 
 
 A review missing a verdict (a pass that leaves a lead it was handed unruled, a re-review that leaves a fix-report concern unruled) is handled as `crucible:subagent-driven-development § Rules every route shares` states.
 
-**An `unstated break`** goes to the operator as a decision ask, written open under `## Adjudication rulings`: repair opens a wave; acceptance, with until when or that it is permanent, is a ruling that closes the finding.
+**What a wave is for.** Every wave costs a fixer, a re-review and a full-scope pass. One opens for what must change before landing: a BLOCKER or MAJOR, by your grade where it is higher than the reviewer's; a lead the reviewer CONFIRMED as an intent or scope gap; a red suite at Finish (`crucible:subagent-driven-development § Finish`, step 5); a change you adopt from a fresh look; or one the operator's ruling or answer asks for within the work's scope, anything beyond it being a feature of its own. It is the same wave until each item it took is fixed and re-checked, or disputed: its fixer completes what the re-review finds incomplete. New BLOCKER or MAJOR breakage needs the next wave.
 
-**What opens a wave**, each counted against the cap:
+Whatever else is worth fixing rides a wave that is open anyway. Once the review has ended with a wave left under the cap, you may open one more, the cleanup wave, for minors, leads and improvements worth that cost to you; polish that changes nothing a reader would do or believe is not. One per branch.
 
-- a BLOCKER or MAJOR; a lead the reviewer CONFIRMED as an intent or scope gap counts as one, whatever its staked severity;
-- a red suite at Finish (`crucible:subagent-driven-development § Finish`, step 5);
-- a premise ruling that `skills/redteaming/references/premise-asks.md` sends to a branch-review wave;
-- the operator's ruling to repair an `unstated break`;
-- work the operator's close-readout answer asks for, where the spec and plan already require it or the readout listed it as a minor, improvement or lead; other work is new scope, a feature of its own;
-- a change you adopt from a fresh look, as a labelled change;
-- a drift repair, which rides the next fix wave, opening one where none is open, never before the first full-scope pass;
-- the cleanup wave (below).
+Each change you send beside the findings is labelled `Change (<kind>): <the change> — apply it, or decline it with a reason`, `<kind>` being `improvement`, `ruling` or `requested`. A declined ruling or requested change goes back to the operator. What rode no wave becomes a line under `## Deferred minors`, which the close readout lists with your reason for leaving it.
 
-Nothing else opens one: a minor, a question, a lead or a premise finding never does by itself. Premise findings, a pass's or a fix report's, go where `skills/redteaming/references/premise-asks.md` sends them.
+**An `unstated break`** restored to what the base did is a fix like any other, named in the close readout. Leaving it broken, or changing the behaviour some third way, is a decision ask, written open under `## Adjudication rulings`.
 
-**What rides the open wave**, joining its fix dispatch's findings list:
-
-- trivial minors and the reviewer's FIX-IN-WAVE items;
-- labelled changes (an improvement you adopt, an operator's ruling, requested work), each as `Change (<kind>): <the change> — apply it, or decline it with a reason`, `<kind>` being `improvement`, `ruling` or `requested`. A declined ruling or requested change goes back to the operator in the next close readout; a declined improvement is work left open.
-
-Every minor that rode no wave becomes a line under `## Deferred minors`, listed for the operator in the close readout: no ruling per minor, never chased by you.
-
-An improvement you adopt, from a question or a RECOMMENDED lead, is a lightly held change you name in the close readout; it rides the next fix wave and opens none but the cleanup wave. Where no wave takes it, it goes to the operator in the close readout, as does a RECOMMENDED lead you don't adopt, its verdict added to its ledger line.
-
-**The cleanup wave.** Once the review has ended with no BLOCKER or MAJOR open and a wave remains under the cap, you may, before returning to Finish, open one cleanup wave of the minors, and the leads the reviewer ruled CONFIRMED or RECOMMENDED, that you judge worth fixing; improvements alone may make one. It takes no minor, lead or improvement, a trivial or FIX-IN-WAVE one included, whose fix only rewords or reformats one of the project's own working documents (decision records, backlog items, specs, plans, comments) and leaves what it states unchanged. It runs as any wave: its scoped re-review, then a full-scope pass. One per branch: minors it or a later pass raises open no other wave; a BLOCKER or MAJOR opens a normal one.
-
-**Record corrections.** Once the review has ended and no wave is to follow, you may yourself correct a statement that a pass's MINOR found false or misattributed in a document that instructs no agent: a committed decision record or documentation that binds no work, or an open item in the project's home that no feature in flight has taken as its incoming document. A document that an instruction file or skill points agents to as rules instructs them; a feature folder's files bind their feature. Commit the correction the finding states, adding nothing it does not, with no wave or further pass, once the tests and checks that read that document, if any, pass on it (one that cannot be made to pass stays a deferred minor), and add `— corrected (<commit>)` to its `## Deferred minors` line, which is then no longer work left open.
+**Corrections without a wave.** Once the review has ended and no wave is to follow, a false statement that a review seat's evidence exposes, in a document that instructs no agent, is yours to correct: that statement and nothing more, with the checks that read the document passing, named in the close readout. Nobody reviews this edit, which is why it stays that small.
 
 **Disputes** follow `crucible:subagent-driven-development § Disputes and adjudication`. Raise a finding you judge wrong before the next wave opens or with a wave's disputes. Never drop a BLOCKER or MAJOR, nor park one on your own ruling; each dismissed one reaches the operator with its ruling in the close readout.
 
@@ -78,4 +60,4 @@ When the review ends, return to `crucible:subagent-driven-development § Finish`
 For a branch with no SDD run: no ledger, no workspace, no wave loop, no cap.
 
 1. Dispatch the branch reviewer as above, its card filled by its standalone-mode rules. It returns its report as its final message, the record of everything it raises, questions included.
-2. Handle the findings yourself, under `crucible:receiving-review`. Fix the BLOCKER and MAJOR findings you confirm, and after substantial fixes run this mode again. A premise finding or an `unstated break` goes to the operator as a decision ask, never to a fix on your own. The operator decides what remains open.
+2. Handle the findings yourself, under `crucible:receiving-review`. Fix the BLOCKER and MAJOR findings you confirm, and after substantial fixes run this mode again. A premise finding, or an `unstated break` you would not restore to what the base did, goes to the operator as a decision ask, never to a fix on your own. The operator decides what remains open.

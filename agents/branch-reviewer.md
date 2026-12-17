@@ -235,7 +235,7 @@ One line each. Per lead: CONFIRMED (naming the issue it became, and `intent gap`
 
 ### Assessment
 
-**Ready to merge?** [Yes | No | With fixes], on the findings other than premise findings and `unstated break` findings, which are the operator's to rule on.
+**Ready to merge?** [Yes | No | With fixes], on the findings other than premise findings and `unstated break` findings, which are settled apart.
 
 **Reasoning:** [1-2 sentence technical assessment]
 

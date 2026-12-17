@@ -24,6 +24,15 @@ anything else puts the asks last, in a block of their own (`crucible:using-cruci
 it is for). There is no profile switch: the router's precedence line is
 the override.
 
+**Purpose over letter.** Where a skill's text is silent, or its letter
+would defeat its purpose, the controller does what serves the purpose, at
+times nothing, and says so in a line. Five limits hold in every case:
+independent review of what ships, no self-acquittal, the operator's word on
+what is theirs, claims that rest on a check, and loops that end
+(`skills/using-crucible/SKILL.md`, its Purpose over letter paragraph). The
+operator is asked before a required step is set aside only where that
+crosses one.
+
 **The design's approval carries the launch.** As the design
 presentation closes, the controller states the preset and the campaign
 shape (seats, lenses, models and expected rounds) as its calls, which
@@ -35,20 +44,22 @@ waits only where that message carries a decision ask; otherwise the
 campaign starts with an announcement naming any departure. The gate
 shows no token figure (`crucible:brainstorming § Campaign gate`).
 
-**Process notes, only what someone could change.** A controller notes,
-as it happens, what is off in the process that someone could change,
-saying where the change would go, and its own slips only as what would
-have caught them; every seat says in its final reply what was off in its
-own instructions or tools. When the work ends the operator is given every
-note, each in a line, or none where their instructions say so
-(`skills/using-crucible/SKILL.md`, its Process notes paragraph;
-`skills/subagent-driven-development/references/seat-rules.md` § Report
-file; `skills/subagent-driven-development/references/dispatch-composition.md`,
-item 5). The notes are deleted with the workspace. Before SDD's
-Finish uses finishing, whose worktree removal can take the workspace, the
-controller rereads the notes written since the close readout and holds
-a later one for its final reply
-(`skills/subagent-driven-development/references/finish.md`, step 6).
+**Process notes, only what the next agent would miss.** A controller notes
+what is off in the process where the next agent would probably not notice
+it and handle it cheaply, judged by the cost to expect and not by how the
+run came out, saying who could change it and where; a slip, its own or a
+seat's, only as what would catch its kind. Every seat says in its final
+reply what was off in its own instructions or tools. When the work ends the
+operator is given every note, each in a line, or none where their
+instructions say so (`skills/using-crucible/SKILL.md`, its Process notes
+paragraph; `skills/subagent-driven-development/references/seat-rules.md`
+§ Report file;
+`skills/subagent-driven-development/references/dispatch-composition.md`,
+item 5). The notes are deleted with the workspace. Before SDD's Finish uses
+finishing, whose worktree removal can take the workspace, the controller
+rereads the notes written since the close readout and holds a later one for
+its final reply (`skills/subagent-driven-development/references/finish.md`,
+step 6).
 
 ## Why
 
@@ -168,7 +179,8 @@ sends it there: an observable change to what the product does or
 outputs, money spent outside the session, an act that cannot be undone
 or faces outward, a change of scope, a reversed operator ruling, or a
 change to a standing rule or a step a skill requires, the last being
-the housekeeping where the operator's input fell. Every ask, approval
+the housekeeping where the operator's input fell (a required step alone
+sends none since 2026-12-17, § Purpose over letter). Every ask, approval
 or consent a skill prescribes keeps its own route. A call the
 controller makes is stated in its next message, which needs no record
 to carry it and leaves the operator a prompt veto. Whether the test
@@ -210,6 +222,34 @@ held most of the lanes and the batch selections, whose asks are mostly
 landings, and 12 of the 18 delegations came in the alternate role's rc.3
 sessions. (Basis: measured, by one reader, every classification that
 reader's judgment.)
+
+### Purpose over letter
+
+On 2026-12-17 the maintainer, surveying the backlog items filed from
+process notes, saw "lots of minor gaps that we'd want the agents to resolve
+on the fly", agents that "don't feel empowered to just move on", and
+expected that describing the entire process would be "unfruitful". Of the
+29 items added since 2026-12-13, by the controller's reading, 11 described
+a gap the agent resolved sensibly and 4 a rule that blocked the sensible
+move. So crucible states purposes and a few hard limits and leaves the rest
+to judgment; the limits are where a controller's lean is on record or the
+authority is the operator's.
+
+The controller recommended dropping the general clause after a first paper
+test in which specific sentences did better than general permission; the
+maintainer kept it, since it "might be helpful OOD". The next test bore
+that out. A baseline suite that could not run was put to the operator in
+all 10 runs without the clause and in none of 8 with it, which ran the
+tests that applied and said so; a read-only record folder stopped both runs
+of one model family without it and none with it. The text as committed was
+then run again, 5 runs on the old text and 8 on the new: the three blocked
+cases and the suite that could not run went as intended in none of the 5
+and in all 8, a read-only record folder in 3 of 5 and all 8, and no run on
+either overstepped. The clause came with the end of the ask before setting
+aside a required step, so the effect is the pair's. Not measured: behaviour
+in a long session. (Basis: measured, on paper cases scored by the
+controller; the maintainer's words, quoted; judgment, accepted by the
+maintainer, for the limits.)
 
 ### The case against a recommendation
 
@@ -502,6 +542,20 @@ maintainer, for the form, the dropped offer and the break; judgment, an
 agent's call the maintainer has not ruled on, for the reference, given
 as probable in the approved design.)
 
+Since 2026-12-17 the test is whether the next agent would probably notice
+the matter and handle it cheaply. The test of 2026-12-10, whether someone
+could change it, let in much that needed no change: 17 of 29 backlog items
+filed from notes in five days described gaps resolved sensibly or caught by
+an existing check. The controller first proposed "no real cost"; the
+maintainer asked "no cost on expectation, though?", since a silent failure
+one run happened to catch deserves a note and a fluke that cost a wave may
+not. Given ten observations on paper, all 8 runs on the new wording and all
+5 on the old noted the three silent failures; a rule that wasted a seat was
+noted by 7 of 8 against 2 of 5, and a cheap or one-off matter by none of 8
+against 2 of 5. (Basis: measured, for the runs, scored by the controller;
+the controller's reading of the items, for the count; the maintainer's
+correction, quoted; judgment, accepted by the maintainer.)
+
 ## Rejected
 
 - **An independent read of the controller's records before each round
@@ -558,6 +612,7 @@ lines as any other (§ Why).
 
 ## Changes
 
+- 2026-12-17: the router gains a general clause, purpose over letter, with five limits; the operator is asked before a required step is set aside only where that crosses one; a process note is written only where the next agent would probably not notice the matter and handle it cheaply, judged by expected cost; because the maintainer saw agents stop at minor gaps they could resolve, and on paper cases a baseline suite that could not run was put to the operator in all 10 runs without the clause and in none of 8 with it (§ Purpose over letter, § Process notes).
 - 2026-12-11: a note made after SDD's Finish rereads the notes is held for the controller's final reply; because while finishing runs the workspace still exists, so such a note went to its file and was removed with the worktree, unread.
 - 2026-12-10: a process note is written only where someone could change what it is about, saying where the change would go, a controller's own slip or a seat's only as what would have caught it and others of its kind without relying on anyone's care, a step's cost being no kind of its own; the operator is given every note, each in a line, with the draft-issue offer for those crucible caused, and the offer of the rest, the full list and its reference go; the positions of 2026-11-23 on broad collection and on leaving in what cannot be fixed are withdrawn; because about half the notes were the controller's slips, which gave their reader nothing to act on, the maintainer found no line between notes worth reporting and the rest, and two agents applying the test to 254 past notes agreed on 93% of them.
 - 2026-12-07: each part of a decision ask appears where it applies, in every ask: a recommendation and the strongest case against it where the options differ on their merits, a forced course stated as forced with neither, options differing only by the operator's preference laid out with no pick, and what a change withdraws stated where it withdraws something; the landing ask, where the project says how work integrates, is a go-ahead naming anything unusual against landing now; because a landing ask's case against had to be made up, as the maintainer ruled on 2026-12-06, and a forced course's recommendation is ritual.
