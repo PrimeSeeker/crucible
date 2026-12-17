@@ -18,7 +18,7 @@
 
 **Rulings in execution.** A premise ruling the operator gives during the task loop lands as a plan change at the next task boundary; one given at the branch review or its close readout opens a branch-review wave, counted against the cap, and SDD's Finish restarts after it. Work the operator's close-readout answer asks for opens a wave the same way or is a feature of its own, as What a wave is for decides (`skills/redteaming/references/premise-asks.md` § Premise findings; `crucible:subagent-driven-development § Plan changes mid-execution`; `crucible:requesting-code-review § The branch-review loop`, What a wave is for).
 
-**Minors.** A minor rides a wave something else opened, and never opens one by itself, the cleanup wave aside. One that rode none becomes a ledger line the close readout lists with the controller's reason for leaving it. A line every report of the terminal pass rules or triages GONE, the tree no longer having what it describes, goes into no list of work left open (`skills/requesting-code-review/code-reviewer.md` § Execution Trail; § Why, Lines the tree no longer has). A site or case missing from a list in an open item the branch files for later work is a MINOR, unless the spec, plan or lane note promises the list complete; what the item states is reviewed as any text (`skills/requesting-code-review/code-reviewer.md` § Findings; § Why, Lists in open items). Once the review has ended and no wave is to follow, the controller may itself correct a false statement a review seat's evidence exposes in a document that neither instructs an agent nor belongs to a feature: that statement alone, unreviewed, with the checks that read the document passing, named in the close readout (`skills/requesting-code-review/SKILL.md` § The branch-review loop; `skills/subagent-driven-development/references/finish.md`).
+**Minors.** A minor rides a wave something else opened, and never opens one by itself, the cleanup wave aside. One that rode none becomes a ledger line the close readout lists with the controller's reason for leaving it. A line every report of the terminal pass rules or triages GONE, the tree no longer having what it describes, goes into no list of work left open (`skills/requesting-code-review/code-reviewer.md` § Execution Trail; `skills/subagent-driven-development/references/finish.md`, step 2; § Why, Lines the tree no longer has). A site or case missing from a list in an open item the branch files for later work is a MINOR, unless binding text promises the list complete; what the item states is reviewed as any text (`skills/requesting-code-review/code-reviewer.md` § Findings; § Why, Lists in open items). Once the review has ended and no wave is to follow, the controller may itself correct a false statement a review seat's evidence exposes in a document that neither instructs an agent nor belongs to a feature: that statement alone, unreviewed, with the checks that read the document passing, named in the close readout (`skills/requesting-code-review/SKILL.md` § The branch-review loop; `skills/subagent-driven-development/references/finish.md`).
 
 **The cleanup wave.** Once the review has ended with a wave left under the cap, the controller may open one more per branch, for the minors, leads and improvements it judges worth a fixer, a re-review and a full-scope pass; polish that changes nothing a reader would do or believe is not. It runs as any wave, counted against the cap (`crucible:requesting-code-review § The branch-review loop`).
 
@@ -754,7 +754,7 @@ branch had fixed, though the last pass's seat on another host had
 triaged those lines against the tree. The triage now has `GONE`, with
 the location that shows it, and Finish leaves out of the work left open
 a line every report of the terminal pass gives `GONE`: that pass read
-the tree that lands, and requiring every report keeps one report from
+the branch as the review loop left it, and requiring every report keeps one report from
 lowering another's verdict, as for findings, since a line left standing
 costs a stale entry and a line wrongly dropped could lose a defect.
 Every pass is still handed every line. A ledger mark that withheld a
@@ -776,16 +776,17 @@ a BLOCKER or MAJOR against the census, and the review ran five waves,
 two past the cap. The later work the item hands on re-checks every site
 anyway. A wording test of 2026-12-18 graded that review's nine findings
 on the whole rendered template, three runs on each host's default-role
-model: on today's text Codex's model staked the one
+model: on the template before this change, Codex's model staked the one
 omission-only finding MAJOR in 3 of 3 runs; with the sentence, all six
 runs graded it MINOR, and all six kept MAJOR on the two findings naming a
 wrong row or a wrong stated answer. A first wording, which did not say
 that a stated row is reviewed as any text, demoted the wrong-row finding
 in 4 of 6 runs. Most of that review's census MAJORs were wrong
 statements, which the sentence leaves as they were, so it would have
-moved one finding of the run. The shipped sentence adds the plan to
-the tested wording's spec and lane note, on a review finding; the
-census case had no plan. (Basis: measured;
+moved one finding of the run. The shipped sentence lets any binding text promise
+the list complete, where the tested wording named the spec and the lane
+note, on review findings that a plan or an umbrella binds too; the
+census case had neither. (Basis: measured;
 judgment, the controller's proposal, accepted by the maintainer, for the
 sentence.)
 
@@ -800,12 +801,12 @@ defect on input the project meets, a requirement missed; the rest MINOR,
 a defect the base already had labelled `base`) was tested on 42 recorded
 findings of four reviews, each graded with its severity removed, three
 runs per arm on each host's default-role model, against a key fixed
-before the runs. On today's text Codex's model staked all 42
+before the runs. On the template before this change, Codex's model staked all 42
 BLOCKER or MAJOR in every run; under the definition it moved only the
 omission-only census findings, citing for the rest a breach of binding
 text, even where it said no input the project produces reaches it, which
 it read as a requirement missed. Claude Code's model,
-already grading most of the should-not cases MINOR on today's text,
+already grading most of the should-not cases MINOR on the template before this change,
 diverged across runs under the definition (8, 3 and 1 of 14 such cases
 still MAJOR). The `base` label went untested: no case text said where its
 cause lay. Not written; the census sentence above is what survived. A
@@ -826,7 +827,7 @@ controller put, "OK with 1, I guess".)
   Lines the tree no longer has).
 - **A check of every deferred line against the tree at Finish**, or each
   wave's fix report listing the lines it made moot: the first is a
-  dispatch of its own and leaves the passes' leads stale meanwhile, the
+  dispatch of its own, the
   second a growing read for every fixer, where the passes already triage
   each line (§ Why, Lines the tree no longer has).
 - **A single fix wave** for the branch, upstream's rule: fixes unmask

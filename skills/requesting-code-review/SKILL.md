@@ -39,7 +39,7 @@ A review missing a verdict (a pass that leaves a lead it was handed unruled, a r
 
 Whatever else is worth fixing rides a wave that is open anyway. Once the review has ended with a wave left under the cap, you may open one more, the cleanup wave, for minors, leads and improvements worth that cost to you; polish that changes nothing a reader would do or believe is not. One per branch.
 
-Each change you send beside the findings is labelled `Change (<kind>): <the change> — apply it, or decline it with a reason`, `<kind>` being `improvement`, `ruling` or `requested`. A declined ruling or requested change goes back to the operator. What rode no wave becomes a line under `## Deferred minors`, which the close readout lists with your reason for leaving it.
+Each change you send beside the findings is labelled `Change (<kind>): <the change> — apply it, or decline it with a reason`, `<kind>` being `improvement`, `ruling` or `requested`. A declined ruling or requested change goes back to the operator. What rode no wave becomes a line under `## Deferred minors`, which the close readout lists, GONE lines aside, with your reason for leaving it.
 
 **An `unstated break`** you can restore to what the base did without giving up anything the operator approved is a fix like any other, named in the close readout. Any other outcome, leaving it broken included, is a decision ask, written open under `## Adjudication rulings`.
 

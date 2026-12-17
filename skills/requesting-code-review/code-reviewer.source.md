@@ -117,7 +117,7 @@ Production readiness:
 
 [[include Findings]]
 
-In an open item the branch files for later work, a site or case its list leaves out is a MINOR, a lead for that work, unless the spec, plan or lane note promises the list complete; what the item does state, each row of its list included, is reviewed as any other text.
+In an open item the branch files for later work, a site or case its list leaves out is a MINOR, a lead for that work, unless binding text promises the list complete; what the item does state, each row of its list included, is reviewed as any other text.
 
 Not everything is a BLOCKER. Where the plan itself, not the implementation, is at fault, say so.
 
