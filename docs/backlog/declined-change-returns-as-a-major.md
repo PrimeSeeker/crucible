@@ -5,8 +5,9 @@
 - A labelled change a fix wave's implementer declines goes to the close
   readout: a declined ruling or requested change back to the operator, a
   declined improvement as work left open
-  (`skills/requesting-code-review/SKILL.md` § The branch-review loop,
-  "What rides the open wave"). The skill says nothing of a later
+  (`skills/requesting-code-review/SKILL.md` § The branch-review loop;
+  `skills/subagent-driven-development/references/finish.md`, step 2). The
+  skill says nothing of a later
   full-scope pass raising that same change as a finding of its own.
 - On one code project's branch review (2026-12-16), the controller
   adopted an improvement a pass's MINOR proposed; wave 2's implementer

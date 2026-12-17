@@ -43,4 +43,4 @@ minors and no wrong work):
   umbrella's statements of fact, as the branch review allows for a
   decision record that instructs no agent
   (`skills/requesting-code-review/SKILL.md` § The branch-review loop,
-  Record corrections).
+  Corrections without a wave).
