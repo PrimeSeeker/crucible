@@ -19,7 +19,7 @@ anything:
   for later work was staked MAJOR at every pass of one review, though the
   later work re-checks every site anyway. The branch reviewer's template
   gains one sentence: a site or case such a list leaves out is a MINOR,
-  a lead for that work, unless the spec or lane note promises the list
+  a lead for that work, unless binding text promises the list
   complete; what the item does state, each row included, is reviewed as
   any other text.
 
