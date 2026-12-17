@@ -134,8 +134,8 @@ Codex's own default; the host map names models only for the seats a
 session starts, in its Model roles entry
 (`skills/using-crucible/references/codex.md`;
 `docs/decisions/model-roles-and-effort.md`). The design gate held only on
-`gpt-6.1-sol`, which Codex describes as previous generation and the host
-map no longer names.
+`gpt-6.1-sol`, which Codex describes as previous generation and no role in
+the host map names.
 
 Two checks failed earlier, on codex-cli 0.162.1:
 

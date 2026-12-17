@@ -15,7 +15,7 @@
   it reads the same templates, and takes its model from the Codex host
   map.
 - The design gate held only on `gpt-6.1-sol`, which Codex labels previous
-  generation and the host map's Model roles entry no longer names.
+  generation and no role in the host map names.
 - Two items wait on a Codex-hosted run, which nothing now schedules:
   `docs/backlog/codex-template-path-live-run.md` and
   `docs/backlog/codex-wait-cadence.md`.

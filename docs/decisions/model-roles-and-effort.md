@@ -79,8 +79,9 @@ A change to the roles, the seats' assignments or the alternate role's
 triggers edits this record. At a model release that keeps them, each role
 moves by default to the newest qualifying model of its line, an edit to
 the host map alone (`docs/dual-runtime.md` § Model floor and effort
-policy); a move that departs from that default, on a reason the
-maintainer finds, adds a `## Changes` line here with its basis.
+policy). A departure from that default, a model kept or another chosen on
+a reason the maintainer finds, adds a `## Changes` line here with its
+basis, and no paragraph.
 
 ## Why
 
@@ -176,8 +177,9 @@ bumping by default unless I find reasons not to". A default move records
 nothing beyond the host map; a departure takes a `## Changes` line with
 its basis and no paragraph, chosen over a paragraph for every move and
 over no record at all, so the reason for keeping a model stays findable
-without a paragraph per release. (Basis: the maintainer's ruling, on the
-controller's proposal.)
+without a paragraph per release. (Basis: the maintainer's preference, for
+the default move; judgment, accepted by the maintainer, for a Changes line
+over a paragraph.)
 
 ### The seats
 
@@ -504,7 +506,7 @@ operator's config key.
 
 ## Changes
 
-- 2026-12-17: at a model release each role moves by default to the newest qualifying model of its line, an edit to the host map alone, and a move that departs from that default adds a `## Changes` line with its basis, no paragraph; because the maintainer ruled the default, and the two moves before it had each taken a paragraph against `docs/dual-runtime.md` (§ Strong models, named by role).
+- 2026-12-17: at a model release each role moves by default to the newest qualifying model of its line, an edit to the host map alone, and a departure from that default, a model kept included, adds a `## Changes` line with its basis, no paragraph; because the maintainer ruled the default, and the two moves before it had each taken a paragraph against `docs/dual-runtime.md` (§ Strong models, named by role).
 - 2026-12-12: Codex's alternate role moves to `gpt-6.3-astra`, at the maintainer's request; because Codex's list now puts that model first and labels `gpt-6.2-astra` previous generation, which the floor excludes.
 - 2026-12-10: Codex's default and alternate roles move to `gpt-6.2-sol` and `gpt-6.2-astra`, which ends the floor's exception, on the maintainer's rulings; because in one code project's campaigns the 6.2 seat raised several times the 6.1 seat's findings, blind judges found the changes its lone findings led to no more overbuilt than the Claude seats', and the gate check of 2026-11-27 measured a session's own model, which no role sets.
 - 2026-12-02: the very-small lane's re-reviewer runs on the default role, its reasons recorded in `docs/decisions/routes.md`; because on the lane it checks the controller's own fix.
