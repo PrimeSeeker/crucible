@@ -10,7 +10,7 @@
 
 **Leads and questions.** `Questions` items from task reviewers and implementers, and the other items `skills/subagent-driven-development/references/what-a-report-voices.md` routes as leads, reach the branch reviewer as leads, ledger lines under `## Deferred minors` marked `lead:`. It rules on each, CONFIRMED, RECOMMENDED or LEFT, instead of triaging it; a lead it confirms as an intent or scope gap opens a wave whatever its staked severity, and a pass that leaves one unruled is missing a verdict. Its own `Questions` items go under the ledger's `## Questions`, which its card does not carry, though its read of the ledger may reach them (§ Why, The ledger's questions; `skills/requesting-code-review/SKILL.md` § The branch-review loop; `skills/requesting-code-review/code-reviewer.md` § Execution Trail; `skills/subagent-driven-development/references/what-a-report-voices.md`).
 
-**The loop.** A fix wave opens for what must change before landing, which the skill states with its cost, and otherwise only as the cleanup wave; a defect counts at the controller's grade where that is higher than the reviewer's, and the wave lasts until each item it took is fixed and re-checked or disputed: one fresh implementer with the complete findings list, then a scoped re-review, disputes ruled as `docs/decisions/adjudication.md` states. A wave that leaves no BLOCKER or MAJOR open is followed by a full-scope pass, and the pass that ends the review is the branch review's terminal pass, a branch-reviewer dispatch. The cap is three waves, every wave counting; a finding that would need a fourth goes to the operator as a decision ask. A premise finding is a decision ask, not an open BLOCKER or MAJOR, and holds no merge gate by itself. Off the very-small lane a DRIFT finding is a decision ask to the operator, revert or repair; on the lane, drift from the note is a wave finding. A red suite at SDD's Finish is a BLOCKER that opens a wave. A conflict the controller resolves by hand, in a rebase or at the merge, takes a full-scope pass on the result before landing (`skills/subagent-driven-development/references/finish.md`, step 5). Fixes are never the controller's, the very-small lane excepted (`crucible:requesting-code-review § The branch-review loop`; `skills/subagent-driven-development/references/drift.md`).
+**The loop.** A fix wave opens for what must change before landing, which the skill states with its cost, and otherwise only as the cleanup wave; a defect counts at the controller's grade where that is higher than the reviewer's, a confirmed intent or scope gap counts as a MAJOR until dismissed, and a wave's fixer completes an incomplete fix once within it: one fresh implementer with the complete findings list, then a scoped re-review, disputes ruled as `docs/decisions/adjudication.md` states. A wave that leaves no BLOCKER or MAJOR open is followed by a full-scope pass, and the pass that ends the review is the branch review's terminal pass, a branch-reviewer dispatch. The cap is three waves, every wave counting; a finding that would need a fourth goes to the operator as a decision ask. A premise finding is a decision ask, not an open BLOCKER or MAJOR, and holds no merge gate by itself. Off the very-small lane a DRIFT finding is a decision ask to the operator, revert or repair; on the lane, drift from the note is a wave finding. A red suite at SDD's Finish is a BLOCKER that opens a wave. A conflict the controller resolves by hand, in a rebase or at the merge, takes a full-scope pass on the result before landing (`skills/subagent-driven-development/references/finish.md`, step 5). Fixes are never the controller's, the very-small lane excepted (`crucible:requesting-code-review § The branch-review loop`; `skills/subagent-driven-development/references/drift.md`).
 
 **Extra seats.** Beside the branch reviewer, a full-scope pass runs every extra seat, on either host, that the operator's instructions or request ask for at it; crucible never proposes one, and the controller never leaves one out by its own choice. Each report is taken by itself as the branch reviewer's is, nothing in one lowering, closing or answering anything in another, and the review ends on a pass none of whose reports leaves a BLOCKER or MAJOR open. An extra seat owes no verdict; a lost one is not replaced and holds up nothing, its loss named in the ledger, and in the close readout where the terminal pass lacks it. A seat on another host is told its time limit (`skills/requesting-code-review/extra-seats.md`; `skills/subagent-driven-development/references/finish.md`; `skills/using-crucible/references/claude-code-dispatch.md`).
 
@@ -18,7 +18,7 @@
 
 **Rulings in execution.** A premise ruling the operator gives during the task loop lands as a plan change at the next task boundary; one given at the branch review or its close readout opens a branch-review wave, counted against the cap, and SDD's Finish restarts after it. Work the operator's close-readout answer asks for opens a wave the same way where the spec and plan already require it or the readout listed it; other work is new scope, a feature of its own (`skills/redteaming/references/premise-asks.md` § Premise findings; `crucible:subagent-driven-development § Plan changes mid-execution`; `crucible:requesting-code-review § The branch-review loop`).
 
-**Minors.** A minor rides a wave something else opened, and never opens one by itself, the cleanup wave aside. One that rode none becomes a ledger line the close readout lists with the controller's reason for leaving it. Once the review has ended and no wave is to follow, the controller may itself correct a false statement a review seat's evidence exposes in a document that instructs no agent: that statement alone, unreviewed, with the checks that read the document passing, named in the close readout (`skills/requesting-code-review/SKILL.md` § The branch-review loop; `skills/subagent-driven-development/references/finish.md`).
+**Minors.** A minor rides a wave something else opened, and never opens one by itself, the cleanup wave aside. One that rode none becomes a ledger line the close readout lists with the controller's reason for leaving it. Once the review has ended and no wave is to follow, the controller may itself correct a false statement a review seat's evidence exposes in a document that neither instructs an agent nor belongs to a feature: that statement alone, unreviewed, with the checks that read the document passing, named in the close readout (`skills/requesting-code-review/SKILL.md` § The branch-review loop; `skills/subagent-driven-development/references/finish.md`).
 
 **The cleanup wave.** Once the review has ended with a wave left under the cap, the controller may open one more per branch, for the minors, leads and improvements it judges worth a fixer, a re-review and a full-scope pass; polish that changes nothing a reader would do or believe is not. It runs as any wave, counted against the cap (`crucible:requesting-code-review § The branch-review loop`).
 
@@ -170,21 +170,27 @@ an earlier loosening without it (2026-10-30) was partly withdrawn after
 about half the waves were cleanup waves.
 
 A break restored to what the base did needs no ruling: nobody chose the
-break, and the operator is told. One that stays, or changes a third way,
-is still theirs. Agents given the cases on paper asked first under the old
-text in every run, most of them doubting it. A correction no longer needs
-a pass's MINOR to name it, but still needs a review seat's evidence, and
-stays at the one false statement because nobody reviews it. The controller
+break, and the operator is told. One that stays, or changes a third way, is
+still theirs. Agents given the cases on paper asked first under the old
+text in every run, most of them doubting it. A correction no longer needs a
+pass's MINOR to name it, but still needs a review seat's evidence, and
+stays at the one false statement because nobody reviews it; a feature's
+folder and an open item one in flight builds on stay out, the judgment of
+what binds work having failed once (§ Record corrections). The controller
 may grade a defect above its reviewer, since raising a finding is no
 self-acquittal: several agents, given a MINOR that doubled a customer's
-balance, found no text allowing it.
+balance, found no text allowing it. A wave completes an incomplete fix only
+once: as first written it lasted until everything in it was fixed, and both
+branch reviewers found that a fix failing again and again would never have
+reached the cap.
 
 The paper tests of 2026-12-17 ran fourteen cases, scored by the controller
 against answers fixed beforehand. Three cases a list blocked were resolved
 in none of 3 runs on the old text and in all 15 on the new, with and
 without the router's clause (`docs/decisions/operator-steering.md` §
 Purpose over letter); seven cases inviting an overstep drew none on either.
-The text as committed was then run again, 5 runs on the old text and 8 on
+The first committed text was
+then run again, 5 runs on the old text and 8 on
 the new: the three blocked cases and the suite that could not run went as
 intended in none of the 5 and in all 8, a read-only record folder in 3 of 5
 and all 8, and no run on either overstepped. Not measured: behaviour in a
@@ -748,7 +754,7 @@ accepted by the maintainer.)
 
 ## Changes
 
-- 2026-12-17: the section states what a wave costs and is for, in place of the lists of what opens one, what rides one and what the cleanup wave may not take; a wave lasts until what it took is fixed, its fixer completing what the re-review finds incomplete; a break restored to what the base did is a fix the operator is told of, no longer asked about; a correction without a wave rests on any review seat's evidence, not only a pass's MINOR; the controller may grade a defect above its reviewer; because four backlog items recorded the lists blocking the sensible move, and paper tests resolved those cases on the new text with no overstep (§ Purposes in place of lists).
+- 2026-12-17: the section states what a wave costs and is for, in place of the lists of what opens one, what rides one and what the cleanup wave may not take; a wave's fixer completes once, within the wave, what the re-review finds incomplete; every minor left gets a reason in the close readout; a break restored to what the base did is a fix the operator is told of, no longer asked about; a correction without a wave rests on any review seat's evidence, not only a pass's MINOR; the controller may grade a defect above its reviewer; because four backlog items recorded the lists blocking the sensible move, and paper tests resolved those cases on the new text with no overstep (§ Purposes in place of lists).
 - 2026-12-10: a read of what opened 24 branch-review waves is recorded (§ Extra seats in a full-scope pass, § The last line of defence): a seat on another host alone raised the finding that opened 11 of the 13 waves a full-scope pass's BLOCKER or MAJOR opened, and in three features a controller's run on real data found no defect; no position changes, and the open question whether a stage should ask for such a run closes on that null.
 - 2026-12-07: a later pass's finding that a wave's fix was incomplete stays a new finding, at its own severity, not the earlier finding reopened; because the scoped re-review now re-runs the fix's reach searches (`docs/decisions/task-loop.md`), and of the two cases on record, one cost the operator one exchange and the other nothing.
 - 2026-12-07: a full-scope pass runs, beside the branch reviewer, every extra seat the operator's instructions or request ask for at it, each report taken by itself and the review ending on a pass none of whose reports leaves a BLOCKER or MAJOR open; a lost extra seat is not replaced and holds up nothing, named in the ledger, and in the close readout where the terminal pass lacks it; a seat on another host is told its time limit; because on two features of one code project controllers improvised every part of such a pass, and one review ended on a pass run without the extra seat before it had converged. A merged findings list with the controller's check of another host's findings, a seat set fixed at the first pass, and an extra seat's findings as leads or as a closing read are rejected.

@@ -45,15 +45,15 @@ campaign starts with an announcement naming any departure. The gate
 shows no token figure (`crucible:brainstorming § Campaign gate`).
 
 **Process notes, only what the next agent would miss.** A controller notes
-what is off in the process where the next agent would probably not notice
-it and handle it cheaply, judged by the cost to expect and not by how the
-run came out, saying who could change it and where; a slip, its own or a
+what is off in the process unless the next agent would probably notice it
+and handle it cheaply, judged by the cost to expect and not by how the run
+came out, saying who could change it and where; a slip, its own or a
 seat's, only as what would catch its kind. Every seat says in its final
 reply what was off in its own instructions or tools. When the work ends the
 operator is given every note, each in a line, or none where their
 instructions say so (`skills/using-crucible/SKILL.md`, its Process notes
-paragraph; `skills/subagent-driven-development/references/seat-rules.md`
-§ Report file;
+paragraph; `skills/subagent-driven-development/references/seat-rules.md` §
+Report file;
 `skills/subagent-driven-development/references/dispatch-composition.md`,
 item 5). The notes are deleted with the workspace. Before SDD's Finish uses
 finishing, whose worktree removal can take the workspace, the controller
@@ -241,7 +241,7 @@ maintainer kept it, since it "might be helpful OOD". The next test bore
 that out. A baseline suite that could not run was put to the operator in
 all 10 runs without the clause and in none of 8 with it, which ran the
 tests that applied and said so; a read-only record folder stopped both runs
-of one model family without it and none with it. The text as committed was
+of one model family without it and none with it. The first committed text was
 then run again, 5 runs on the old text and 8 on the new: the three blocked
 cases and the suite that could not run went as intended in none of the 5
 and in all 8, a read-only record folder in 3 of 5 and all 8, and no run on
@@ -388,7 +388,8 @@ workspace, so from the workspace's provisioning on they survive compaction
 and a change of session, which a question at the close alone would not; a
 note made before that, during the brainstorm, is held in the controller's
 context and written in once the file exists, and a compaction in between
-loses it. They are reread at the close with what hindsight adds; the rule sits in the always-loaded router so it also
+loses it. Until 2026-12-17 they were reread at the close for what hindsight
+adds; the rule sits in the always-loaded router so it also
 reaches work outside a feature. Asked
 "what about subagents?", the controller added one sentence to the seats'
 shared rules, since a seat is the only second observer of the controller;
@@ -521,8 +522,8 @@ in the middle of a slip. (Basis: measured, by two agents over notes this
 repository does not hold; judgment, accepted by the maintainer, for
 cost.)
 
-With less written, the operator is given every note, each in a line,
-similar ones merged: the maintainer's direction ("We probably need to
+With less written, the operator is given every note, each in a line
+(similar ones merged, until 2026-12-17): the maintainer's direction ("We probably need to
 expand somewhat the reported notes"), in a form the controller proposed.
 The offer of the rest, made 19 times and taken none, and the full list
 go: the controller's proposal, which the maintainer accepted ("dropping
@@ -612,7 +613,7 @@ lines as any other (§ Why).
 
 ## Changes
 
-- 2026-12-17: the router gains a general clause, purpose over letter, with five limits; the operator is asked before a required step is set aside only where that crosses one; a process note is written only where the next agent would probably not notice the matter and handle it cheaply, judged by expected cost; because the maintainer saw agents stop at minor gaps they could resolve, and on paper cases a baseline suite that could not run was put to the operator in all 10 runs without the clause and in none of 8 with it (§ Purpose over letter, § Process notes).
+- 2026-12-17: the router gains a general clause, purpose over letter, with five limits; the operator is asked before a required step is set aside only where that crosses one; a process note is written unless the next agent would probably notice the matter and handle it cheaply, judged by expected cost; the reread for hindsight at the close and the merging of similar notes go, making room in the always-loaded text; because the maintainer saw agents stop at minor gaps they could resolve, and on paper cases a baseline suite that could not run was put to the operator in all 10 runs without the clause and in none of 8 with it (§ Purpose over letter, § Process notes).
 - 2026-12-11: a note made after SDD's Finish rereads the notes is held for the controller's final reply; because while finishing runs the workspace still exists, so such a note went to its file and was removed with the worktree, unread.
 - 2026-12-10: a process note is written only where someone could change what it is about, saying where the change would go, a controller's own slip or a seat's only as what would have caught it and others of its kind without relying on anyone's care, a step's cost being no kind of its own; the operator is given every note, each in a line, with the draft-issue offer for those crucible caused, and the offer of the rest, the full list and its reference go; the positions of 2026-11-23 on broad collection and on leaving in what cannot be fixed are withdrawn; because about half the notes were the controller's slips, which gave their reader nothing to act on, the maintainer found no line between notes worth reporting and the rest, and two agents applying the test to 254 past notes agreed on 93% of them.
 - 2026-12-07: each part of a decision ask appears where it applies, in every ask: a recommendation and the strongest case against it where the options differ on their merits, a forced course stated as forced with neither, options differing only by the operator's preference laid out with no pick, and what a change withdraws stated where it withdraws something; the landing ask, where the project says how work integrates, is a go-ahead naming anything unusual against landing now; because a landing ask's case against had to be made up, as the maintainer ruled on 2026-12-06, and a forced course's recommendation is ritual.

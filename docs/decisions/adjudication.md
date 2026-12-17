@@ -28,14 +28,15 @@ shares`).
 implementer's NOT CONFIRMED, a finding it judges wrong and a plan
 conflict (is the plan or the work wrong?); a reviewer's finding that a
 binding item's literal reading reaches a case its author did not
-consider is such a plan conflict. For a BLOCKER or MAJOR, a fresh adjudicator seat, on the
+consider is such a plan conflict. A fresh adjudicator seat, on the
 default role (`docs/decisions/model-roles-and-effort.md`), rules
 instead on any of these that touches binding content or the Intent,
 a literal-reading finding only where the controller concludes the
 binding text itself must change, and on every dispute about
 a diff the controller wrote: any commit it made itself, such as a task
 it implemented inline, which its ledger line `Task <N>: inline`
-records, or Finish's open items, and any very-small-lane diff.
+records, or Finish's open items, and any very-small-lane diff; but on that
+lane a MINOR or a lead is the controller's.
 Its disputes go in batches, one wave's or those the controller raises
 together; the seat builds the diff of each finding's review range
 itself. The controller copies into its prompt the shared seat
@@ -167,18 +168,20 @@ brainstorm; for plan conflicts, the controller's ruling on a task
 review's finding against a narrower first draft, read from the
 umbrella's D4 and this change's spec.)
 
-### A MINOR or a lead is the controller's
+### On the lane, a MINOR or a lead is the controller's
 
-Since 2026-12-17 the adjudicator rules only on a BLOCKER or MAJOR, on every
-route; a contested MINOR or lead is the controller's to rule on, its own
-diff included, with its evidence, and the close readout shows the ruling.
-On one lane a seat was spent dismissing a minor that asked for an open item
-which would have been false. An undisputed minor was already the
-controller's to leave, so a seat to dismiss one guarded nothing. A lead
-confirmed as an intent gap, which opens a wave, is among them: on the
-controller's own diff its dismissal of one is a ruling in its own favour,
-and the safeguard left is that the operator is shown it. (Basis: a single
-incident; judgment, the controller's proposal, accepted by the maintainer.)
+Since 2026-12-17 a contested MINOR or lead on the very-small lane is the
+controller's to rule on, with its evidence, and the close readout shows the
+ruling; the adjudicator keeps the lane's BLOCKERs and MAJORs, and every
+other route is as it was. On one lane a seat was spent dismissing a minor
+that asked for an open item which would have been false. An undisputed
+minor was already the controller's to leave, so a seat to dismiss one
+guarded nothing. A lead confirmed as an intent gap, which opens a wave, is
+among them: its dismissal is a ruling in the controller's own favour, and
+the safeguard left is that the operator is shown it. The change was first
+written for every route; the branch review found that this passed what the
+maintainer had approved. (Basis: a single incident; judgment, the
+controller's proposal, accepted by the maintainer.)
 
 ### Literal-reading findings
 
@@ -233,7 +236,8 @@ framed as a literal reading of binding text was applied, not ruled on.
 - **Every literal-reading finding to a fresh adjudicator**, the rule from
   2026-11-02 to 2026-11-19: in a read of one code project's sessions, 11
   of 13 such rulings dismissed the finding (§ Why).
-- **The controller ruling on a BLOCKER or MAJOR against its own diff**, or parking
+- **The controller ruling on findings against its own diff**, a MINOR or a
+  lead on the very-small lane aside, or parking
   a BLOCKER or MAJOR on its own ruling: it would be grading itself, in a
   ruling silent to an operator who does not read diffs (§ Why).
 - **Asking the operator which governs** on every plan conflict: only a
@@ -248,7 +252,7 @@ framed as a literal reading of binding text was applied, not ruled on.
 
 ## Changes
 
-- 2026-12-17: the adjudicator rules only on a BLOCKER or MAJOR; a contested MINOR or lead is the controller's on every route, its own diff included, shown in the close readout; because a lane spent a seat dismissing a minor the controller could have left unfixed without one (§ A MINOR or a lead is the controller's).
+- 2026-12-17: on the very-small lane the adjudicator rules only on a BLOCKER or MAJOR, a contested MINOR or lead being the controller's, shown in the close readout; because a lane spent a seat dismissing a minor the controller could have left unfixed without one (§ On the lane, a MINOR or a lead is the controller's).
 - 2026-12-01: the outcome of the read of 2026-11-30 is recorded: controllers ruled on 28 literal-reading findings with no adjudicator running, and none was reversed. No position changes.
 - 2026-11-23: the counts behind the literal-reading rule are qualified: the read of 2026-11-19 counted adjudicator seats on a partial index, and the re-audit, counting every seat, found 21 seats and 24 rulings, 18 of them dismissals, without recounting the literal-reading split; the rule stands. The retired pre-flight scan's target conflicts were all caught inside the task loop in the re-audit's runs.
 - 2026-11-19: a literal-reading finding is the controller's to rule on, with its evidence and through the containment test; a fresh adjudicator rules on one only on a diff the controller wrote or where the controller concludes the binding text itself must change; because in a read of sixteen sessions of one code project, 13 of 16 adjudicator seats ruled on such a finding and 11 of those 13 dismissed it.
