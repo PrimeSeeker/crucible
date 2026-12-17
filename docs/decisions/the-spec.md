@@ -316,8 +316,9 @@ showed a gain (the handlers case: the variant 0 of 5, the existing text
 1 of 5; the records case: none of either, the variant 2 partial and the
 existing text 1), so neither clause was written, and neither was tested
 alone. (Basis: measured, 2026-12-17, thirty-five runs scored by hand
-against a key written before the first returned; the clause shipped
-alone on an agent's proposal accepted by the maintainer, 2026-12-17.)
+against a key written before the first returned; judgment, for shipping
+the clause alone, an agent's proposal accepted by the maintainer,
+2026-12-17.)
 
 ## Rejected
 
