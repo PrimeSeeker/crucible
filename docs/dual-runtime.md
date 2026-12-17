@@ -159,9 +159,8 @@ roles entry; on Claude Code, none at all where the generator's alias already
 tracks the new model. A new model line name also changes the generator's
 alias where a Claude Code role moves to it, and adds a scanner term
 (`tests/claudeism_scanner.py`) and an allowlist row
-(`tests/claudeism-allowlist.txt`). A change to the roles, the seats'
-assignments or the alternate's triggers is recorded, with its reason, in
-the project's decision records.
+(`tests/claudeism-allowlist.txt`). Which moves are the default and which
+take a record: `docs/decisions/model-roles-and-effort.md` § Decision.
 
 ## Runtime identity in seats
 

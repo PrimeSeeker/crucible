@@ -93,8 +93,8 @@ incident, 2026-10-15.)
 
 A change that leaves every recorded decision as it stands edits no
 record: a model release that keeps the roles, the seats' assignments and
-the triggers is one (`docs/dual-runtime.md` § Model floor and effort
-policy).
+the triggers, each role moving by default, is one
+(`docs/decisions/model-roles-and-effort.md` § Decision).
 
 ### Names and shape
 
