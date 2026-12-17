@@ -50,7 +50,7 @@ Each change you send beside the findings is labelled `Change (<kind>): <the chan
 **Ledger lines:**
 
 - under `## Progress`, per wave: `Branch wave <n>/3 (<X> fixed, <Z> disputed — <one-liners>; commits <a7>..<b7> or none)`; the cleanup wave's, `Branch wave <n>/3 (cleanup, <X> fixed, …)`, so a resumed controller sees it spent. On the lane, the lane ledger's `Wave <n>:` line or its cleanup form instead.
-- under `## Deferred minors`, a dispute-only wave's fix-report concerns: `Branch wave <n>: lead: <one-liner>`.
+- under `## Deferred minors`, a dispute-only wave's fix-report concerns: `Branch wave <n>: lead: <one-liner>`; and ` — gone (pass <k>)` appended to a line one of pass <k>'s reports triages GONE, where no report of that pass promotes it, confirms it or sends it into a wave.
 - under `## Questions`, each Questions item with your disposition, which carries it to the operator or rules on it (the close readout lists them): a pass's as `Branch review pass <k>: <item> — <your disposition>`, a fix report's as `Branch wave <n>: <item> — <your disposition>`; and each declined change, `Branch wave <n>: <the change> — declined: <its reason>`.
 
 When the review ends, return to `crucible:subagent-driven-development § Finish`.

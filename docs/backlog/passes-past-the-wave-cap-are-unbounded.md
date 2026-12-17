@@ -77,4 +77,14 @@ Two candidates, each a hunch from one review:
   tell either, and each of the three dismissed findings still left an
   open item worth filing.
 
+A third, a definition of each severity keyed on what must change before
+landing (a defect on input the project meets, a requirement missed),
+was tested on 2026-12-18 on 42 findings of these reviews and one more,
+and not written (`docs/decisions/branch-review.md` § A severity
+definition, tested and not written). The other host's model staked all
+42 BLOCKER or MAJOR on today's text and moved only omission-only findings
+under the definition, treating any breach of binding text as a missed
+requirement, reachable or not. A lever on these passes, if there is one,
+is not in how severity is worded.
+
 Look for the pattern in other runs' records before changing the loop.

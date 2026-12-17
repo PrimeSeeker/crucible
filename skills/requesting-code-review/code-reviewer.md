@@ -92,8 +92,9 @@ Leads are deferred items marked `lead:` after their prefix (`Task <N>: lead:`). 
 - CONFIRMED: write it as a finding. Where a requirement of its task is missing, extra or misunderstood, or neither its task nor its Decision Log accounts for a change, stake MAJOR unless the operator would plainly let it land so: a MINOR may be left unfixed.
 - RECOMMENDED: an improvement you back, which the controller may adopt.
 - LEFT: one line of reasoning.
+- GONE: the tree no longer has what it describes; give the file:line that shows it.
 
-Triage every other deferred item; nothing after you looks at them again: PROMOTE (it compounds across tasks or is worse than its label; restake the severity), FIX-IN-WAVE (trivial, rides along) or LEAVE-PARKED (one line of reasoning). Judge a `Spec` or `Plan` item by its effect on the code alone: PROMOTE or FIX-IN-WAVE where the code went wrong because of it, otherwise LEAVE-PARKED. Spec and plan text are never edited for it.
+Triage every other deferred item; nothing after you looks at them again: PROMOTE (it compounds across tasks or is worse than its label; restake the severity), FIX-IN-WAVE (trivial, rides along), LEAVE-PARKED (one line of reasoning) or GONE (as for a lead). Judge a `Spec` or `Plan` item by its effect on the code alone: PROMOTE or FIX-IN-WAVE where the code went wrong because of it, otherwise LEAVE-PARKED. Spec and plan text are never edited for it.
 
 Check each ruling against the code it covers: one the final code contradicts is a finding.
 
@@ -173,6 +174,8 @@ A deleted test, parametrized case or assertion, or any other change making a tes
 
 Stake a severity on every finding (BLOCKER, MAJOR or MINOR, no other vocabulary) and give its evidence. A BLOCKER without evidence is a question: downgrade it or phrase it as one.
 
+In an open item the branch files for later work, a site or case its list leaves out is a MINOR, a lead for that work, unless the spec or lane note promises the list complete; what the item does state, each row of its list included, is reviewed as any other text.
+
 Not everything is a BLOCKER. Where the plan itself, not the implementation, is at fault, say so.
 
 ## Location
@@ -224,7 +227,7 @@ The items § Questions describes, one per line, numbered `Q1`, `Q2`, …; `none`
 
 ### Ledger Triage
 
-One line each. Per lead: CONFIRMED (naming the issue it became), RECOMMENDED or LEFT. Per other deferred item: PROMOTE / FIX-IN-WAVE / LEAVE-PARKED. Per ruling: CONSISTENT or CONTRADICTED (file:line). Per ask still open with the operator: OPEN. "None provided" if the dispatch carried no ledger items.
+One line each. Per lead: CONFIRMED (naming the issue it became), RECOMMENDED, LEFT or GONE (file:line). Per other deferred item: PROMOTE / FIX-IN-WAVE / LEAVE-PARKED / GONE (file:line). Per ruling: CONSISTENT or CONTRADICTED (file:line). Per ask still open with the operator: OPEN. "None provided" if the dispatch carried no ledger items.
 
 ### Assessment
 
