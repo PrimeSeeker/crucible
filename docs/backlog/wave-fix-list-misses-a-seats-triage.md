@@ -18,8 +18,6 @@
   implementer's report asked about one of the four. The controller resumed
   the implementer within the same wave, so it cost no extra wave, only a
   second implementer pass and a later re-review.
-- Related: `diff-read-once-against-a-read-limit.md` (reading past a read
-  limit).
 
 ## Follow-up
 

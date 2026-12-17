@@ -77,7 +77,7 @@ git log --oneline --output=<scratch>/commits.txt <base>..<head>
 git diff --stat --patch -U10 --output=<scratch>/range.diff <base>..<head>
 ```
 
-Read `commits.txt`, then `range.diff`, each once. A failed check or git command is reported in place of a review: never review an empty diff.
+Read `commits.txt`, then `range.diff`, in full. A failed check or git command is reported in place of a review: never review an empty diff.
 
 The diff's context lines are the changed files: read a changed file separately only when a hunk you must judge is cut off mid-function, and say so in your report.
 

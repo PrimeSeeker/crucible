@@ -118,7 +118,7 @@ git log --oneline --output=<scratch>/commits.txt <base>..<head>
 git diff --stat --patch -U10 --output=<scratch>/range.diff <base>..<head>
 ```
 
-Read `commits.txt`, then `range.diff`, each once. A failed check or git command is reported in place of a review: never review an empty diff.
+Read `commits.txt`, then `range.diff`, in full. A failed check or git command is reported in place of a review: never review an empty diff.
 
 ## What to Check
 
