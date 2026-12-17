@@ -19,12 +19,12 @@
   one case to every exit whose end the provider did not confirm. The
   caller already treated that type as fatal to the whole parallel stage,
   not to one unit; the design and its decision record stated the cost as
-  one unit's output lost. Neither the author's sweep, nor two spec rounds,
-  seven task reviews or twelve branch-review reports followed the raise to
-  its handlers: each read the new check where it raises. A seat outside
-  the review, reading the spec and the diff cold after the review ended,
-  found it. The operator accepted the stage-wide stop and the records were
-  corrected.
+  one unit's output lost. Neither the author's sweep nor two spec rounds
+  followed the raise to its handlers, and no record of the feature's own
+  reviews names the stage-wide effect. A seat of a separate review the
+  maintainer ran, reading only the spec before execution began, found
+  it: the miss was catchable before any code. The operator accepted the
+  stage-wide stop and the records were corrected.
 - A third feature (2026-12-14) showed a neighbouring gap. Its design
   changed the characters a stored text may hold. The sweep searched the
   readers of that text and missed a second stored record that copies
@@ -34,14 +34,20 @@
 
 ## Follow-up
 
-Where a second feature shows the same gap, weigh one clause in item 5:
-for a new member of an existing family (an entry, a state, a record
-kind), the consumers are every reader of that family's states, found by
-searching the state checks, not only the readers of the new name. One
-feature is thin ground for words in an always-read skill.
+Two features now show the gap, in one family: the consumers of a new
+member of a family (an entry, a state, a record kind) are every reader
+of that family's states, and the consumers of a raise that now fires on
+more paths are its handlers up the call chain.
 
-The second instance is of the same family: the consumers of a raise that
-now fires on more paths are its handlers up the call chain. It also passed
-every branch-review pass, so the clause may belong in the branch
-reviewer's mandate as well as in item 5: each new or widened raise is
-followed to the code that catches it.
+A clause of that shape in item 5 was tested on 2026-12-17 and not
+written: "for a new member of a family, every reader of the family's
+states; for a raise on more paths, every handler up its callers". On a
+self-review rebuilt from the second instance's draft (five fresh agents
+per variant, each given the whole skill), the existing text found the
+stage-wide stop in 1 of 5 runs and the clause in none. The runs returned
+nine to thirteen findings each; none of the clause's runs treated the
+widened raise as a raise on more paths, and the trace to its handlers
+was one cross-file trace among many. A form that might move which trace
+gets done, tested the same way: a required output of the self-review,
+such as each raise the design widens listed with the handlers found for
+it.
