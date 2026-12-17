@@ -19,7 +19,7 @@ for unprompted.
 Five limits hold whatever else is left to judgment:
 
 1. What ships is read in full, after its last change, by someone who did
-   not write it, save a correction a skill lets the controller make
+   not write it, save what a skill lets the controller write
    unreviewed. The full-scope pass after every wave stays.
 2. A BLOCKER or MAJOR is fixed, or dismissed by a ruling the operator is
    shown, another seat's ruling where the work is the controller's own. A

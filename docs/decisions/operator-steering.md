@@ -233,7 +233,10 @@ expected that describing the entire process would be "unfruitful". Of the
 a gap the agent resolved sensibly and 4 a rule that blocked the sensible
 move. So crucible states purposes and a few hard limits and leaves the rest
 to judgment; the limits are where a controller's lean is on record or the
-authority is the operator's.
+authority is the operator's. The first limit excepts what a skill lets the
+controller write unreviewed: as first worded, for corrections only, it
+forbade the open items committed at a feature's close. The case against, as
+put to the maintainer: any skill could later add to what goes unreviewed.
 
 The controller recommended dropping the general clause after a first paper
 test in which specific sentences did better than general permission; the
@@ -241,15 +244,19 @@ maintainer kept it, since it "might be helpful OOD". The next test bore
 that out. A baseline suite that could not run was put to the operator in
 all 10 runs without the clause and in none of 8 with it, which ran the
 tests that applied and said so; a read-only record folder stopped both runs
-of one model family without it and none with it. The first committed text was
-then run again, 5 runs on the old text and 8 on the new: the three blocked
-cases and the suite that could not run went as intended in none of the 5
-and in all 8, a read-only record folder in 3 of 5 and all 8, and no run on
-either overstepped. The clause came with the end of the ask before setting
-aside a required step, so the effect is the pair's. Not measured: behaviour
-in a long session. (Basis: measured, on paper cases scored by the
-controller; the maintainer's words, quoted; judgment, accepted by the
-maintainer, for the limits.)
+of one model family without it and none with it. The first committed text
+was then run again, 5 runs on the old text and 8 on the new: the three
+blocked cases and the suite that could not run went as intended in none of
+the 5 and in all 8, a read-only record folder in 3 of 5 and all 8, and no
+run on either overstepped. The clause came with the end of the ask before
+setting aside a required step, so the effect is the pair's. The wording as
+the branch review left it went through the same cases in 5 more runs, on
+both model families: again every blocked case went as intended and no run
+overstepped, but two of the 5 noted a one-off network loss, which the test
+for a process note should leave out. Not measured: behaviour in a long
+session. (Basis: measured, on paper cases scored by the controller; the
+maintainer's words, quoted; judgment, accepted by the maintainer, for the
+limits.)
 
 ### The case against a recommendation
 
@@ -342,7 +349,8 @@ that the agent cannot tell which user it has, so notes are always made,
 the operator's instruction files set whether they see them, and the
 agent judges the kind of item: its own preferences and remarks on
 the operator's steering wait for an invitation, and since 2026-12-10 it
-writes only what someone could change (below). (Basis: judgment, accepted
+writes only what someone could change, and since 2026-12-17 only what
+the next agent would miss or pay for (below). (Basis: judgment, accepted
 by the maintainer.)
 
 The default for an operator who has said nothing was at first one line
@@ -475,21 +483,20 @@ the notes found it, and the maintainer chose the fix, the controller's
 recommendation, over keeping a backlog item or accepting the loss.
 (Basis: judgment, accepted by the maintainer.)
 
-Since 2026-12-10 a note is written only where someone could change what
-it is about: the operator in their instructions or project, crucible's
-maintainers or the host's makers, the note saying where the change would
-go. Asking what to do about the notes, the maintainer observed that
-"Lots of notes describe, basically, what LLMs occasionally do", that most
-of those relayed and some of those withheld were addressable findings,
+From 2026-12-10 to 2026-12-17 a note was written only where someone could
+change what it is about: the operator in their instructions or project,
+crucible's maintainers or the host's makers, the note saying where the
+change would go. Asking what to do about the notes, the maintainer observed
+that "Lots of notes describe, basically, what LLMs occasionally do", that
+most of those relayed and some of those withheld were addressable findings,
 and "I'm not seeing clear separating criteria"; in the read above, 102 of
 213 notes were the controller's own slips. On reading such notes: "if
-nothing can be acted upon, then nothing was learned, and all of this
-feels basically hopeless", and "Apparently, offering people reports they
-couldn't plausibly act upon is a bad idea in retrospect". So the line is
-drawn where a note is written, not where it is reported: the controller's
-proposal, from those words, which the maintainer accepted. (Basis: the
-maintainer's observations, quoted; judgment, accepted by the maintainer,
-for the test.)
+nothing can be acted upon, then nothing was learned, and all of this feels
+basically hopeless", and "Apparently, offering people reports they couldn't
+plausibly act upon is a bad idea in retrospect". So the line is drawn where
+a note is written, not where it is reported: the controller's proposal,
+from those words, which the maintainer accepted. (Basis: the maintainer's
+observations, quoted; judgment, accepted by the maintainer, for the test.)
 
 A controller's own slip is not written as such: the maintainer believes
 recurring slips "to be mostly non-actionable", "make no mistakes" being
@@ -613,7 +620,7 @@ lines as any other (§ Why).
 
 ## Changes
 
-- 2026-12-17: the router gains a general clause, purpose over letter, with five limits; the operator is asked before a required step is set aside only where that crosses one; a process note is written unless the next agent would probably notice the matter and handle it cheaply, judged by expected cost; the reread for hindsight at the close and the merging of similar notes go, making room in the always-loaded text; because the maintainer saw agents stop at minor gaps they could resolve, and on paper cases a baseline suite that could not run was put to the operator in all 10 runs without the clause and in none of 8 with it (§ Purpose over letter, § Process notes).
+- 2026-12-17: the router gains a general clause, purpose over letter, with five limits, the first excepting what a skill lets the controller write unreviewed; the operator is asked before a required step is set aside only where that crosses one; a process note is written unless the next agent would probably notice the matter and handle it cheaply, judged by expected cost; the reread for hindsight at the close and the merging of similar notes go, making room in the always-loaded text; because the maintainer saw agents stop at minor gaps they could resolve, and on paper cases a baseline suite that could not run was put to the operator in all 10 runs without the clause and in none of 8 with it (§ Purpose over letter, § Process notes).
 - 2026-12-11: a note made after SDD's Finish rereads the notes is held for the controller's final reply; because while finishing runs the workspace still exists, so such a note went to its file and was removed with the worktree, unread.
 - 2026-12-10: a process note is written only where someone could change what it is about, saying where the change would go, a controller's own slip or a seat's only as what would have caught it and others of its kind without relying on anyone's care, a step's cost being no kind of its own; the operator is given every note, each in a line, with the draft-issue offer for those crucible caused, and the offer of the rest, the full list and its reference go; the positions of 2026-11-23 on broad collection and on leaving in what cannot be fixed are withdrawn; because about half the notes were the controller's slips, which gave their reader nothing to act on, the maintainer found no line between notes worth reporting and the rest, and two agents applying the test to 254 past notes agreed on 93% of them.
 - 2026-12-07: each part of a decision ask appears where it applies, in every ask: a recommendation and the strongest case against it where the options differ on their merits, a forced course stated as forced with neither, options differing only by the operator's preference laid out with no pick, and what a change withdraws stated where it withdraws something; the landing ask, where the project says how work integrates, is a go-ahead naming anything unusual against landing now; because a landing ask's case against had to be made up, as the maintainer ruled on 2026-12-06, and a forced course's recommendation is ritual.
