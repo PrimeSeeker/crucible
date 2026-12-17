@@ -22,7 +22,7 @@
 
 **A break is stated.** A landing that leaves the base unable to do what it did, or a path someone can reach failing, says so in its Intent; the operator sees it at the design presentation and again before the landing, and the branch reviewer labels an unstated one that follows from what the branch sets out to do, which is restored to what the base did with the operator told, where that gives up nothing they approved, and is otherwise put to them (`crucible:brainstorming § Spec contract`; `skills/subagent-driven-development/references/finish.md`; `skills/requesting-code-review/code-reviewer.md` § What to Check; `crucible:requesting-code-review § The branch-review loop`). A permanent removal counts, stated as permanent. Work nobody can reach yet is not a break.
 
-**The premise is stated.** The design presentation and the Intent, a lane note's included, state the observation a feature rests on and whether it was measured; a measurement a context-gathering probe can take runs before the design is presented, and a paid or production-touching one is a decision ask (`crucible:brainstorming § The dialogue`, § Spec contract).
+**The premise is stated.** The design presentation and the Intent, a lane note's included, state the observation a feature rests on and whether it was measured; a measurement a context-gathering probe can take runs before the design is presented, on each production route that reaches the behaviour, and a paid or production-touching one is a decision ask (`crucible:brainstorming § The dialogue`, § Spec contract).
 
 ## Why
 
@@ -296,6 +296,24 @@ a brainstorm, and whether it catches a premise earlier, are not measured.
 (Basis: judgment, an agent's proposal accepted by the maintainer with the
 design, 2026-11-19; measured, for the two features.)
 
+The measurement covers each production route that reaches the behaviour,
+naming any route not measured. On a code project's very-small lane
+(2026-12-06) the brainstorm's probe drove the one validation layer the
+incoming backlog item named; on two production routes other layers sat
+in front of it, and the fix reached one route only. A wording test
+rebuilt the case from the project's history, five fresh agents per
+variant, each given the whole skill: with the earlier text none of five
+found a layer in front (one named it as not measured); with the clause
+three of five measured per route and found it, and the other two named
+the routes but entered each below its first layer. The same test found
+two consumer-sweep clauses, the handlers of a raise that fires on more
+paths and decision records searched by where a mechanism sits, no better
+than the existing text on cases rebuilt from two other misses (the
+handlers case: the clause 0 of 5, the existing text 1 of 5; the records
+case: none of either, the clause 2 partial and the existing text 1), so
+neither was written. (Basis: measured, 2026-12-17, thirty runs scored by
+hand against a key written before the first returned.)
+
 ## Rejected
 
 - **Carriage**: copying the spec's [LOAD-BEARING] decisions into a plan's
@@ -330,6 +348,7 @@ design, 2026-11-19; measured, for the two features.)
 
 ## Changes
 
+- 2026-12-17: the premise is measured on each production route that reaches the behaviour, naming any not measured; because a probe at the one layer an incoming item named was taken for every route, and a wording test showed the clause finding the layer in front where the earlier text did not.
 - 2026-12-17: an unstated break restored to what the base did, where that gives up nothing the operator approved, is a fix they are told of, no longer a ruling they give; because its repair only puts back what nobody chose to change (`docs/decisions/branch-review.md` § Purposes in place of lists).
 - 2026-12-01: the outcome of the read of 2026-11-30 for the request is recorded: lane requests on rc.3 quoted the approved option, and on rc.1 held only the operator's words on 3 of 5 code lanes. No position changes.
 - 2026-11-24: the request file quotes, beside an approval, the option it approved, marked as the controller's text, and beside a message pointing to a document, its path; because branch reviewers found requests holding only approvals, and in many sessions the work is a backlog item or a brief idea the controller expands, so the quoted messages hold little of the goal. The reason a landing's break is stated in the Intent names the branch reviewer's read of it, no longer its goal check, which off the very-small lane it no longer runs (`docs/decisions/evidence-and-findings.md`).
