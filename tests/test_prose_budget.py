@@ -7,8 +7,8 @@ source already counts). A count above its
 number fails, so growth is a recorded raise in the commit that grows the
 skill; a count more than ``SLACK`` words below fails too, so a cut lowers
 the number and cannot be regrown silently (``AGENTS.md``, the prose
-budget). ``TOTAL_CAP`` limits the sum, and no commit raises it on its own
-authority (same section).
+budget). ``TOTAL_CAP`` limits the sum, one block above the total at its
+last move, and no commit moves it on its own authority (same section).
 """
 
 from __future__ import annotations
@@ -22,8 +22,9 @@ from instrument_corpus import load_generator, source_path
 REPO = Path(__file__).resolve().parent.parent
 BUDGET_FILE = REPO / "tests" / "prose-budget.txt"
 SLACK = 50
-# Only the operator moves it (AGENTS.md, the prose budget).
-TOTAL_CAP = 48408
+# Only the operator's word moves it, to the total plus 1,000 (AGENTS.md,
+# the prose budget).
+TOTAL_CAP = 49408
 
 
 def read_budget() -> dict[str, int]:
@@ -81,9 +82,9 @@ def test_skill_prose_matches_its_budget(name: str) -> None:
 def test_total_prose_stays_under_the_cap() -> None:
     total = sum(count_words(REPO / "skills" / name) for name in skill_dirs())
     assert total <= TOTAL_CAP, (
-        f"skills/ holds {total} words, cap {TOTAL_CAP}: do not raise the cap. "
-        f"Stop and ask the operator whether to compact or to raise it "
-        f"(AGENTS.md, the prose budget)"
+        f"skills/ holds {total} words, cap {TOTAL_CAP}: do not move the cap "
+        f"yourself. Stop and ask the operator whether to compact first or to "
+        f"move it now to the total plus 1,000 (AGENTS.md, the prose budget)"
     )
 
 

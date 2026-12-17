@@ -86,7 +86,8 @@ count is above its number or more than 50 words below it. A commit that
 grows a skill raises the number and says in its body what the words buy
 or what went in exchange; one that shrinks a skill lowers it. Restored
 upstream text counts like any other. `TOTAL_CAP` in the same test limits
-the sum, and only the operator moves it (`AGENTS.md`).
+the sum, one block above the total at its last move, and only the
+operator's word moves it (`AGENTS.md`).
 
 **No build history in shipped text.** The implementer, task-reviewer,
 re-reviewer and branch-reviewer templates keep build history out of
@@ -465,12 +466,9 @@ number: 67 raises and 27 lowers from 0.2.0 to the prose compaction, and the ever
 landed by 0.25.0; the three releases after it added 0.2% to the words. From
 2026-11-05 `TOTAL_CAP` is the limit a commit may not raise for itself: 47,387
 words, 10% over the 43,079 the compaction left, with 45,382 in the skills
-when it was set. On 2026-11-28 the maintainer raised it by 31 words, to
-47,418, for a clause in SDD's Finish that the 13 words then left could not
-hold, the compaction to follow as separate work. On 2026-12-02, that compaction run, the maintainer set it back to 47,387, with 47,308 words in the skills. The same day the maintainer raised it by 12 words, to 47,399, for brainstorming's purpose question, which the 4 words then left could not hold. Later that day the maintainer raised it by 70 words, to 47,469, for the very-small lane's re-review passage, with no words left, declining to retire a candidate rule in exchange. Each later fix the cap could not hold took a raise on the maintainer's ruling: to 47,516 and 47,518 the same day, to 47,545, 47,688 and 47,750 on 2026-12-03, the second again declining that retirement. The test can't stop such a commit; the rule in `AGENTS.md`
+when it was set. The test can't stop such a commit; the rule in `AGENTS.md`
 and the branch reviewer's check do. The cap sits in the test because agents raise
-the lines of `tests/prose-budget.txt` routinely. Reaching it asks the operator
-to compact or raise it. The compaction's record ranked a per-route token cap first.
+the lines of `tests/prose-budget.txt` routinely. The compaction's record ranked a per-route token cap first.
 Total words came to +5.3% over the same span, and stayed within 1.3 points
 of the standard route's every-run load, estimated from characters, at each
 release from 0.16.0 to 0.28.0, with no list to keep of what each route
@@ -485,7 +483,7 @@ the 2026-10-07 decline (§ Rejected); the sentence in `AGENTS.md` making excess 
 finding came with it, because that rule otherwise reaches only readers of
 `writing-skills`. (Basis: measured; judgment, accepted by the maintainer.)
 
-The compaction the raise of 2026-11-28 left owed ran on 2026-12-02. The twelve files that had regrown most
+On 2026-11-28 the maintainer raised the cap by 31 words for a clause in SDD's Finish, a compaction to follow as separate work; it ran on 2026-12-02. The twelve files that had regrown most
 since the compaction of 2026-11-03, 14,101 words, went through
 `skills/writing-skills/compacting.md` by line edit, keeping every rule,
 and gave up 119 words, every cut a reason clause, a pointer or a format
@@ -505,7 +503,9 @@ given up 48 words, the maintainer leaving that call to the agent.
 from the subagents' usage, for the tokens; judgment, accepted by the
 maintainer.)
 
-On 2026-12-04 a pass cut statements whose reader loses nothing without them: a restatement of what the same reader has loaded at that moment, controller text restating a seat's template where the controller does not act on it, and text no reader acts on. Three read-only searches of the whole skill tree, about 820,000 subagent tokens, proposed 137 removals, 2,035 words by their own count; 46 were kept after each passage and the site said to keep its content were read, the rest staying for the reasons `docs/crucible/2026-12-04-duplicate-cuts/cuts.md` lists, such as a second site adding a condition, case or actor, or a repeat at the point of action for a rule with an incident behind it. The 46 took the skills from 47,750 words to 47,068. No rule was retired: `crucible:requesting-code-review`'s one-row rationalization table, which two raises above declined to retire, went as a restatement of the body sentence keeping the diff out of the controller's context. So restatements still make room where a line edit no longer does. `TOTAL_CAP` stays at 47,750 so that the 682 words cut become room under it: an agent's proposal, which the maintainer accepted ("Thanks, agreed"). (Basis: measured, by the prose budget test's count, for the words, and from the subagents' usage, for the tokens; judgment, accepted by the maintainer.)
+On 2026-12-04 a pass cut statements whose reader loses nothing without them: a restatement of what the same reader has loaded at that moment, controller text restating a seat's template where the controller does not act on it, and text no reader acts on. Three read-only searches of the whole skill tree, about 820,000 subagent tokens, proposed 137 removals, 2,035 words by their own count; 46 were kept after each passage and the site said to keep its content were read, the rest staying for the reasons `docs/crucible/2026-12-04-duplicate-cuts/cuts.md` lists, such as a second site adding a condition, case or actor, or a repeat at the point of action for a rule with an incident behind it. The 46 took the skills from 47,750 words to 47,068. No rule was retired: `crucible:requesting-code-review`'s one-row rationalization table, which the maintainer had twice kept by raising the cap instead, went as a restatement of the body sentence keeping the diff out of the controller's context. So restatements still make room where a line edit no longer does. `TOTAL_CAP` stays at 47,750 so that the 682 words cut become room under it: an agent's proposal, which the maintainer accepted ("Thanks, agreed"). (Basis: measured, by the prose budget test's count, for the words, and from the subagents' usage, for the tokens; judgment, accepted by the maintainer.)
+
+Until 2026-12-18 reaching the cap asked the operator to compact or raise it, and a raise was the size of the fix that could not fit. The room under the cap ran out on 2026-11-28, and from then on most features that grew the skills asked: by 2026-12-18 the cap had moved 32 times from 47,387, 28 raises and 4 lowerings, none refused, to 48,408. Two of the lowerings set it to the skills' total, so the next sentence anyone added asked again. A few dozen words against a compaction, which is separate work, was no choice to weigh; the maintainer: "realistically I'm a rock labeled "Raise" now, and this is unproductive". The two compactions the cap did bring on, of 2026-12-02 and 2026-12-04, answered its coarse signal, regrowth. From 2026-12-18 the cap sits one block of 1,000 words above the skills' total at its last move, about the regrowth of the six weeks before: a commit that would pass it asks the operator once, to compact first or move it now, and either way it moves to the total then plus the block; a compaction's landing moves it the same way. It moved to 49,408 with this change. An agent's proposal, which the maintainer accepted over dropping the total cap (§ Rejected). (Basis: measured, from the cap's history in git, for the counts; judgment, accepted by the maintainer.)
 
 ### Build history
 
@@ -638,6 +638,12 @@ Counted with Anthropic's token-counting endpoint on 2026-11-03, joining the hard
 - **A per-route token cap**: the prose compaction's first-ranked control,
   passed over for `TOTAL_CAP`, which needs no list of each route's reads
   (§ The prose budget).
+- **A raise per fix** (until 2026-12-18): a few dozen words weighed against
+  a compaction was no choice, 28 raises and none refused
+  (§ The prose budget).
+- **Dropping the total cap** (2026-12-18): the per-skill counts refuse no
+  growth, and the cap's regrowth signal brought on both compactions
+  (§ The prose budget).
 - **A per-feature prose diffstat**: replaced by the budget file's diff.
 - **A standing ban test, or a contributor rules file, for build
   history** (§ Why).
@@ -661,6 +667,7 @@ the build-history rule included (`skills/using-crucible/SKILL.md`).
 
 ## Changes
 
+- 2026-12-18: `TOTAL_CAP` moves in blocks: it sits 1,000 words above the skills' total at its last move, reaching it asks the operator once whether to compact first or move it now, either way to the total then plus 1,000, and a compaction's landing moves it the same way; it is 49,408 on the maintainer's ruling. The list of single raises is cut to its count. Because a raise per fix, 28 since 2026-11-05 and none refused, was no choice the maintainer could weigh, and lowering the cap to the total made the next added sentence ask again.
 - 2026-12-17: `TOTAL_CAP` is 48,304, lowered by 62 words on the maintainer's ruling; because the purpose-over-letter change left 48,302 words in the skills, and the same 2 words of room stay under it.
 - 2026-12-17: a sentence earns its place only where a capable agent who knows the goal would still go wrong without it, and a rule that blocks the sensible move is cut or widened, never given an exception; because adding a rule per gap had not ended the gaps, and lists of exceptions blocked sensible moves (§ What earns a sentence its place).
 - 2026-12-08: the reference scanner also checks the backlog items, which cite as the records do, and a bare `AGENTS.md` in the records, the map or the backlog cites the root file; because backlog items cite skill and record headings that move, and a stale one was caught only by a reader (the first run found one).

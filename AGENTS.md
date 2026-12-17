@@ -96,11 +96,12 @@ to install it: `README.md`; the layout: `docs/dual-runtime.md`.
   or falls more than 50 words below it. A commit that grows a skill raises
   its number, and its body says what the words buy or what went in
   exchange; one that shrinks a skill lowers it. The suite also fails when
-  the skills' total passes `TOTAL_CAP` in `tests/test_prose_budget.py`: stop
-  and ask the operator whether to compact or raise it. Only the operator
-  moves that number, in a commit
-  whose body quotes their ruling, and a compaction's landing asks them for
-  a new one. The branch reviewer checks it. A review of text that agents
+  the skills' total passes `TOTAL_CAP` in `tests/test_prose_budget.py`,
+  which sits 1,000 words above the total at its last move: stop and ask
+  the operator whether to compact first or move it now. Either way it
+  moves to the total then plus 1,000, and a compaction's landing moves it
+  the same way. Only the operator's word moves it, in a commit whose body
+  quotes it. The branch reviewer checks it. A review of text that agents
   read counts excess as a finding (`crucible:writing-skills § Reader cost`).
 - **No local context in committed text.** What this repository commits
   carries no personal paths, account names or email addresses, no
