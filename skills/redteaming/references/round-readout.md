@@ -12,7 +12,8 @@ At every round close the readout carries these items and nothing else:
 - each fresh look since the last readout, with what you did with it — omitted where none ran;
 - in a spec campaign, the terminal pass's wait (`crucible:redteaming` § Stop rule and terminal pass) — omitted where nothing holds it;
 - in a phase's close, each ruling whose change waits for it (below) — omitted where none does;
-- design judgments, as decision asks — omitted where none is. Before the asks, quote as written, each under its seat, the first line of the `## Verdict` of every seat of the round.
+- where the readout carries a decision ask, the first line of each reporting panel seat's `## Verdict`, quoted as written under its lenses, before the asks — omitted elsewhere, a phase's close included;
+- design judgments, as decision asks — omitted where none is.
 
 An item is omitted only where its line says, and then dropped, not narrated as absent.
 

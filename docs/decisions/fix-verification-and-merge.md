@@ -105,8 +105,8 @@ words; the controller checks that coverage against the merged list
 before recording the readout, and nothing checks it afterwards. Beyond its
 quoted questions, the delivered readout carries no merged-list,
 seat-finding or question id. A readout carrying a decision ask quotes,
-before its asks, the first line of each of the round's seats' verdicts
-(§ Readouts and the trace).
+before its asks, the first line of each reporting panel seat's verdict,
+a phase's close quoting none (§ Readouts and the trace).
 Ids go in the record-only trace after it: in a numbered round record
 and the plan record, each decision ask's merged-list ids, which the
 terminal pass reads (`skills/redteaming/references/round-record.md` § Round
@@ -794,8 +794,10 @@ transcripts show what was sent. (Basis: measured, the classes a reader's
 judgment.)
 
 From 2026-12-18 a readout carrying a decision ask quotes, before the
-asks, the first line of the `## Verdict` of every seat of the round
-(`skills/redteaming/references/round-readout.md`). On one code project a
+asks, the first line of the `## Verdict` of each panel seat of the round
+that reported, under its lenses; a phase's close, which has no panel,
+quotes none (`skills/redteaming/references/round-readout.md`). On one
+code project a
 round readout (2026-12-13) put the controller's own judgment, cutting
 one half of a design, to the operator as what the review had found,
 while two of the round's three seats had closed with verdicts that the
@@ -816,7 +818,9 @@ carrying the sentence ran 16 to 19% longer. The second case did not
 reproduce under today's reference (0 of 5, one partial), so its
 companion sentence is not written (§ Rejected). (Basis: measured, for
 the test; judgment, the controller's proposal approved by the
-maintainer, for the rule and its reach to the round's own seats.)
+maintainer, for the rule and its reach to the round's own seats; the
+controller's call in the branch review, told to the maintainer, for
+leaving the close out and the seats with no report.)
 
 ## Rejected
 
@@ -871,13 +875,15 @@ maintainer, for the rule and its reach to the round's own seats.)
   revised design, 2026-12-18.)
 - **Verdict lines from every round an ask's findings come from**: an ask
   carried from an earlier round pulls in that round's seats too, and
-  four of five writers under test flagged lines they could not quote;
-  the round that first raises an ask quotes its own. (Basis: measured,
-  for the friction; the maintainer's choice, 2026-12-18.)
+  four of five writers under test flagged lines they could not quote.
+  Each readout quotes its own round's seats, so a carried ask's earlier
+  verdicts stand in the readout that first put it. (Basis: measured,
+  for the friction; judgment, the controller's, approved by the
+  maintainer, 2026-12-18.)
 
 ## Changes
 
-- 2026-12-18: a round readout carrying a decision ask quotes, before the asks, the first line of the `## Verdict` of every seat of the round; because on one code project a readout put the controller's cut of half a design to the operator as the review's finding against two seats' verdicts, and under test the sentence moved such readouts from 4 of 5 to 0 of 5. Its companion, a premise ask quoting its finding's claim, is listed as rejected, today's reference not reproducing that failure.
+- 2026-12-18: a round readout carrying a decision ask quotes, before the asks, the first line of the `## Verdict` of each panel seat of the round that reported, a phase's close quoting none; because on one code project a readout put the controller's cut of half a design to the operator as the review's finding against two seats' verdicts, and under test the sentence moved such readouts from 4 of 5 to 0 of 5. Three alternatives are listed as rejected: a premise ask quoting its finding's claim, today's reference not reproducing that failure; quoting the claim of every finding an ask turns on, which did not show the lean; and verdict lines from every round an ask reaches, which pulled in rounds a carried ask came from.
 
 - 2026-12-10: a fix list takes a MINOR whose fix corrects or deletes a statement of fact its evidence shows false, wherever the statement sits; because two features' controllers on one code project took such MINORs as recorded departures, every seat of the next panel finding the sentence again, and the branch review's triage, which judges a deferred MINOR by its effect on the code, would leave a false sentence in a shipped spec (§ Small fix lists).
 - 2026-12-07: the blind verifier's card takes a pointer to the project's rules for every seat, and its fix list and diff may come as files where too long to paste; because a controller had to add the rules after a card forbidding other input, and a round's diff did not fit a dispatch.
