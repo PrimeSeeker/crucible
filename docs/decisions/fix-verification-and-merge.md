@@ -820,9 +820,9 @@ companion sentence is not written (§ Rejected). (Basis: measured, for
 the test; judgment, the controller's proposal approved by the
 maintainer, for the rule and its reach to the round's own seats; the
 controller's proposal in the branch review, approved by the
-maintainer, for leaving the close out and the seats with no report; the
-controller's call, which the maintainer has not ruled on, for keeping
-the ids a quoted line carries.)
+maintainer, for leaving the close out; the controller's call, which the
+maintainer has not ruled on, for leaving the seats with no report out
+and keeping the ids a quoted line carries.)
 
 ## Rejected
 
