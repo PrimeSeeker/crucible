@@ -819,8 +819,8 @@ reproduce under today's reference (0 of 5, one partial), so its
 companion sentence is not written (§ Rejected). (Basis: measured, for
 the test; judgment, the controller's proposal approved by the
 maintainer, for the rule and its reach to the round's own seats; the
-controller's call in the branch review, told to the maintainer, for
-leaving the close out and the seats with no report.)
+controller's call in the branch review, which the maintainer has not
+ruled on, for leaving the close out and the seats with no report.)
 
 ## Rejected
 
