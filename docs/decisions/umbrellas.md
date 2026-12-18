@@ -10,9 +10,9 @@
 
 **Edited by weight until it closes.** Lightly held edits ride a child's branch; a binding change, to a firm decision or to what the Intent asks for included, goes to the operator and lands on a branch of its own, unless the child raising it is the only one in flight and the ruling takes no campaign, when it rides that child's branch in a commit of its own; a child's controller never confirms a change to umbrella content itself, however contained it looks (`skills/brainstorming/references/umbrella-children.md` § Edits and § Under an umbrella; `skills/redteaming/references/flip-paths.md` § The containment test).
 
-**Marks, not derived state.** Each entry carries its own mark, a child writing its own `landed` in the commit that lands it, and an umbrella has closed when its marks say so, read down the chain; from then it is frozen (`skills/brainstorming/references/umbrella-children.md` § Marks; `skills/brainstorming/references/umbrellas.md` § Closing).
+**Marks, not derived state.** Each entry carries its own mark, a child writing its own `landed` in the commit that lands it, and an umbrella has closed when its marks say so, read down the chain; from then it is frozen but for its closing review's corrections (`skills/brainstorming/references/umbrella-children.md` § Marks; `skills/brainstorming/references/umbrellas.md` § Closing).
 
-**One closing review, a step and not a gate.** Once an umbrella is complete by its marks, one review reads its children's landings against the umbrella, its seats composed by the controller with no instrument or template of their own. It is a step after the last landing: closing is still read from the marks, nothing waits on it, it writes nothing into `umbrella.md`, and a feature that fixes its findings is a feature of its own (`skills/brainstorming/references/umbrellas.md` § Closing review).
+**One closing review, a step and not a gate.** Once an umbrella is complete by its marks, one review reads its children's landings against the umbrella, its seats composed by the controller with no instrument or template of their own. It is a step after the last landing: closing is still read from the marks, nothing waits on it, it writes into `umbrella.md` only the corrections of the umbrella's statements of what landed that the operator approves, and a feature that fixes its findings is a feature of its own (`skills/brainstorming/references/umbrellas.md` § Closing review).
 
 **An open premise ask at the landing.** A premise finding still open when an umbrella lands goes to the operator with the landing ask, and the landing never waits on it. With no ledger to hold it, it is noted in the first entry with no mark in the umbrella's Children list, for that child's brainstorm to take into its decision record (`skills/brainstorming/references/umbrellas.md` § Landing; `skills/brainstorming/references/umbrella-children.md` § Children; `skills/redteaming/references/premise-asks.md` § Premise findings).
 
@@ -336,6 +336,28 @@ controller names can make a basename a host's report-name rules refuse
 `skills/using-crucible/references/<runtime>-dispatch.md`). (Basis:
 judgment, an agent's call the maintainer has not ruled on.)
 
+### Corrections at the close
+
+On one code project's umbrella of four children, the closing review of
+2026-12-12 dropped three findings that showed the closed umbrella
+misstating what landed while the children's specs and code agreed: an
+entry that did not state the break its child landed with, which the
+umbrella's own Intent required, sentences still calling open what the
+first child had settled, and an entry stating a bound its child's
+landing had changed. Nothing but an edit of the frozen file fixed them.
+Since 2026-12-18 the readout may propose correcting such a statement,
+with the wording, and an approved correction changes that statement
+alone, never a mark, since closure is read from the marks. Nothing binds
+anyone once every child has landed, so a correction changes no
+obligation; nobody reviews it, which is why it stays that small, as the
+branch review's record corrections do (`docs/decisions/branch-review.md`
+§ Record corrections). Each child keeping its entry current at its
+Finish, which would have caught the stale sentences during the effort,
+was put to the maintainer beside it and not chosen: it adds work to
+every child's Finish, and no harm from a stale sentence during an effort
+is on record. (Basis: measured, for the three findings; judgment, the
+controller's proposal, accepted by the maintainer.)
+
 ### Residuals accepted
 
 The branch that added umbrellas left three points open, accepted on
@@ -359,6 +381,7 @@ maintainer.)
 ## Rejected
 
 - **A clause-sized exemption from a binding change's own landing**: what the landing protects is children in flight, which size does not tell (§ Binding changes off the child's branch).
+- **Each child keeping its umbrella entry current at its Finish**: work at every child's Finish against no harm on record (§ Corrections at the close).
 - **A frozen parent amended from its children**, and **a frozen parent
   plus an amendment log**: both leave the reader merging texts (§ Why).
 - **One flat umbrella for the whole tree**, and **a depth cap** (§ Why).
@@ -384,6 +407,7 @@ maintainer.)
 ## Changes
 
 - 2026-12-18: a binding change the operator rules while the child raising it is the only one in flight, taking no campaign, rides that child's branch in a commit of its own, the child's document stating the ruling, and review seats and the campaign fix list let it through; because the maintainer ruled exactly that twice on one umbrella, and the own landing serves only children in flight; a size-keyed exemption stays rejected.
+- 2026-12-18: the closing review may correct the closed umbrella's statements of what landed, to wording the operator approves, never a mark; because one closing review dropped three such findings for want of a path.
 - 2026-12-07: a child's correction of its own entry, stated in its spec and changing nothing another entry waits on, rides its branch as a clarification does, and the redteaming fix list's rule names that exception; because the two texts read at odds, and one child's fix waves corrected a sentence of its entry that an operator decision had made false.
 - 2026-11-06: a clause-sized binding change keeps its own landing, no longer an open question in the backlog; because the need has one sighting and a child's clarification of its own entry already rides its branch.
 - 2026-11-05: the closing review's controller also reads the host's dispatch reference; because the review composes its seats from the dispatch composition and nothing sent it to the reference.

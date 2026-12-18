@@ -407,8 +407,8 @@ worktree. (Basis: judgment, accepted by the maintainer.)
   forensic record, and durable knowledge goes to documentation (§ Why).
   The rejection covers a feature's spec once its feature ships. An
   umbrella is edited in place after it lands, because it holds an open
-  effort's current state, and is frozen once it closes
-  (`docs/decisions/umbrellas.md`).
+  effort's current state, and is frozen once it closes, but for its
+  closing review's corrections (`docs/decisions/umbrellas.md`).
 - **A configuration file under `.crucible/`**: no repository crucible
   ran on ever used one, and instruction files already outrank skills
   (§ Why).
