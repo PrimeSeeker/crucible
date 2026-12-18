@@ -39,8 +39,9 @@ binding content (in a spec what
 inter-task contracts and a task's Contract and Acceptance), and MINORs
 whose fix corrects or deletes a statement of fact their evidence shows
 false, wherever it sits; a
-child's fix list changes no umbrella content but a clarification or
-correction of its own entry (`docs/decisions/umbrellas.md`). Deferral markers,
+child's fix list changes no umbrella content but what
+`skills/brainstorming/references/umbrella-children.md` § Edits lets ride
+its branch (`docs/decisions/umbrellas.md`). Deferral markers,
 adopted improvements, operator rulings and contained amendments ride it
 as before. Any other MINOR the controller accepts lands in Interfaces &
 boundaries where it names missing non-local mechanism, else takes
