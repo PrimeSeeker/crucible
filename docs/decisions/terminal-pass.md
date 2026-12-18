@@ -299,8 +299,17 @@ trace). (Basis: measured.)
   (§ Why).
 - **A standing-stance line below the threshold** (§ Why).
 - **A pass or fail verdict on the record** (§ Why).
+- **A fourth reported kind, a ruling whose stated reason misstates the
+  seat it answers**: proposed after a plan-phase pass on one code
+  project (2026-12-13) could relay such a ruling only in its hand-back.
+  It would partly reverse reporting three kinds only (§ What the pass
+  reports), and in its one instance the ruling stood on its other
+  reason, changing nothing. (Basis: judgment, the controller's, accepted
+  by the maintainer, 2026-12-18.)
 
 ## Changes
+
+- 2026-12-18: a fourth reported kind, a ruling whose stated reason misstates the seat it answers, is listed as rejected, since it would partly reverse the 2026-11-19 filter and its one instance changed nothing. No position changes.
 
 - 2026-12-01: the outcomes of the read of 2026-11-30 are recorded: 2 MAJORs in 11 spec first passes; record corrections in 8 of 10 campaigns' first passes, 15 in all against 63 in 20 of 22 before, with their kinds and what the flagged ones led to, one flagged stop correction met with a round never put to the operator; and no BLOCKER or MAJOR from a second read. No position changes.
 - 2026-11-24: the pass's place rests on its record check and on its being the one read of the last wave, no longer on its re-read's count of 2026-10-12 (a BLOCKER or MAJOR after the stop in 27 of 74 campaigns); because in the re-audit its first reads found one MAJOR in 22 spec first passes, while its record corrections changed what happened next in 5 of 21 campaigns. No process changes.

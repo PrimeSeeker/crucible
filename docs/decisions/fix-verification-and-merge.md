@@ -104,8 +104,10 @@ rejected, parked or partly-applied BLOCKER or MAJOR with its ruling, in
 words; the controller checks that coverage against the merged list
 before recording the readout, and nothing checks it afterwards. Beyond its
 quoted questions, the delivered readout carries no merged-list,
-seat-finding or question id.
-Those go in the record-only trace after it: in a numbered round record
+seat-finding or question id. A readout carrying a decision ask quotes,
+before its asks, the first line of each of the round's seats' verdicts
+(§ Readouts and the trace).
+Ids go in the record-only trace after it: in a numbered round record
 and the plan record, each decision ask's merged-list ids, which the
 terminal pass reads (`skills/redteaming/references/round-record.md` § Round
 record format, field 8). The operator receives the recorded readout word
@@ -791,6 +793,31 @@ were written through the shell just before delivery, so only the
 transcripts show what was sent. (Basis: measured, the classes a reader's
 judgment.)
 
+From 2026-12-18 a readout carrying a decision ask quotes, before the
+asks, the first line of the `## Verdict` of every seat of the round
+(`skills/redteaming/references/round-readout.md`). On one code project a
+round readout (2026-12-13) put the controller's own judgment, cutting
+one half of a design, to the operator as what the review had found,
+while two of the round's three seats had closed with verdicts that the
+design was sound or fit to plan after corrections; the operator answered
+before the terminal pass caught it, and the ask was put again. A wording
+test rebuilt that round, and a second case (2026-12-15, an ask that had
+dropped half of an earlier premise finding), as readout-writing tasks:
+five fresh writers per case on today's reference and five on the new
+text, every readout read by hand. In the first case 4 of 5 readouts on
+today's text presented the cut as the review's finding and 1 of 5 let
+the operator see the seats' verdicts; with the sentence, 0 of 5 and 5 of
+5, four of the five also setting the verdicts against the cut in the
+ask's case against it. The key findings kept their leaning headline in
+four of the five, and all ten readouts still described one seat's
+finding as an argument against the half it proposed a fix for, so the
+terminal pass stays the check on the controller's account. Readouts
+carrying the sentence ran 16 to 19% longer. The second case did not
+reproduce under today's reference (0 of 5, one partial), so its
+companion sentence is not written (§ Rejected). (Basis: measured, for
+the test; judgment, the controller's proposal approved by the
+maintainer, for the rule and its reach to the round's own seats.)
+
 ## Rejected
 
 - **An agent applying fix waves** (§ Why), unless a re-open condition
@@ -830,8 +857,27 @@ judgment.)
   toward a rewrite (§ Repeat hits). It returns with a failure a test
   reproduces. (Basis: measured; judgment, on the condition the maintainer
   approved beforehand, 2026-12-03.)
+- **A premise ask quoting its finding's `## Index` claim in every readout
+  carrying it**: under test today's reference did not reproduce the
+  recorded failure it was to prevent, an ask dropping half of the
+  premise it restated (0 of 5, one partial; § Readouts and the trace).
+  It returns with a failure a test reproduces. (Basis: measured;
+  judgment, on the condition the maintainer approved beforehand,
+  2026-12-18.)
+- **Quoting the claim of every seat finding an ask turns on**: the first
+  case's ask turned on one merged entry of 16 seat findings, none of
+  whose claims showed the lean; the seats' verdict lines did. (Basis:
+  judgment, the controller's, approved by the maintainer with the
+  revised design, 2026-12-18.)
+- **Verdict lines from every round an ask's findings come from**: an ask
+  carried from an earlier round pulls in that round's seats too, and
+  four of five writers under test flagged lines they could not quote;
+  the round that first raises an ask quotes its own. (Basis: measured,
+  for the friction; the maintainer's choice, 2026-12-18.)
 
 ## Changes
+
+- 2026-12-18: a round readout carrying a decision ask quotes, before the asks, the first line of the `## Verdict` of every seat of the round; because on one code project a readout put the controller's cut of half a design to the operator as the review's finding against two seats' verdicts, and under test the sentence moved such readouts from 4 of 5 to 0 of 5. Its companion, a premise ask quoting its finding's claim, is listed as rejected, today's reference not reproducing that failure.
 
 - 2026-12-10: a fix list takes a MINOR whose fix corrects or deletes a statement of fact its evidence shows false, wherever the statement sits; because two features' controllers on one code project took such MINORs as recorded departures, every seat of the next panel finding the sentence again, and the branch review's triage, which judges a deferred MINOR by its effect on the code, would leave a false sentence in a shipped spec (§ Small fix lists).
 - 2026-12-07: the blind verifier's card takes a pointer to the project's rules for every seat, and its fix list and diff may come as files where too long to paste; because a controller had to add the rules after a card forbidding other input, and a round's diff did not fit a dispatch.
