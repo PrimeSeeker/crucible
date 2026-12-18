@@ -8,7 +8,7 @@
 
 **Binding through one line.** A child names its umbrella in a line of its preamble, and through that line its own entry and the umbrella's Constraints & invariants and firm decisions bind it, up the chain of umbrellas, each read where it lives (`skills/brainstorming/references/umbrella-children.md` § Children). What binds, the umbrella included, is stated once for controllers (`skills/subagent-driven-development/references/review-terms.md` § What binds in a spec) and once for seats, by splice (`skills/subagent-driven-development/references/seat-rules.md` § What binds). The umbrella's Intent is protected as the child's own is (`skills/subagent-driven-development/references/seat-rules.md` § Premise findings, § Binding changes).
 
-**Edited by weight until it closes.** Lightly held edits ride a child's branch; a binding change, to a firm decision or to what the Intent asks for included, goes to the operator and lands on a branch of its own, and a child's controller never confirms a change to umbrella content itself, however contained it looks (`skills/brainstorming/references/umbrella-children.md` § Edits and § Under an umbrella; `skills/redteaming/references/flip-paths.md` § The containment test).
+**Edited by weight until it closes.** Lightly held edits ride a child's branch; a binding change, to a firm decision or to what the Intent asks for included, goes to the operator and lands on a branch of its own, unless the child raising it is the only one in flight and the ruling takes no campaign, when it rides that child's branch in a commit of its own; a child's controller never confirms a change to umbrella content itself, however contained it looks (`skills/brainstorming/references/umbrella-children.md` § Edits and § Under an umbrella; `skills/redteaming/references/flip-paths.md` § The containment test).
 
 **Marks, not derived state.** Each entry carries its own mark, a child writing its own `landed` in the commit that lands it, and an umbrella has closed when its marks say so, read down the chain; from then it is frozen (`skills/brainstorming/references/umbrella-children.md` § Marks; `skills/brainstorming/references/umbrellas.md` § Closing).
 
@@ -187,11 +187,31 @@ check runs before each full-scope pass and fix wave, and the branch
 review's range is then measured from the recomputed merge base. (Basis:
 judgment, accepted by the maintainer, 2026-10-28.)
 
-A clause-sized binding change gets no exemption from that landing
-(2026-11-06). One feature needing two landings for one-clause edits is
-the one sighting, a child's clarification of its own entry already rides
-its branch, and only two umbrellas have run; a second sighting reopens
-it. (Basis: judgment, accepted by the maintainer.)
+A clause-sized binding change got no exemption from that landing
+(2026-11-06): one feature needing two landings for one-clause edits was
+the one sighting, and a second was to reopen it. (Basis: judgment,
+accepted by the maintainer.)
+
+The sightings that reopened it showed the test is not size. On one code
+project's umbrella the operator ruled twice, on 2026-12-06 and
+2026-12-11, that a one-sentence binding change ride the raising child's
+branch in a commit of its own: the first widened what the child's own
+entry asked, the second corrected a constraint naming the wrong child and
+withdrew a fit it had required. At neither was another child of the
+umbrella in flight, by the children's folder births and landed marks,
+and in the two of that project's umbrellas read by their dates the
+children ran one after another. The own landing serves children in flight; with none it
+protects nobody. Since 2026-12-18 a ruled change rides the raising
+child's branch where the ask names no other child in flight, the ruling
+takes no campaign and the child goes on, which a late split's does not.
+Seats learn of the ruling from the child's document, which states it,
+since none is handed the decision record. Two cases are accepted as they
+are: a sibling that starts while the change rides a branch not yet
+landed branches from a base without it, and nothing tells it; and a
+discarded child takes the change with it, the commit listed in the
+discard's confirmation. (Basis: measured, for the two rulings and who
+was in flight; judgment, the controller's proposal, accepted by the
+maintainer.)
 
 ### Marks
 
@@ -338,7 +358,7 @@ maintainer.)
 
 ## Rejected
 
-- **A clause-sized exemption from a binding change's own landing** (§ Binding changes off the child's branch).
+- **A clause-sized exemption from a binding change's own landing**: what the landing protects is children in flight, which size does not tell (§ Binding changes off the child's branch).
 - **A frozen parent amended from its children**, and **a frozen parent
   plus an amendment log**: both leave the reader merging texts (§ Why).
 - **One flat umbrella for the whole tree**, and **a depth cap** (§ Why).
@@ -363,6 +383,7 @@ maintainer.)
 
 ## Changes
 
+- 2026-12-18: a binding change the operator rules while the child raising it is the only one in flight, taking no campaign, rides that child's branch in a commit of its own, the child's document stating the ruling, and review seats and the campaign fix list let it through; because the maintainer ruled exactly that twice on one umbrella, and the own landing serves only children in flight; a size-keyed exemption stays rejected.
 - 2026-12-07: a child's correction of its own entry, stated in its spec and changing nothing another entry waits on, rides its branch as a clarification does, and the redteaming fix list's rule names that exception; because the two texts read at odds, and one child's fix waves corrected a sentence of its entry that an operator decision had made false.
 - 2026-11-06: a clause-sized binding change keeps its own landing, no longer an open question in the backlog; because the need has one sighting and a child's clarification of its own entry already rides its branch.
 - 2026-11-05: the closing review's controller also reads the host's dispatch reference; because the review composes its seats from the dispatch composition and nothing sent it to the reference.
