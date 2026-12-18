@@ -17,7 +17,7 @@ At every round close the readout carries these items and nothing else:
 
 An item is omitted only where its line says, and then dropped, not narrated as absent.
 
-Beyond the quoted questions, the delivered readout carries no internal id (merged-list, seat-finding or question); what other readers need from the ids goes in its **trace**, the record-only part after it (`round-record.md` § Round record format, field 8).
+Beyond the quoted questions and verdict lines, the delivered readout carries no internal id (merged-list, seat-finding or question); what other readers need from the ids goes in its **trace**, the record-only part after it (`round-record.md` § Round record format, field 8).
 
 Readout coverage is yours: after you, only the terminal pass checks it, for carried questions. Before recording, check the readout against the merged list and `## Question dispositions`. Then record the readout and its trace in the round record's `## Round readout`, write `state: readout`, and deliver the recorded readout word for word, less its trace; delivery closes the round.
 
