@@ -52,7 +52,8 @@ log (`docs/decisions/decision-records.md`). The maintainer chose it
 from three options an agent proposed, the other two being a frozen
 parent amended from its children and a frozen parent plus an amendment
 log. It closes and freezes like a shipped spec once nothing under it is
-open. (Basis: judgment, accepted by the maintainer, 2026-10-27.)
+open, but for its closing review's corrections (§ Corrections at the
+close). (Basis: judgment, accepted by the maintainer, 2026-10-27.)
 
 ### Recursion and flat folders
 
