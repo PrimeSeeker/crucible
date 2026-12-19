@@ -452,8 +452,8 @@ one project; the runs judge the brief, not whether the seat then builds
 the stand-in; one reader, not blind; each run had the records laid out,
 which a controller under load must find; and the symptoms clause was not
 run on the process-kill case. A check firing at a round's merge without
-the controller noticing the repeat, which the backlog item also asked
-for, was not weighed apart: when a fresh look fires stays with the
+the controller noticing the repeat, which the backlog item on paper
+rounds that this change resolved also asked for, was not weighed apart: when a fresh look fires stays with the
 router's signs (above, 2026-11-24). The seat's own agents are delegation its
 assignment grants (`docs/decisions/instruments.md` § No delegation);
 whether a seat on Codex can start them is unverified. (Basis: measured,
