@@ -353,7 +353,8 @@ round's fix adds or re-shapes never meets this step; a fresh look's
 mandate runs that side (`docs/decisions/model-roles-and-effort.md`
 § A fresh look).
 (Basis: measured, 2026-12-19, thirty runs scored by hand against a key
-written before the first returned; judgment, for shipping the clause, an
+written before the first returned, and 2026-12-20, a blind re-score of
+them; judgment, for shipping the clause, an
 agent's proposal accepted by the maintainer, 2026-12-19.)
 
 ## Rejected
