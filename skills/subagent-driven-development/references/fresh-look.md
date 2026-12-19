@@ -2,7 +2,7 @@
 
 A read-only seat that challenges the work's assumptions and mines it for new ideas. It replaces no seat and escalates nothing.
 
-**Dispatch.** Read `skills/subagent-driven-development/references/dispatch-composition.md` and your adapter's `skills/using-crucible/references/<runtime>-dispatch.md`. Compose one seat on the alternate role with the composition's seven items, item 4 pointing at the request or draft where no binding artifact exists yet, item 7 granting the stand-in's agents below. Its window takes the composition's status check. Its prompt also holds:
+**Dispatch.** Read `skills/subagent-driven-development/references/dispatch-composition.md` and your adapter's `skills/using-crucible/references/<runtime>-dispatch.md`. Compose one seat on the alternate role with the composition's seven items, item 4 pointing at the request or draft where no binding artifact exists yet, item 7 granting the stand-in's agents below and naming the model the step's real run takes. Its window takes the composition's status check. Its prompt also holds:
 
 - the goal, and the artifact or code at issue;
 - what looks wrong: the symptoms, never your diagnosis or preferred fix, among them each mechanism the shape rests on that exists only as text, no run having shown it;
