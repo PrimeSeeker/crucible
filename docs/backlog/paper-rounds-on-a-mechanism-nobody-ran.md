@@ -43,9 +43,9 @@
   as a prototype and ran it on the project's real and generated inputs,
   and the campaign closed without a fourth round. No mechanism was
   overturned after code.
-- The maintainer kept this side open when the brainstorm clause shipped
-  (2026-12-19): "there might be post-brainstorm mechanisms built
-  reactively".
+- The maintainer kept this side open, B being this campaign side
+  (2026-12-19): "I'd keep B (there might be post-brainstorm mechanisms
+  built reactively, no?)".
 
 ## Follow-up
 
