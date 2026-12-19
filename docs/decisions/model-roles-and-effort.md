@@ -424,6 +424,39 @@ the fresh look coming one or two hits after its sign, a second patch to
 one passage, in four code features and one of crucible's own. (Basis:
 measured; the notes the controllers' own.)
 
+The look's brief names, among the symptoms, each mechanism the shape
+rests on that exists only as text, and its mandate builds and runs a
+stand-in of such a step (2026-12-19). The brainstorm measures a step no
+run has shown (`docs/decisions/the-spec.md` § Why, The premise), but a
+mechanism a round's fix adds or re-shapes never meets that step. In one
+code project's campaigns, rounds raised majors against the text the round
+before had written for such a mechanism, a process-kill routine in one
+and a new reading of a text in another, until a fresh look built a toy or
+prototype and ran it; the process-kill toy settled that mechanism's
+design, not its time bound. The look that built the first toy had been
+invited to by the controller's own brief, which `fresh-look.md` did not
+ask for. A wording test rebuilt those two campaigns at round 2's merge,
+where the repeat stood: each run one fresh agent on one host's default
+model, playing the controller from the records, the artifact and the
+project's code at that revision, five runs per case and variant, scored
+by hand against a key written before the first run returned. A hit put a
+stand-in run of the mechanism the findings hit before the artifact's next
+review, in the controller's own steps or a seat's brief. On the
+process-kill routine the earlier text scored 2 of 5, both probing one
+link of their own fix, and the mandate sentence alone 5 of 5. On the
+reading the earlier text scored 0 of 5, every run sending a fresh look
+with no run in its brief; the mandate sentence alone 1 of 5, three runs
+pointing at the mandate without naming a run; with the symptoms clause
+as well 4 of 5, the fifth aiming its look at another passage. The limits:
+one project; the runs judge the brief, not whether the seat then builds
+the stand-in; one reader, not blind; each run had the records laid out,
+which a controller under load must find; and the symptoms clause was not
+run on the process-kill case. The seat's own agents are delegation its
+assignment grants (`docs/decisions/instruments.md` § No delegation);
+whether a seat on Codex can start them is unverified. (Basis: measured,
+2026-12-19, 25 runs; judgment, for shipping both clauses, the
+controller's proposal accepted by the maintainer, 2026-12-19.)
+
 ### Effort
 
 The rule is the maintainer's, from the 2026-10-13 campaign: "if we want
@@ -506,6 +539,7 @@ operator's config key.
 
 ## Changes
 
+- 2026-12-19: a fresh look's brief names, among the symptoms, each mechanism the shape rests on that exists only as text, and its mandate builds and runs a stand-in of such a step, a toy or fresh agents of its own; because campaign rounds argued on paper over mechanisms a round's fix had re-shaped until a fresh look ran one, and under test the two clauses moved controllers' briefs to a stand-in run where the earlier text did not (§ A fresh look).
 - 2026-12-17: at a model release each role moves by default to the newest qualifying model of its line, an edit to the host map alone, and a departure from that default, a model kept included, adds a `## Changes` line with its basis, no paragraph; because the maintainer ruled the default, and the two moves before it had each taken a paragraph against `docs/dual-runtime.md` (§ Strong models, named by role).
 - 2026-12-12: Codex's alternate role moves to `gpt-6.3-astra`, at the maintainer's request; because Codex's list now puts that model first and labels `gpt-6.2-astra` previous generation, which the floor excludes.
 - 2026-12-10: Codex's default and alternate roles move to `gpt-6.2-sol` and `gpt-6.2-astra`, which ends the floor's exception, on the maintainer's rulings; because in one code project's campaigns the 6.2 seat raised several times the 6.1 seat's findings, blind judges found the changes its lone findings led to no more overbuilt than the Claude seats', and the gate check of 2026-11-27 measured a session's own model, which no role sets.

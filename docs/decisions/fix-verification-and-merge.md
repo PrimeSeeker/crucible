@@ -864,6 +864,17 @@ and keeping the ids a quoted line carries.)
   toward a rewrite (§ Repeat hits). It returns with a failure a test
   reproduces. (Basis: measured; judgment, on the condition the maintainer
   approved beforehand, 2026-12-03.)
+- **A stand-in run at fix authoring**, for a fix that adds or re-shapes
+  a mechanism no run has shown: rebuilt at round 1's merge of the one
+  campaign whose fix had deferred such a probe "to before the plan", all
+  five controller runs on today's text planned fresh agents as the
+  stand-in before the fix list froze, most citing the brainstorm's
+  stand-in clause, which that campaign predates. The two campaigns
+  where rounds re-shaped such a mechanism take a fresh look instead
+  (`docs/decisions/model-roles-and-effort.md` § A fresh look). It
+  returns with a failure a test reproduces. (Basis: measured,
+  2026-12-19, five runs scored by hand; judgment, on the condition the
+  maintainer approved beforehand, 2026-12-19.)
 - **A premise ask quoting its finding's `## Index` claim in every readout
   carrying it**: under test today's reference did not reproduce the
   recorded failure it was to prevent, an ask dropping half of the
@@ -886,6 +897,7 @@ and keeping the ids a quoted line carries.)
 
 ## Changes
 
+- 2026-12-19: a stand-in run at fix authoring, for a fix that adds or re-shapes a mechanism no run has shown, is listed as rejected; because rebuilt at the merge where a real campaign had deferred such a probe, today's text planned the stand-in in five runs of five.
 - 2026-12-18: a round readout carrying a decision ask quotes, before the asks, the first line of the `## Verdict` of each seat of the round that reported, any id in it kept, a phase's close quoting none; because on one code project a readout put the controller's cut of half a design to the operator as the review's finding against two seats' verdicts, and under test the sentence moved such readouts from 4 of 5 to 0 of 5. Three alternatives are listed as rejected: a premise ask quoting its finding's claim, today's reference not reproducing that failure; quoting the claim of every finding an ask turns on, which did not show the lean; and verdict lines from every round an ask reaches, which pulled in rounds a carried ask came from.
 
 - 2026-12-10: a fix list takes a MINOR whose fix corrects or deletes a statement of fact its evidence shows false, wherever the statement sits; because two features' controllers on one code project took such MINORs as recorded departures, every seat of the next panel finding the sentence again, and the branch review's triage, which judges a deferred MINOR by its effect on the code, would leave a false sentence in a shipped spec (§ Small fix lists).

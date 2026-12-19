@@ -31,6 +31,6 @@ terminal pass's mandate that each invariant bounding a resource (time,
 memory, calls) while requiring work whose size the input sets says which
 half gives way on a large input. Against it: one instance, and the
 terminal pass's mandate list grows. Related:
-`paper-rounds-on-a-mechanism-nobody-ran.md` (a toy settled the same
-mechanism's design, not its bound) and
+`docs/decisions/model-roles-and-effort.md` § A fresh look (a toy
+settled the same mechanism's design, not its bound) and
 `passes-past-the-wave-cap-are-unbounded.md` (the passes this bound took).

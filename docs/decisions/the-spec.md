@@ -345,8 +345,9 @@ case the clause runs planned nine to eighteen stand-in agent runs, a
 cost a brainstorm meeting such a step now carries. The scoring was by
 one reader and not blind, the outputs naming their runs and quoting the
 clause, and no run tested a design with no unshown step. A mechanism a
-round's fix adds or re-shapes never meets this step, so the campaign
-side stays open (`docs/backlog/paper-rounds-on-a-mechanism-nobody-ran.md`).
+round's fix adds or re-shapes never meets this step; a fresh look's
+mandate runs that side (`docs/decisions/model-roles-and-effort.md`
+§ A fresh look).
 (Basis: measured, 2026-12-19, thirty runs scored by hand against a key
 written before the first returned; judgment, for shipping the clause, an
 agent's proposal accepted by the maintainer, 2026-12-19.)

@@ -221,7 +221,13 @@ stated on codex-cli 0.146.1, so no flow selects it
 (`skills/using-crucible/references/codex-dispatch.md`). Work that needs
 fresh agents, such as a skill evaluation, goes back to the controller
 (`docs/decisions/task-loop.md`). (Basis: judgment, accepted by the
-maintainer; external, for Codex's description of `ultra`.)
+maintainer; external, for Codex's description of `ultra`.) One
+assignment grants it: a fresh look may give a step no run has shown to
+fresh agents of its own as a stand-in, since running the step is part of
+what it is dispatched for
+(`docs/decisions/model-roles-and-effort.md` § A fresh look). (Basis:
+judgment, the controller's proposal accepted by the maintainer,
+2026-12-19.)
 
 Crucible's seat agents carry no limit on the dispatch tool, and Claude Code lets a
 subagent dispatch its own, up to three layers below the main conversation
@@ -590,6 +596,7 @@ judgment, accepted by the maintainer.)
 
 ## Changes
 
+- 2026-12-19: a fresh look's assignment grants it fresh agents of its own as a stand-in for a step no run has shown; because its mandate now runs such a step, and the no-delegation item stands unless an assignment grants it.
 - 2026-12-08: a blind read of four reads the seat templates leave to their seats is recorded, with its two lessons, and the maintainer's ruling keeping the implementer's § Premise findings; no position changes, since no comparison settled a pointer.
 - 2026-12-07: seat text is not split further by case, on two counts: about a tenth of what a dispatch carries depends on the dispatch, and across 1,815 seats most event-keyed sections show routinely in a seat's output while the reads a template leaves to its seat were made about half the time; because the maintainer asked whether a finer split could offset the seats' growth.
 - 2026-12-07: § Report file has a seat whose host asks for the full report in its reply write the file first all the same and reply as its template asks; because a seat resolved that conflict by dropping the file.
