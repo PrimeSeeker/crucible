@@ -2,31 +2,25 @@
 
 ## Observation
 
-- The brainstorm measures the premise "where a context-gathering probe
-  can", before the spec (`skills/brainstorming/SKILL.md` § The
-  dialogue, Presenting the design). The premise is the observation the
-  feature rests on. Nothing asks the same of a mechanism the design
-  proposes, where its first link is an agent's behaviour nobody has
-  seen.
+- The brainstorm now measures a step no run has shown, in the premise or
+  in a mechanism the design proposes, on a stand-in where the real run
+  costs (`crucible:brainstorming` § The dialogue, Presenting the design;
+  the wording test that rebuilt the three cases below:
+  `docs/decisions/the-spec.md` § Why, The premise). Nothing asks the same
+  during a campaign, of a mechanism a round's fix adds or re-shapes,
+  which the brainstorm never saw.
 - On one code project's spec campaign (2026-12-13, three numbered
   rounds) the design had two halves. One rested on an agent doing a
   thing no run had shown: attaching a usable search to a defect it
-  filed. The brainstorm judged that only a paid run could show it;
-  round 1's fix deferred the probe to "before
-  the plan".
-- Rounds 1 and 2 each found the search unsound, round 2 in the shape
-  round 1's fix gave it. The half was then cut from the spec, to be
-  designed as a feature of its own starting from running code; round 3
-  reviewed the other half only.
-- After the campaign, a free probe (three agents given a search) and a
-  toy on a throwaway model answered questions the rounds had argued:
-  what such an agent writes, and which of the existing code paths carry
-  its result correctly. The probe the brainstorm judged impossible was
-  possible, on a stand-in.
-- The other half, which rested on counts a single offline run could
-  take, was reshaped too: round 1's fix moved one of its mechanisms,
-  and round 3 found the new place conflicting with an older decision
-  record (`brainstorm-missed-an-open-backlog-item.md`).
+  filed. Round 1's fix deferred the probe to "before the plan". Rounds 1
+  and 2 each found the search unsound, round 2 in the shape round 1's
+  fix gave it. The half was then cut from the spec, to be designed as a
+  feature of its own starting from running code. After the campaign, a
+  free probe (three agents given a search) and a toy on a throwaway
+  model answered questions the rounds had argued. The other half was
+  reshaped too: round 1's fix moved one of its mechanisms, and round 3
+  found the new place conflicting with an older decision record
+  (`brainstorm-missed-an-open-backlog-item.md`).
 - On another feature of the same project (2026-12-14), the spec
   campaign's round 2 raised the third consecutive major finding on a
   process-kill mechanism's text, each against the previous round's fix.
@@ -42,24 +36,26 @@
   new reading of a text, built from existing functions. Each round found
   a major in the text the round before had written for it (round 1 one
   of its input cases, round 2 the change round 1's fix called for, round
-  3 that change again). The fresh-look trigger (a second patch to one
-  passage) fired at round 2's merge and was acted on only after round 3:
-  the fix list's repeat-hits rule
+  3 that change again). The fresh-look trigger fired at round 2's merge
+  and was acted on only after round 3: the fix list's repeat-hits rule
   (`skills/redteaming/references/fix-application.md`) runs only where
   the controller notices the repeat. A fresh look then built the reading
   as a prototype and ran it on the project's real and generated inputs,
   and the campaign closed without a fourth round. No mechanism was
   overturned after code.
+- The maintainer kept this side open when the brainstorm clause shipped
+  (2026-12-19): "there might be post-brainstorm mechanisms built
+  reactively".
 
 ## Follow-up
 
-Weigh a clause in the brainstorm's premise step: probe a mechanism's
-first link that no run has shown (an agent's behaviour, a new reading of
-a text) as the premise is probed, on a stand-in where the real one costs.
-The 2026-12-13 case says the stand-in part carries the weight: the
-brainstorm there had judged the probe impossible, so a clause asking only
-for a free probe would not have fired. A clause of that shape was
-drafted on 2026-12-17 beside the premise's route clause and not written:
-it rode in that wording test's variant runs, but no case was built to
-score it. A wording test can rebuild the 2026-12-13 brainstorm from its
-original design. All three instances are from one project.
+The next feature in order: weigh a campaign-side trigger, at a round's
+merge, where a fix adds or re-shapes a mechanism whose first link no run
+has shown, or where a passage takes its second patch: the mechanism is
+probed on a stand-in (a toy, a prototype, fresh agents given the prompt)
+before the next round, as a check that runs without the controller
+having to notice the repeat. Start from the second and third cases,
+rebuilt at their round-2 merge, against today's text; the earlier rules
+on fixes that add (`docs/decisions/fix-verification-and-merge.md`
+§ What a fix adds, § Repeat hits) were tested and not written, so a
+control comes first. All three instances are from one project.
