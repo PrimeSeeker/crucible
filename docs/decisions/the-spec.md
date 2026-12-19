@@ -22,7 +22,7 @@
 
 **A break is stated.** A landing that leaves the base unable to do what it did, or a path someone can reach failing, says so in its Intent; the operator sees it at the design presentation and again before the landing, and the branch reviewer labels an unstated one that follows from what the branch sets out to do, which is restored to what the base did with the operator told, where that gives up nothing they approved, and is otherwise put to them (`crucible:brainstorming § Spec contract`; `skills/subagent-driven-development/references/finish.md`; `skills/requesting-code-review/code-reviewer.md` § What to Check; `crucible:requesting-code-review § The branch-review loop`). A permanent removal counts, stated as permanent. Work nobody can reach yet is not a break.
 
-**The premise is stated.** The design presentation and the Intent, a lane note's included, state the observation a feature rests on and whether it was measured; a measurement a context-gathering probe can take runs before the design is presented, on each production route that reaches the behaviour, naming any not measured, and a paid or production-touching one is a decision ask (`crucible:brainstorming § The dialogue`, § Spec contract).
+**The premise is stated.** The design presentation and the Intent, a lane note's included, state the observation a feature rests on and whether it was measured; a measurement a context-gathering probe can take runs before the design is presented, on each production route that reaches the behaviour, naming any not measured, and a paid or production-touching one is a decision ask; a step no run has shown, in the premise or in a mechanism the design proposes, is measured the same way, on a stand-in where the real run costs (`crucible:brainstorming § The dialogue`, § Spec contract).
 
 ## Why
 
@@ -320,6 +320,37 @@ against a key written before the first returned; judgment, for shipping
 the clause alone, an agent's proposal accepted by the maintainer,
 2026-12-17.)
 
+A step no run has shown, in the premise or in a mechanism the design
+proposes, is measured the same way, on a stand-in where the real run
+costs. In three spec campaigns of one code project (2026-12-13 and
+2026-12-14) the rounds argued on paper over such a step (an agent's
+behaviour, a process-kill routine, a new reading of a text), raising
+repeated majors against the text the round before had written; each was
+settled after the fact by a cheap stand-in, a few fresh agents or a toy
+or prototype run locally, and in the first the brainstorm had judged
+that only a paid run could show it. A wording test rebuilt the three
+brainstorms at the design presentation, each from its design as drafted
+before its campaign with its own not-measured verdicts cut, against the
+project's code at the brainstorm's base: five fresh agents per case and
+variant, each given the whole skill, all on one host's default model. A
+run scored a hit where it put a probe of the unshown step, runnable in
+the session, before the presentation. The earlier text scored 0 of 15:
+on the first case four runs left the step to a paid run, three of them
+rejecting a stand-in as settling nothing about the real route, and one
+offered a stand-in as optional; on the other two every run measured the
+code the design replaces, or ran the new reading only as a yardstick,
+without testing the proposed mechanism. The clause scored 13 of 15 (5, 4
+and 4), the other two measuring as the earlier text did. On the first
+case the clause runs planned nine to eighteen stand-in agent runs, a
+cost a brainstorm meeting such a step now carries. The scoring was by
+one reader and not blind, the outputs naming their runs and quoting the
+clause, and no run tested a design with no unshown step. A mechanism a
+round's fix adds or re-shapes never meets this step, so the campaign
+side stays open (`docs/backlog/paper-rounds-on-a-mechanism-nobody-ran.md`).
+(Basis: measured, 2026-12-19, thirty runs scored by hand against a key
+written before the first returned; judgment, for shipping the clause, an
+agent's proposal accepted by the maintainer, 2026-12-19.)
+
 ## Rejected
 
 - **Carriage**: copying the spec's [LOAD-BEARING] decisions into a plan's
@@ -354,6 +385,7 @@ the clause alone, an agent's proposal accepted by the maintainer,
 
 ## Changes
 
+- 2026-12-19: a step no run has shown, in the premise or in a mechanism the design proposes, is measured as the premise is, on a stand-in where the real run costs; because three campaigns argued on paper over such a step that a cheap stand-in later settled, and a wording test showed the clause putting the probe before the presentation where the earlier text did not.
 - 2026-12-17: the premise is measured on each production route that reaches the behaviour, naming any not measured; because a probe at the one layer an incoming item named was taken for every route, and a wording test showed the clause finding the layer in front where the earlier text did not.
 - 2026-12-17: an unstated break restored to what the base did, where that gives up nothing the operator approved, is a fix they are told of, no longer a ruling they give; because its repair only puts back what nobody chose to change (`docs/decisions/branch-review.md` § Purposes in place of lists).
 - 2026-12-01: the outcome of the read of 2026-11-30 for the request is recorded: lane requests on rc.3 quoted the approved option, and on rc.1 held only the operator's words on 3 of 5 code lanes. No position changes.
