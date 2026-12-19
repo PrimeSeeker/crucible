@@ -344,7 +344,11 @@ and 4), the other two measuring as the earlier text did. On the first
 case the clause runs planned nine to eighteen stand-in agent runs, a
 cost a brainstorm meeting such a step now carries. The scoring was by
 one reader and not blind, the outputs naming their runs and quoting the
-clause, and no run tested a design with no unshown step. A mechanism a
+clause, and no run tested a design with no unshown step. A blind
+re-score (2026-12-20), by a fresh agent given only the key and the
+outputs under shuffled names with the skill's text stripped from both
+arms, reproduced the hits once two rows it had swapped were corrected
+(`docs/decisions/authoring-crucible.md` § writing-skills). A mechanism a
 round's fix adds or re-shapes never meets this step; a fresh look's
 mandate runs that side (`docs/decisions/model-roles-and-effort.md`
 § A fresh look).
@@ -386,6 +390,7 @@ agent's proposal accepted by the maintainer, 2026-12-19.)
 
 ## Changes
 
+- 2026-12-20: the 2026-12-19 wording test's hits stand on a blind re-score as well as the hand scoring; because the record called that scoring not blind, and a fresh agent scoring blind against the same key matched the hand scores once two swapped rows were corrected.
 - 2026-12-19: a step no run has shown, in the premise or in a mechanism the design proposes, is measured as the premise is, on a stand-in where the real run costs; because three campaigns argued on paper over such a step that a cheap stand-in later settled, and a wording test showed the clause putting the probe before the presentation where the earlier text did not.
 - 2026-12-17: the premise is measured on each production route that reaches the behaviour, naming any not measured; because a probe at the one layer an incoming item named was taken for every route, and a wording test showed the clause finding the layer in front where the earlier text did not.
 - 2026-12-17: an unstated break restored to what the base did, where that gives up nothing the operator approved, is a fix they are told of, no longer a ruling they give; because its repair only puts back what nobody chose to change (`docs/decisions/branch-review.md` § Purposes in place of lists).

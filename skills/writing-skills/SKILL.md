@@ -63,7 +63,7 @@ Micro-test the wording before full scenario runs:
 1. One fresh agent per sample (a raw API call or a single-shot subagent), given the whole skill or template the guidance will live in and a task that invites the failure.
 2. Always include a no-guidance control; if it doesn't show the failure, don't write the guidance.
 3. Five or more repetitions per variant.
-4. Read every flagged match by hand, since template echoes and quoted counter-examples pass for hits; score programmatically if you like.
+4. Score against a key written before the first sample returns. Where scoring takes judgment, a fresh agent scores blind, given only the key and the outputs: neutral names in place of run names, in the text too, and every run of four or more words quoted from the skill or template replaced in every arm (a placeholder in one arm marks it). Beside each grade it quotes the line the grade rests on; check each quote is in the output its row names, as scorers swap rows. Read every flagged match by hand, since template echoes and quoted counter-examples pass for hits; score programmatically if you like.
 5. Variance is a signal: guidance that lands makes repetitions converge on one shape. If they diverge, the wording doesn't bind; tighten the form before adding words.
 
 Micro-tests check wording only; a discipline skill still needs a scenario evaluation.
