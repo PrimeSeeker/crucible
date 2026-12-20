@@ -262,8 +262,7 @@ The cost: such a MINOR raised by a terminal pass takes that pass's one
 further fix wave, with its verifier and second read, where before it was
 deferred; how often a pass raises one and nothing else a fix list takes
 was not measured. A MINOR against a plan's file census or a task's Files
-that shows an omission and no false statement is still deferred
-(`docs/backlog/plan-census-gaps-stay-deferred.md`). (Basis: measured,
+that shows an omission and no false statement is still deferred. (Basis: measured,
 for the two records and the count; judgment, accepted by the maintainer,
 for the rule; judgment, an agent's call the maintainer has not ruled on,
 for the rule holding at the terminal pass.)
