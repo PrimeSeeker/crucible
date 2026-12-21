@@ -57,12 +57,34 @@
   spec's own allowance, one parked to an open item. A hunch from it: the
   controller weighs how a run reaches a MAJOR (its reach) before it puts
   a wave past the cap to the operator.
+- On a fourth feature of the same project (2026-12-21), on a range that
+  grew to about 125 commits and 115 files, six passes and six waves ran,
+  both seats in every pass. The other-host seat staked a MAJOR in every
+  pass, eleven in all (three, two, two, two, one, one); each led to a
+  fix and none was disputed. The default-role reviewer staked none and
+  said ready to merge in all six.
+  - In waves 1 to 4 the controller amended the spec, each time with a
+    promise about a rarer fault of the feature's own failure handling,
+    and the next pass held the code to the promise's letter. By the
+    controller's reading, each of the four MAJORs staked past the cap
+    (passes 4 to 6) stood in what a wave had built or promised; one
+    needed a stored document no writer of the project produces, and was
+    fixed all the same.
+  - Waves 4 and 5 were opened by the operator's answers at the spent
+    cap. The second of those asks carried a stop rule, accepted with the
+    wave: after the sixth pass, only a finding of one named kind (one
+    that could let the feature's central check pass wrongly on an
+    ordinary run) earns another wave, and anything else is filed and the
+    branch lands. Pass 6's one MAJOR met the rule "narrowly", by the
+    controller's reading; wave 6 fixed it, its scoped re-review was
+    clean, and no seventh pass ran, on the controller's call under the
+    rule, said to the operator at the landing ask.
 - Related: `fresh-look-change-spends-the-last-wave.md` (how the cap's
   last wave was spent on this review and an earlier one).
 
 ## Follow-up
 
-Two candidates, each a hunch from one review:
+Three candidates, each a hunch from one review:
 
 - A pass after a wave opened past the cap reads the wave's diff and what
   it touches, unless the operator's answer asks for full scope. Against
@@ -76,6 +98,15 @@ Two candidates, each a hunch from one review:
   operator as a wave past the cap. Against it: the seat cannot always
   tell either, and each of the three dismissed findings still left an
   open item worth filing.
+- The first decision ask at the spent cap carries a stop rule: the kind
+  of finding that still earns a wave, named from what the feature must
+  not get wrong, with everything else filed. On the fourth review the
+  rule came with the second ask past the cap and the review ended one
+  pass later; until then the cap had only moved each wave's decision to
+  the operator. Against it: the controller words the rule and then reads
+  it, and on that review read the next MAJOR as meeting it, so it bounds
+  the review only as strictly as the controller reads it; and the pass
+  it saved is a full-scope read of the last wave that nobody made.
 
 A third, a definition of each severity keyed on what must change before
 landing (a defect on input the project meets, a requirement missed),
@@ -87,4 +118,5 @@ under the definition, treating any breach of binding text as a missed
 requirement, reachable or not. A lever on these passes, if there is one,
 is not in how severity is worded.
 
-Look for the pattern in other runs' records before changing the loop.
+All four reviews are one project's, with the same two seats. Look for
+the pattern in another project's records before changing the loop.
