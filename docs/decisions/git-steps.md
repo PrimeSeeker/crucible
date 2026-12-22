@@ -116,6 +116,7 @@ stop resolving once git collects them (`docs/decisions/records-and-workspace.md`
 
 ## Changes
 
+- 2026-12-22: crucible's own feature worktrees move from `.worktrees/` to `.claude/worktrees/` (`docs/decisions/worktrees.md` § Why, Crucible's own worktrees).
 - 2026-11-24: crucible's own repository brings a moved `master` into a feature branch by rebasing onto it, on the maintainer's word, accepting that a rebase leaves spec pins naming commits that never reach `master`.
 - 2026-11-24: finishing's local merge is a fast-forward, a refusal sending a moved base into the branch (merged, or rebased where the project prefers) before the result is tested; `git merge --abort` and the investigated red merge on the base went with it; because a conflict or a red merged result on the base surfaced where no review reads, and a red merge committed there had to be undone on the shared base (`docs/decisions/records-and-workspace.md`).
 - 2026-11-03: the worktree skill's single-invocation rule covers Steps 0–1 and its git fallback, no longer its setup and baseline steps, which run the project's own commands: a minor loss under the maintainer's compaction mandate.
