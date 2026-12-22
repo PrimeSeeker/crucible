@@ -2,12 +2,14 @@
 
 ## Procedure
 
-1. Inventory: list the file's rules as atomic items, every obligation, condition, format, ordering, pointer, rationale and example, each rated core, edge or support. For a file over a few hundred words, a completeness critic reads the file against the inventory and adds what it missed. Before any writing, the text's owner rules which items retire, and the inventory marks them.
+1. Inventory: list the file's rules as atomic items, every obligation, condition, format, ordering, pointer, rationale and example, each rated core, edge or support. On a branch, take them from the text at its merge base, marking each item the branch has already changed or retired on purpose, with its new form: a rule an earlier commit lost by accident then shows as missing. For a file over a few hundred words, a completeness critic reads that text against the inventory and adds what it missed. Before any writing, the text's owner rules which items retire, and the inventory marks them.
 2. One writer: for accreted text (tutorial passages, anecdotes, layered patches), it re-derives the file from the inventory without reading the original; for dense rule text, it line-edits.
 3. Blind check: a checker who does not open the original reads the rewrite against the inventory, marks each item present, weakened, missing or dropped, and lists what the rewrite adds. Dropped covers an item the inventory marks retired, a support item the rewrite does without, listed for the owner, and a rule the ledger below records as stated elsewhere; any other absence is missing.
 4. Repair and check again until no core or edge item is missing or weakened and each addition that adds or changes a rule is taken out or ruled on by the owner. The check after the last repair is the one that counts.
 5. Run the project's own checks after every write.
 6. Optionally, scenario questions drawn from the original, answered under the rewrite and graded only on core and edge items; read the partial grades by hand.
+
+Where the host loads the text by itself (an instruction or rules file), an agent can hold a copy it never opened. A writer or checker who must not see the original then takes its inputs from a folder outside any repository and runs as the **Agent without instruction files** your host's `skills/using-crucible/references/<runtime>-dispatch.md` names.
 
 Keep a ledger of the rules a rewrite drops as "stated elsewhere", naming where, and check each against that file before the pass ends. For several files in one pass, also read the whole set together at the end: two files can each drop a rule on the strength of the other.
 
