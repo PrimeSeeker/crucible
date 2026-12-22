@@ -128,8 +128,11 @@ print why. A skip is not a pass. The suite launches no model.
 
 ## Git
 
-- Work in a worktree under `.worktrees/` (gitignored), on a branch named for
-  the feature; never commit on `master` directly.
+- Work in a worktree under `.claude/worktrees/` (gitignored), created with
+  `git worktree add` from `master` on a branch named for the feature; never
+  commit on `master` directly. A Claude Code session then enters it
+  (`EnterWorktree`, its path as `path`), which keeps its agents' file edits
+  out of the main checkout, and leaves it (`ExitWorktree`, `keep`) to land.
 - One commit per logical change: a short subject, and a body saying what
   changed and why.
 - Land on `master` by merging the branch, and only on the operator's

@@ -45,6 +45,10 @@ existing branch deliberately, never forcing past it
 
 **Setup and baseline at SDD Setup.** Brainstorming runs Steps 0–1 only. SDD Setup runs project setup and the clean baseline from its own copy of the worktree skill's Steps 2–3 (`skills/subagent-driven-development/references/setup.md`), in the checkout it works from, unless that skill just ran them creating the worktree there, and records `Baseline: <result> at <sha7>` in the ledger; a resumed controller that finds the line skips both (`crucible:subagent-driven-development § Setup`). The git fallback is a reference of its own, read only where Step 1b runs (`skills/using-git-worktrees/references/git-fallback.md`).
 
+**Crucible's own worktrees.** This repository declares
+`.claude/worktrees/`, and a Claude Code session enters the worktree it
+made there (`AGENTS.md` § Git).
+
 ## Why
 
 ### Worktree first
@@ -67,8 +71,8 @@ a red-flag line together took its tests of the step from 2/6 passes to
 The bridge had gone out with the consent question, unrecorded, and came
 back on 2026-10-12 through the approved design message, so the operator
 is not asked twice. Its effect on today's tool text is unmeasured, and
-use gives no evidence either: crucible's own repository declares
-`.worktrees/`, which sends every creation to the git fallback. A
+use gives no evidence either: crucible's own repository declares a
+worktree directory, which sends every creation to the git fallback. A
 repository that declares a worktree directory but no preference now gets
 a one-line ask where it used to get a worktree by default. (Basis:
 external; judgment, accepted by the maintainer.)
@@ -115,6 +119,30 @@ no `info/` directory was not run: an append creates it or fails as a
 refused write. An agent's proposal, which the maintainer accepted. (Basis:
 measured, for the route; the maintainer's observation, for attended
 sessions; judgment, accepted by the maintainer.)
+
+### Crucible's own worktrees
+
+Claude Code loads a subdirectory's instruction files when an agent first
+opens a file there, and a worktree under `.worktrees/` is such a
+subdirectory to a session started in the main checkout. Of 264 subagents
+on this repository in the 14 days to 2026-12-22, 120 held both the main
+checkout's copy and the worktree's, a median of about 10,000 characters
+more. An agent opening a file in a worktree under `.claude/worktrees/`
+that its session had not entered held the main checkout's copy alone (one
+probe, Claude Code 2.1.355). (Basis: measured.)
+
+Entering is for the guard: the host refuses an entered session's agents a
+file edit in the main checkout (seen with the Write tool; a shell write was
+not tried), and starts them in the worktree. It does not give them the
+branch's instructions at once: nine agents of nine dispatched after
+entering started with the main checkout's copy, and two of two dispatched
+after a compaction or a resume with the branch's
+(2.1.354 and 2.1.355, five of the eleven in another project's records).
+That is accepted: the main checkout's rules are the ones in force until
+the branch lands, and a reviewer reads the branch's edits in the diff.
+From an entered worktree the host refuses git aimed at the main checkout,
+so the session leaves it to land. (Basis: measured; judgment, accepted by
+the maintainer, 2026-12-22.)
 
 ### Native tools named
 
@@ -169,6 +197,14 @@ On 2026-11-03 the two steps were copied into SDD's setup reference, and the git 
 - **Moving `EnterWorktree` and its siblings out of the shared skill** to
   keep host tool names in the adapters: the names are what lets an agent
   recognise a native tool (§ Why).
+- **The host's directory and entry call in the shared git fallback**, with
+  a step in finishing to leave an entered worktree: on Claude Code the
+  fallback seldom runs unless a project declares a directory, and the
+  host's refusal says what is wrong. A project that declares
+  `.worktrees/` keeps the second copy.
+- **A dispatch line naming the branch's instruction files as the ones that
+  bind**: the main checkout's rules are in force until the branch lands
+  (§ Why, Crucible's own worktrees).
 - **Setup and the baseline at brainstorming**: the suite run is worth
   its cost at execution, not before (§ Why).
 
@@ -184,6 +220,7 @@ On 2026-11-03 the two steps were copied into SDD's setup reference, and the git 
 
 ## Changes
 
+- 2026-12-22: crucible's own worktrees move from `.worktrees/` to `.claude/worktrees/`, entered on Claude Code, since the old place gave agents the instruction files twice and an entered worktree keeps their edits out of the main checkout.
 - 2026-11-05: a re-check still failing after the exclude, or a refused write, goes to the operator and nothing is created until they answer, since the sentence ran on to saying the exclusion held and Codex's sandbox refuses the write.
 - 2026-11-05: the fallback excludes a not-ignored directory in the clone's `info/exclude` from any checkout and commits nothing, and finishing's cleanup covers a declared directory, closing the two residuals kept from upstream.
 - 2026-11-03: the copy's size is dated to when it was made, since the per-file compaction cut both copies further.

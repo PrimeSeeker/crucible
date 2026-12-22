@@ -36,10 +36,11 @@ explicit request (`crucible:finishing-a-development-branch § Step 5:
 Execute Choice`, Option 2).
 
 **Crucible's own repository.** Contributors work on a feature branch in
-a worktree under `.worktrees/`, never commit on `master` directly, and
-land on `master` by merging, each landing on the maintainer's go-ahead,
-and bring a moved `master` into the branch by rebasing onto it (the Git
-section of `AGENTS.md`). Line endings are LF
+a worktree under `.claude/worktrees/`
+(`docs/decisions/worktrees.md` § Why, Crucible's own worktrees), never
+commit on `master` directly, and land on `master` by merging, each landing
+on the maintainer's go-ahead, and bring a moved `master` into the branch by
+rebasing onto it (the Git section of `AGENTS.md`). Line endings are LF
 (`docs/decisions/authoring-crucible.md`).
 
 ## Why

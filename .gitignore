@@ -8,7 +8,9 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Isolated feature workspaces (skills/using-git-worktrees default location)
+# Feature worktrees: this repository's (AGENTS.md, Git), and the default of
+# skills/using-git-worktrees
+.claude/worktrees/
 .worktrees/
 
 # NOTE: the per-feature workspace root (.crucible/) self-ignores via its own
