@@ -19,10 +19,12 @@ adapter, a pair of files under `skills/using-crucible/references/`:
   reads it from its path.
 - the **dispatch reference** (`claude-code-dispatch.md`,
   `codex-dispatch.md`): dispatch an instrument, a seat on another host,
-  resume an agent and select effort, and on Claude Code the report-name
-  filter and compaction. SDD,
-  redteaming and requesting-code-review read it when they start and again
-  after compaction.
+  resume an agent, select effort and the agent without instruction files,
+  and on Claude Code the report-name filter, searching the workspace and
+  compaction. SDD, redteaming and requesting-code-review read it when they
+  start and again after compaction; the compacting procedure
+  (`skills/writing-skills/compacting.md`) reads the agent without
+  instruction files there.
 
 The router's § Runtime reference defines the pair as the runtime adapter.
 An adapter maps operations and may not redefine workflow policy: a rule
@@ -253,6 +255,7 @@ preference.)
 
 ## Changes
 
+- 2026-12-22: the dispatch reference gains the agent without instruction files, read by the compacting procedure (`docs/decisions/authoring-crucible.md` § writing-skills).
 - 2026-12-10: telling Codex users to run the host map's models stays rejected for a changed reason; because the map's default and alternate roles moved to the 6.2 line (`docs/decisions/model-roles-and-effort.md`), on whose default the design gate failed, and the model it held on is one the map no longer names.
 - 2026-11-27: Codex as a host is labelled unmaintained, no longer experimental, and the seat started from Claude Code is named as the maintained use; because on the model Codex lists first since its 6.2 line the design gate failed in five sessions of six, the maintainer does not run Codex as a host and plans no further measurement, and telling users to run the host map's models was found inadequate.
 - 2026-11-04: the dispatch reference gains a seat on another host (`docs/decisions/spec-campaign.md`): the command on Claude Code, and on Codex that none is on record, since host mechanics live in the adapter pair.

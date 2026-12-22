@@ -88,7 +88,9 @@ either host.
   (`hooks/README.md` § SessionStart injection), and a Codex session reads
   it from its path, as the router directs.
 - **The dispatch reference** — dispatch an instrument, a seat on another
-  host, resume an agent, select effort; on Claude Code also the report-name filter and compaction
+  host, resume an agent, select effort, the agent without instruction files
+  (read by `skills/writing-skills/compacting.md`); on Claude Code also the
+  report-name filter, searching the workspace and compaction
   (Codex has no compaction entry). It is what a skill that dispatches seats
   needs: SDD, redteaming and requesting-code-review each say near their
   start to read it, and to
