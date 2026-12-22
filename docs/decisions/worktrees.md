@@ -138,11 +138,13 @@ branch's instructions at once: nine agents of nine dispatched after
 entering started with the main checkout's copy, and two of two dispatched
 after a compaction or a resume with the branch's
 (2.1.354 and 2.1.355, five of the eleven in another project's records).
-That is accepted: the main checkout's rules are the ones in force until
-the branch lands, and a reviewer reads the branch's edits in the diff.
-From an entered worktree the host refuses git aimed at the main checkout,
-so the session leaves it to land. (Basis: measured; judgment, accepted by
-the maintainer, 2026-12-22.)
+That is accepted: work seldom needs an instruction update at once, the main
+checkout's rules are the ones in force until the branch lands, and a
+reviewer reads the branch's edits in the diff. From an entered worktree the
+host refuses git aimed at the main checkout, so the session leaves it to
+land. (Basis: measured; the maintainer's preference, 2026-12-22, for
+entering, which an agent had proposed to drop, and for how seldom an update
+is needed at once; judgment, accepted by the maintainer, for the rest.)
 
 ### Native tools named
 
