@@ -354,6 +354,54 @@ withdrew the design's approved non-goal of adding no host mechanics.
 (Basis: measured, for the time-boxed seats; judgment, the controller's
 proposal, accepted by the maintainer.)
 
+### What the branch reviewer does with the extra seat's findings
+
+A backlog item held that the branch reviewer reads without running: on two
+features of one code project it raised no BLOCKER or MAJOR while the seat
+on another host raised one or more in every pass, often from input it had
+made up. The item weighed a card slot naming the mechanisms to try, with a
+template line asking for a run on the seat's own input. A read of
+2026-12-23 compared the two seats' reports pass by pass: 31 passes of nine
+reviews, of 2026-12-11 to 2026-12-22, 28 of them one code project's and
+three crucible's own. The seat on the other host staked 57 BLOCKER or
+MAJOR findings; the reviews' trails show 46 fixed, 8 dismissed and 3
+parked. Of the same 57 the branch reviewer's report of the pass:
+
+- cleared 21: it had looked at the behaviour and called it right or left
+  it alone;
+- said nothing of 20, though it said it had read the code concerned;
+- raised 13 lower, as a minor, a lead or a question;
+- raised 2 at BLOCKER or MAJOR;
+- had read the code of 1 only in part.
+
+Running code is not what separates the seats. In 13 of the 31 passes the
+branch reviewer did run code on input of its own, and of the other seat's
+22 findings there it raised none at BLOCKER or MAJOR; the other seat
+reached 22 of its 57 by reading alone. Nor is a range too large for one
+reading, which the item also weighed: one finding stood in code the
+reviewer said it had not read whole. Of the 21 it cleared, 17 it cleared
+in its ledger triage, ruling a lead or minor left or a ruling consistent.
+Most of that was an earlier model's: the default role moved to the next
+Opus version on 2026-12-21, and in the 12 passes since, the reviewer
+cleared 2 of the other seat's 20 findings, one of them in triage and later
+dismissed, raised 7 lower and one as high, and said nothing of 10. In
+those 12 it also staked three MAJORs the other seat did not, one of which
+broke ordinary test runs.
+
+By what triggers them, 43 of the 57 need a fault or an unusual input and 3
+an ordinary run, so the two seats complement each other, and the template
+stays as it is. The cost: where the other host's seat is missing, those
+findings are likely missed. Pushing the branch reviewer towards them would
+also lengthen reviews that already pass the cap
+(`docs/backlog/passes-past-the-wave-cap-are-unbounded.md`). The question
+reopens if the newer model keeps passing over such findings in silence.
+What the read does not show: one reader classified each finding, and the
+controller checked only the quotes behind the 21 cleared; whether a seat
+read or ran something is its own report's word; and the passes in which
+the reviewer ran code were not chosen at random. (Basis: measured;
+judgment, the controller's proposal, accepted by the maintainer, for
+leaving the template and deleting the item.)
+
 ### Changes that ride a wave
 
 An adopted improvement used to ride a fix wave "as one of its
@@ -821,6 +869,12 @@ controller put, "OK with 1, I guess".)
 - **A severity definition for the branch review**, keyed on reach: the
   seat whose MAJORs it aimed at did not move under it, and the default
   role diverged (§ Why, A severity definition, tested and not written).
+- **A card slot naming the mechanisms the branch reviewer should try, with
+  a template line asking for a run on input of its own**: untried. In the
+  passes where the reviewer ran its own input it raised none of the other
+  seat's serious findings as high, and naming mechanisms narrows the seat
+  to what the controller thought of (§ Why, What the branch reviewer does
+  with the extra seat's findings).
 - **A ledger mark withholding a gone line from later passes**, the
   first shape of 2026-12-18: each later pass reads a tree a wave has
   changed, so the mark was out of date whenever it was read (§ Why,
@@ -857,6 +911,7 @@ controller put, "OK with 1, I guess".)
 
 ## Changes
 
+- 2026-12-23: a comparison of the branch reviewer's reports with the extra seat's over 31 passes is recorded, and the template stays as it is; because the backlog item that asked for a run on the seat's own input blamed the wrong cause: the reviewer mostly looked at the same behaviour and cleared it, graded it lower or said nothing, whether or not it ran code (§ What the branch reviewer does with the extra seat's findings).
 - 2026-12-18: the branch reviewer's triage gains `GONE` for a deferred line the tree no longer has, which Finish leaves out of the work left open where every report of the terminal pass gives it, because Finish kept filing lines later waves had fixed; a ledger mark hiding such lines from later passes is rejected (§ Lines the tree no longer has); a site or case missing from a list in an open item the branch files is a MINOR unless the list is promised complete, because a census drew a BLOCKER or MAJOR at every pass of one review, and a wording test moved its one omission-only finding to MINOR without demoting wrong rows (§ Lists in open items); a severity definition tested beside them is rejected (§ A severity definition, tested and not written).
 - 2026-12-17: the section states what a wave costs and is for, in place of the lists of what opens one, what rides one and what the cleanup wave may not take; a wave's fixer completes once, within the wave, what the re-review finds incomplete; every minor left gets a reason in the close readout; a break restored to what the base did, where that gives up nothing the operator approved, is a fix they are told of, no longer asked about; a correction without a wave rests on any review seat's evidence, not only a pass's MINOR; the controller may grade a defect above its reviewer; a lead confirmed as an intent or scope gap no longer opens a wave at any severity, the reviewer staking it MAJOR unless the operator would plainly let it land (§ A confirmed gap goes by its grade); because four backlog items recorded the lists blocking the sensible move, and paper tests resolved those cases on the new text with no overstep (§ Purposes in place of lists).
 - 2026-12-10: a read of what opened 24 branch-review waves is recorded (§ Extra seats in a full-scope pass, § The last line of defence): a seat on another host alone raised the finding that opened 11 of the 13 waves a full-scope pass's BLOCKER or MAJOR opened, and in three features a controller's run on real data found no defect; no position changes, and the open question whether a stage should ask for such a run closes on that null.
