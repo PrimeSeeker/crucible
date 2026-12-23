@@ -89,4 +89,6 @@ role's model, the desktop app and the IDE.
 2. Turn your previous router back on with `agy plugin enable <name>`.
 
 Make both changes before starting a session. Going back to an earlier
-crucible version is an install from that version's tag (§ Install).
+crucible version is an install from that version's tag (§ Install), but
+releases up to 0.38.0 carry no agy manifest: agy would convert them as
+Claude Code plugins, which has not been tried.

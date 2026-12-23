@@ -20,7 +20,7 @@ reference
 are committed and never edited by hand, and the suite runs the
 generator's check mode; the splice's rules are in the generator's
 docstring. An agent's frontmatter carries a name, a description and a
-default model alias, and a deny list of the host's artifact tools, with no allow-list. On Claude Code a dispatch names `crucible:<name>` and its model and sends the card's filled `## Slots` and `## Selectors` as the whole prompt; on Codex, and on Claude Code where the agent is not offered, the controller sends those two sections under one opening line naming the template's absolute path under the plugin root, which the seat reads in full before anything else, and the runtime the template's runtime slot stands for; the controller neither reads nor fills the template. The card's title and `## Dispatch` stay with the controller
+default model alias, and a deny list of the host's artifact tools, with no allow-list. On Claude Code a dispatch names `crucible:<name>` and its model and sends the card's filled `## Slots` and `## Selectors` as the whole prompt; on Codex and the Antigravity CLI, and on Claude Code where the agent is not offered, the controller sends those two sections under one opening line naming the template's absolute path under the plugin root, which the seat reads in full before anything else, and the runtime the template's runtime slot stands for; the controller neither reads nor fills the template. The card's title and `## Dispatch` stay with the controller
 (`skills/subagent-driven-development/references/dispatch-composition.md` § Filling a card;
 `skills/using-crucible/references/claude-code-dispatch.md`,
 `skills/using-crucible/references/codex-dispatch.md`).

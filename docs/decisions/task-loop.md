@@ -469,8 +469,8 @@ review) it again never fired. (Basis: measured.)
 
 Upstream's executing-plans ran a plan in a separate session with review
 checkpoints and no reviewer subagent, and sent users whose host has
-subagents to SDD instead (`superpowers/skills/executing-plans/SKILL.md`). Both hosts
-crucible supports dispatch subagents, and its review gates need a fresh
+subagents to SDD instead (`superpowers/skills/executing-plans/SKILL.md`). Every host
+crucible supports dispatches subagents, and its review gates need a fresh
 reviewer seat that a host without them cannot supply; the maintainer
 confirmed that reason on 2026-10-20. What survives is the controller
 implementing a task inside SDD, under unchanged review. A controller that
@@ -546,7 +546,7 @@ maintainer.)
   verdict**: a failed one is a gap whatever label the reviewer staked
   (§ Why).
 - **Execution with no subagents**, upstream's executing-plans fallback:
-  both supported hosts dispatch subagents, and the review gates need a
+  every supported host dispatches subagents, and the review gates need a
   fresh reviewer seat (§ Why).
 - **A marked task's concerns ruled on by the controller**: the
   controller's part is a presence check, not a ruling (§ Why).
