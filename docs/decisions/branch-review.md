@@ -377,14 +377,17 @@ parked. Of the same 57 the branch reviewer's report of the pass:
 Running code is not what separates the seats. In 13 of the 31 passes the
 branch reviewer did run code on input of its own, and of the other seat's
 22 findings there it raised none at BLOCKER or MAJOR; the other seat
-reached 22 of its 57 by reading alone. A card that names what to try does
-change what a seat runs, with mixed results. On the review of 2026-12-11 a
-general line asking for such runs changed nothing; the scoped re-reviewer
-of wave 2, told which mechanism to try, wrote a generator and found a
-MAJOR in the fix diff; and in passes 3 and 4, the card naming mechanisms,
-the branch reviewer ran a probe of its own for each, none showing a
-difference, and cleared the other seat's three MAJORs of those passes, of
-which two were later dismissed and one fixed.
+reached 22 of its 57 by reading alone.
+
+Asking for such runs gets them, with mixed results. On the review of
+2026-12-11 the card of pass 2 carried a general line asking for them, and
+the reviewer ran one probe of its own, which the backlog item had missed.
+The cards of passes 3 to 6 named the mechanisms to try, from pass 4 on
+asking for shapes they did not name as well: the reviewer ran probes in
+each, staked no MAJOR, and cleared all five the other seat staked, of
+which three were later dismissed and two fixed. The scoped re-reviewer of
+wave 2, told which mechanism to try, wrote a generator and found a MAJOR in
+the fix diff.
 
 Of the 21 it cleared, 17 it cleared in its ledger triage, among the leads,
 minors and rulings its dispatch had handed it. Most of that was an earlier
@@ -406,9 +409,10 @@ reopens if the newer model keeps passing over such findings in silence.
 
 What the read does not show: the nine reviews are those whose paired
 reports were kept, at least one other in the span having none. One reader
-classified each finding, marking 8 of the 57 as uncertain (5 of the 20, 2
-of the 21 and the one read in part), and the controller checked only the
-quotes behind the 21. Whether a seat read or ran something is its own
+classified each finding, marking the reviewer's response uncertain in 8 of
+the 57 (5 of the 20, 2 of the 21 and the one read in part) and a trigger
+or outcome in 4 more, and the controller checked only the quotes behind
+the 21. Whether a seat read or ran something is its own
 report's word, and the passes in which the reviewer ran code were not
 chosen at random. A defect neither seat found appears nowhere, so the read
 does not show what reading a large range in part costs
@@ -885,12 +889,10 @@ controller put, "OK with 1, I guess".)
   role diverged (§ Why, A severity definition, tested and not written).
 - **A card slot naming the mechanisms the branch reviewer should try, with
   a template line asking for a run on input of its own**: neither was
-  built, but cards named mechanisms by hand on one review. A re-reviewer so
-  told found a MAJOR; the branch reviewer so told ran its probes and raised
-  none. In the passes where it ran its own input it raised none of the
-  other seat's serious findings as high, and naming mechanisms narrows the
-  seat to what the controller thought of (§ Why, What the branch reviewer
-  does with the extra seat's findings).
+  built, but on one review the cards asked for both by hand. The reviewer
+  ran its probes and still cleared every MAJOR the other seat staked in
+  those passes, though a re-reviewer so told found one (§ Why, What the
+  branch reviewer does with the extra seat's findings).
 - **A ledger mark withholding a gone line from later passes**, the
   first shape of 2026-12-18: each later pass reads a tree a wave has
   changed, so the mark was out of date whenever it was read (§ Why,
