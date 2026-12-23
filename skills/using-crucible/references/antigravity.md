@@ -7,7 +7,7 @@ Its planning mode is plan mode (`/plan`, or `plan` among the modes).
 ## Operations
 
 - **Load a skill** — read the listed skill's `SKILL.md` completely before any task action.
-- **Track a checklist** — in your messages: this host has no checklist tool, and `manage_task` manages background processes.
+- **Track a checklist** — `update_steps`, one step per item. Where your tool list lacks it, keep the checklist in your messages; `manage_task` manages background processes, not a checklist.
 - **Dispatch a fresh agent** — `invoke_subagent` with `TypeName` `self`: it starts with a clean context.
 - **Wait** — end your turn: each agent's result arrives as a message that starts your next one. Never poll or sleep.
 - **Parallel fan-out** — start each, then wait.

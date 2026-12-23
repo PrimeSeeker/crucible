@@ -80,8 +80,7 @@ for Codex. On it:
 - crucible registers no hook: a session reaches crucible through skill
   discovery;
 - instruments go by the template path: its loader skips Claude Code's
-  instrument agents, and crucible ships none in its format;
-- the checklist stays in the session's messages.
+  instrument agents, and crucible ships none in its format.
 
 **The Codex guide.** `docs/codex.md` is what a Codex user follows:
 install, the two config keys (seat effort, the checklist tool), one rule
@@ -265,6 +264,16 @@ write outside its repository was not refused, so only the prompt keeps a
 seat read-only, as on Codex. An interactive session, parallel agents,
 compaction, a refused tool call, a usage limit and everything past the
 design gate were not measured. (Basis: measured, one run each.)
+
+The seat command then ran as shipped, in text output, as one of three
+seats reviewing the port's own branch from a worktree, and returned a
+whole report. It alone raised that the host map denied agy a checklist
+tool it has, `update_steps`; the map had been written from the tool list
+agy's event stream opens with, which leaves tools out. Its `git` failed in
+agy's sandbox, which hides the repository a worktree's `.git` file points
+to, and ran once agy let it outside, with nobody asked. In smaller runs of
+the command the saved text opened with the seat's interim messages; in this
+one it did not. (Basis: measured, one run and two smaller ones.)
 
 No hook, though the event exists and worked: discovery reached the router
 without it, and a hook would inject the router into every `agy -p` review

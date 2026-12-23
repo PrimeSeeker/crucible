@@ -9,7 +9,7 @@ forms are those of codex-cli 0.163.0; the install and pin commands ran on
 codex-cli 0.164.0. Crucible's own checks ran on codex-cli 0.162.1 and, for
 the design gate, 0.172.0.
 
-Companions: `docs/dual-runtime.md` (what the two hosts share; releases,
+Companions: `docs/dual-runtime.md` (what the hosts share; releases,
 updates and version rollback), `hooks/README.md` (why crucible registers no
 hook on Codex).
 

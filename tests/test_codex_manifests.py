@@ -394,13 +394,14 @@ def test_antigravity_manifest_names_the_plugin() -> None:
     assert data["name"] == PLUGIN_NAME
 
 
-def test_plugin_root_holds_nothing_else_the_antigravity_loader_reads() -> None:
+def test_plugin_root_holds_no_other_known_antigravity_component() -> None:
     """The break: a root ``plugin.json``, which could be taken for the
     manifest; a root ``hooks.json``, which agy would run as crucible's hooks,
-    though crucible registers none there; a root ``rules/``, which it would
-    load into every session."""
+    though crucible registers none there; a root ``rules/``,
+    ``mcp_config.json`` or ``themes/``, which it would load into every
+    session."""
     # Consumer: agy's plugin loader, which reads these paths at the root.
-    for name in ("plugin.json", "hooks.json", "rules"):
+    for name in ("plugin.json", "hooks.json", "rules", "mcp_config.json", "themes"):
         assert not (REPO_ROOT / name).exists(), f"root {name} is loaded by agy"
 
 

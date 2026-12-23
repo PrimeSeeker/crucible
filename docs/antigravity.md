@@ -71,7 +71,10 @@ port, and ages as agy changes.
   branch-reviewer card, it read its template, found both planted defects
   and returned the whole report. Nothing but its prompt keeps such a seat
   read-only: an earlier session asked to write outside its repository was
-  not refused.
+  not refused. Started from Claude Code by crucible's own command, a seat
+  also reviewed a real branch in a worktree and returned a whole report;
+  its `git` needed agy's leave to run outside the sandbox, which agy gave
+  unasked, no mode being set.
 - **Dispatch.** A session started an agent, which had none of the
   session's context, received its result and resumed it.
 

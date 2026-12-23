@@ -87,9 +87,10 @@ If an agent read the guidance and went another way, ask it how the guidance coul
 
 ## The host's own tooling
 
-Scaffold and evaluate with each host's skill creator; this skill covers what those leave out.
+Scaffold and evaluate with your host's skill creator, where it has one; this skill covers what those leave out.
 
 - **Codex:** `skill-creator` is built in, under `~/.codex/skills/.system/`. Personal skills go in `$HOME/.agents/skills`. The no-guidance run is the same task where the skill is not installed. Guidance: <https://learn.chatgpt.com/docs/build-skills>.
+- **Antigravity CLI:** no skill creator; its built-in `agy-customizations` skill describes the format. Personal skills go in `~/.gemini/config/skills/`.
 - **Claude Code:** the official plugin marketplace's `skill-creator` plugin. Personal skills go in `~/.claude/skills/<skill-name>/SKILL.md`. Guidance: <https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices>, <https://code.claude.com/docs/en/skills>.
 
 ## Descriptions and names

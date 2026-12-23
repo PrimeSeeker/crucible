@@ -284,8 +284,8 @@ own findings, the fixer confirms each finding a fix wave takes before
 editing, and one that does not hold goes to a dispute. A seat on the
 other host spends that host's usage. The evidence above is all from Codex
 started from Claude Code. A seat on the Antigravity CLI ("add a seat on
-the Antigravity CLI") can be started the same way and has run once, on a
-toy; no other pairing has been tried.
+the Antigravity CLI") can be started the same way and has reviewed one
+real branch; no other pairing has been tried.
 
 ## Cost, models and permissions
 

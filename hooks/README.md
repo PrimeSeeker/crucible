@@ -15,11 +15,11 @@ section is not.
 
 One registration, one hook script, one runtime:
 
-| | Claude Code | Codex |
-|---|---|---|
-| registration | `hooks/hooks.json` | none: `.codex-plugin/plugin.json` declares `"hooks": {}` |
-| plugin-root placeholder | `${CLAUDE_PLUGIN_ROOT}` | — |
-| SessionStart matcher | `startup\|clear\|compact` | — |
+| | Claude Code | Codex | Antigravity CLI |
+|---|---|---|---|
+| registration | `hooks/hooks.json` | none: `.codex-plugin/plugin.json` declares `"hooks": {}` | none: agy reads a plugin's hooks only from a root `hooks.json`, and crucible has none |
+| plugin-root placeholder | `${CLAUDE_PLUGIN_ROOT}` | — | — |
+| SessionStart matcher | `startup\|clear\|compact` | — | — |
 
 The Claude Code registration registers exactly one event, SessionStart, and
 one shell-form command:

@@ -124,7 +124,7 @@ Selected divergences worth knowing before reading either runtime's files:
 
 The Antigravity CLI follows Codex's column in kind: no hook, instruments by
 the template path, Git through the shell. It differs in that a dispatched
-agent always starts with a clean context, the checklist stays in messages,
+agent always starts with a clean context, the checklist tool is `update_steps`,
 a wait is the end of the controller's turn, and a model's name carries its
 thinking level. A seat on it can be started from Claude Code too, through
 `agy -p`.
@@ -230,7 +230,8 @@ the Codex marketplace file contains no `version` key anywhere; both marketplace
 sources point at this repository (`./` / `{"source": "local", "path": "./"}`);
 the Codex plugin manifest's `skills` path points at the canonical tree and its
 `hooks` field is exactly `{}`, with no Codex hook registration file shipped;
-the plugin root holds no other file the Antigravity CLI would load;
+the plugin root holds none of the other components the Antigravity CLI is
+known to load from there (a second manifest, hooks, rules, MCP servers, themes);
 the Codex marketplace entry declares explicit installation and
 authentication policy plus a category; every shipped skill carries its
 `agents/openai.yaml` presentation metadata; and no registration or presentation
@@ -270,14 +271,14 @@ predecessor's tag;** no archive is needed. Note the installed version
 before upgrading: it is the one a rollback returns to.
 
 No step re-observes hook trust. No current install registers a hook that
-asks for trust: crucible registers no Codex hook, and Claude Code's docs
+asks for trust: crucible registers no hook on Codex or the Antigravity CLI, and Claude Code's docs
 describe no per-hook trust step for plugin hooks.
 
-**Upgrade to the latest release.** Both hosts fetch a new copy when an
+**Upgrade to the latest release.** Claude Code and Codex fetch a new copy when an
 install moves to a different version (measured on both). Claude Code
 fetches only then: a plugin that sets a version stays on it until the
 version changes (its plugin manifest reference). An update ran from 0.2.0
-to 0.3.0 on both hosts (Claude Code 2.1.311, codex-cli 0.164.0), and each
+to 0.3.0 on both (Claude Code 2.1.311, codex-cli 0.164.0), and each
 fetched the new copy. On Codex,
 `codex plugin marketplace upgrade` itself replaces the installed copy,
 whether or not the version changed; re-adding a marketplace at another
@@ -288,6 +289,9 @@ ref replaces nothing until that command runs (measured on codex-cli
   session.
 - Codex installs a cached copy: `codex plugin marketplace upgrade crucible`
   replaces it.
+- Antigravity CLI: `agy plugin install https://github.com/PrimeSeeker/crucible`
+  again. A second install replaced the copy when both came from a local
+  directory (agy 1.6.2); from the URL it has not been tried.
 
 **Hold or roll back to a version.** Uninstall, re-add the marketplace
 pinned to that version's tag, and install again:
