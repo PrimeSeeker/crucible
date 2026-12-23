@@ -358,9 +358,9 @@ proposal, accepted by the maintainer.)
 
 A backlog item held that the branch reviewer reads without running: on two
 features of one code project it raised no BLOCKER or MAJOR while the seat
-on another host raised one or more in every pass, often from input it had
-made up. The item weighed a card slot naming the mechanisms to try, with a
-template line asking for a run on the seat's own input. A read of
+on another host raised one or more in every pass, often from input it
+had made up. The item weighed a card slot naming the mechanisms to try,
+with a template line asking for a run on the seat's own input. A read of
 2026-12-23 compared the two seats' reports pass by pass: 31 passes of nine
 reviews, of 2026-12-11 to 2026-12-22, 28 of them one code project's and
 three crucible's own. The seat on the other host staked 57 BLOCKER or
@@ -377,30 +377,44 @@ parked. Of the same 57 the branch reviewer's report of the pass:
 Running code is not what separates the seats. In 13 of the 31 passes the
 branch reviewer did run code on input of its own, and of the other seat's
 22 findings there it raised none at BLOCKER or MAJOR; the other seat
-reached 22 of its 57 by reading alone. Nor is a range too large for one
-reading, which the item also weighed: one finding stood in code the
-reviewer said it had not read whole. Of the 21 it cleared, 17 it cleared
-in its ledger triage, ruling a lead or minor left or a ruling consistent.
-Most of that was an earlier model's: the default role moved to the next
-Opus version on 2026-12-21, and in the 12 passes since, the reviewer
-cleared 2 of the other seat's 20 findings, one of them in triage and later
-dismissed, raised 7 lower and one as high, and said nothing of 10. In
-those 12 it also staked three MAJORs the other seat did not, one of which
-broke ordinary test runs.
+reached 22 of its 57 by reading alone. A card that names what to try does
+change what a seat runs, with mixed results. On the review of 2026-12-11 a
+general line asking for such runs changed nothing; the scoped re-reviewer
+of wave 2, told which mechanism to try, wrote a generator and found a
+MAJOR in the fix diff; and in passes 3 and 4, the card naming mechanisms,
+the branch reviewer ran a probe of its own for each, none showing a
+difference, and cleared the other seat's three MAJORs of those passes, of
+which two were later dismissed and one fixed.
+
+Of the 21 it cleared, 17 it cleared in its ledger triage, among the leads,
+minors and rulings its dispatch had handed it. Most of that was an earlier
+model's: the default role moved to the next Opus version on 2026-12-21,
+and in the 12 passes since, the reviewer cleared 2 of the other seat's 20
+findings, one of them in triage and later dismissed, raised 7 lower and
+one as high, and said nothing of 10.
 
 By what triggers them, 43 of the 57 need a fault or an unusual input and 3
-an ordinary run, so the two seats complement each other, and the template
-stays as it is. The cost: where the other host's seat is missing, those
-findings are likely missed. Pushing the branch reviewer towards them would
-also lengthen reviews that already pass the cap
+an ordinary run. The branch reviewer staked six BLOCKERs or MAJORs of its
+own in the 31 passes, four of which the other seat did not raise as high,
+three of them on the newer model and one of those breaking ordinary test
+runs. So the two seats complement each other, and the template stays as it
+is. The cost: where the other host's seat is missing, its findings are
+likely missed. Pushing the branch reviewer towards them would also lengthen
+reviews that already pass the cap
 (`docs/backlog/passes-past-the-wave-cap-are-unbounded.md`). The question
 reopens if the newer model keeps passing over such findings in silence.
-What the read does not show: one reader classified each finding, and the
-controller checked only the quotes behind the 21 cleared; whether a seat
-read or ran something is its own report's word; and the passes in which
-the reviewer ran code were not chosen at random. (Basis: measured;
+
+What the read does not show: the nine reviews are those whose paired
+reports were kept, at least one other in the span having none. One reader
+classified each finding, marking 8 of the 57 as uncertain (5 of the 20, 2
+of the 21 and the one read in part), and the controller checked only the
+quotes behind the 21. Whether a seat read or ran something is its own
+report's word, and the passes in which the reviewer ran code were not
+chosen at random. A defect neither seat found appears nowhere, so the read
+does not show what reading a large range in part costs
+(`docs/backlog/range-too-large-for-one-reading.md`). (Basis: measured;
 judgment, the controller's proposal, accepted by the maintainer, for
-leaving the template and deleting the item.)
+leaving the template as it is.)
 
 ### Changes that ride a wave
 
@@ -870,11 +884,13 @@ controller put, "OK with 1, I guess".)
   seat whose MAJORs it aimed at did not move under it, and the default
   role diverged (§ Why, A severity definition, tested and not written).
 - **A card slot naming the mechanisms the branch reviewer should try, with
-  a template line asking for a run on input of its own**: untried. In the
-  passes where the reviewer ran its own input it raised none of the other
-  seat's serious findings as high, and naming mechanisms narrows the seat
-  to what the controller thought of (§ Why, What the branch reviewer does
-  with the extra seat's findings).
+  a template line asking for a run on input of its own**: neither was
+  built, but cards named mechanisms by hand on one review. A re-reviewer so
+  told found a MAJOR; the branch reviewer so told ran its probes and raised
+  none. In the passes where it ran its own input it raised none of the
+  other seat's serious findings as high, and naming mechanisms narrows the
+  seat to what the controller thought of (§ Why, What the branch reviewer
+  does with the extra seat's findings).
 - **A ledger mark withholding a gone line from later passes**, the
   first shape of 2026-12-18: each later pass reads a tree a wave has
   changed, so the mark was out of date whenever it was read (§ Why,
