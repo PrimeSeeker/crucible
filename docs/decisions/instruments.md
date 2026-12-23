@@ -456,6 +456,20 @@ resumed once, the controller's check catching both. (Basis: a single
 incident; judgment, accepted by the maintainer in the brainstorm of
 2026-12-07.)
 
+The clash reports came back in one umbrella's spec campaign on a code
+project (2026-12-23, on 0.39.0-rc.17 and Claude Code 2.1.357). Of its 19
+instrument seats on Claude Code, 8 named the host's bar in their closing
+line: 6 of 9 redteam seats, both terminal passes, none of 8 blind
+verifiers. All 19 wrote their file unresumed, and each of the 8 said it had
+followed the template or the dispatch. From the third round on the
+controller had added a line of its own to each dispatch, that the file is
+required whatever general notes say; 4 of those 8 seats named the clash,
+against 4 of the 11 without it, so repeating the exception did not quiet
+it. So the change of 2026-11-26 has held for the file and not for the
+reports. One campaign's mix of seats cannot say whether something changed
+since the 10 of 255. The cost is a line in a reply. (Basis: measured, one
+campaign.)
+
 ### The plugin root
 
 On 2026-10-08 the implementer's template named systematic-debugging and
@@ -596,6 +610,7 @@ judgment, accepted by the maintainer.)
 
 ## Changes
 
+- 2026-12-23: a campaign in which 8 of 19 seats named the clash between § Report file and the host's bar is recorded, all 19 having written their file and a controller's repeat of the exception not having quieted it. No position changes.
 - 2026-12-19: a fresh look's assignment grants it fresh agents of its own as a stand-in for a step no run has shown; because its mandate now runs such a step, and the no-delegation item stands unless an assignment grants it.
 - 2026-12-08: a blind read of four reads the seat templates leave to their seats is recorded, with its two lessons, and the maintainer's ruling keeping the implementer's § Premise findings; no position changes, since no comparison settled a pointer.
 - 2026-12-07: seat text is not split further by case, on two counts: about a tenth of what a dispatch carries depends on the dispatch, and across 1,815 seats most event-keyed sections show routinely in a seat's output while the reads a template leaves to its seat were made about half the time; because the maintainer asked whether a finer split could offset the seats' growth.
