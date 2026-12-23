@@ -64,7 +64,7 @@ These thoughts usually precede a skipped check; check instead:
 
 ## Runtime reference
 
-Host mechanics come from your runtime adapter, a pair of files under `skills/using-crucible/references/` from the plugin root; never assume them. The **host map** (`claude-code.md`, `codex.md`), your runtime reference, carries what every session needs: your host's is appended below at session start, else read it there before dispatching or planning. The **dispatch reference** (`claude-code-dispatch.md`, `codex-dispatch.md`) carries what seat-dispatching skills need; they say when to read it. Where a rule here and a mechanic there seem to conflict, the rule governs.
+Host mechanics come from your runtime adapter, a pair of files under `skills/using-crucible/references/` from the plugin root; never assume them. The **host map** (`claude-code.md`, `codex.md`, `antigravity.md`), your runtime reference, is for every session: your host's is appended below at session start, else read it there before dispatching or planning. The **dispatch reference** (`claude-code-dispatch.md`, `codex-dispatch.md`, `antigravity-dispatch.md`) is read when a seat-dispatching skill says. Where a rule and a mechanic seem to conflict, the rule governs.
 
 ## Skill Index
 

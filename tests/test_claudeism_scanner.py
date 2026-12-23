@@ -187,6 +187,17 @@ def test_codex_model_names_detected():
     ]
 
 
+def test_gemini_model_names_detected():
+    """Break: a Gemini model stops being a term in either spelling, the slug
+    the command line takes or the display name the dispatch tool takes."""
+    matches = _scan_corpus_file("edge/gemini-model-names.md")
+    assert [(m.term, m.line, m.text) for m in matches] == [
+        ("gemini-model", 3, "gemini-4-neon-high"),
+        ("gemini-model", 3, "Gemini Carbon"),
+        ("gemini-model", 4, "gemini-5-radon"),
+    ]
+
+
 def test_quoting_does_not_hide_the_invocation_verb():
     """Break: the verb is matched as the bare phrase ``Skill tool``.
 
@@ -319,6 +330,12 @@ def test_words_near_a_codex_model_name_never_flagged():
     assert _scan_corpus_file("negative/codex-near-miss-words.md") == []
 
 
+def test_words_near_a_gemini_model_name_never_flagged():
+    """Break: the element words alone, or the host's instruction file,
+    become terms."""
+    assert _scan_corpus_file("negative/gemini-near-miss-words.md") == []
+
+
 # --- allowlist grammar ---------------------------------------------------
 
 
@@ -368,6 +385,7 @@ def test_duplicate_entry_rejected():
 
 CLAUDE_ADAPTER = "skills/using-crucible/references/claude-code.md"
 CODEX_ADAPTER = "skills/using-crucible/references/codex.md"
+ANTIGRAVITY_ADAPTER = "skills/using-crucible/references/antigravity.md"
 
 
 def test_hook_script_is_scanned_as_a_source(tmp_path):
@@ -440,19 +458,29 @@ def test_shipped_allowlist_locations_exist(shipped):
 CODEX_MODEL_TERMS = frozenset({"codex-model-slug", "sol", "terra", "astra", "luna"})
 
 
-def test_shipped_codex_adapter_reference_carries_only_its_model_names(shipped):
-    """Break: a Claude-ism lands in the Codex adapter reference, or an
-    allowlist row there licenses one.
+@pytest.mark.parametrize(
+    "location, model_terms",
+    [
+        (CODEX_ADAPTER, CODEX_MODEL_TERMS),
+        (ANTIGRAVITY_ADAPTER, frozenset({"gemini-model"})),
+    ],
+    ids=["codex", "antigravity"],
+)
+def test_shipped_host_map_no_hook_injects_carries_only_its_model_names(
+    shipped, location, model_terms
+):
+    """Break: a Claude-ism lands in another host's map, or an allowlist row
+    there licenses one.
 
     No hook injects it, so it is read from disk alone. Its Model roles
-    entry names this host's models, so its allowlist rows may license Codex
-    model-line terms and nothing else, and every term it carries must be
-    one those rows license.
+    entry names its host's models, so its allowlist rows may license those
+    model terms and nothing else, and every term it carries must be one
+    those rows license.
     """
-    rows = {e.term for e in shipped.entries if e.location == CODEX_ADAPTER}
-    assert rows <= CODEX_MODEL_TERMS
-    codex_text = (REPO_ROOT / CODEX_ADAPTER).read_text(encoding="utf-8")
-    stray = [m for m in cs.find_matches(codex_text, CODEX_ADAPTER) if m.term not in rows]
+    rows = {e.term for e in shipped.entries if e.location == location}
+    assert rows <= model_terms
+    text = (REPO_ROOT / location).read_text(encoding="utf-8")
+    stray = [m for m in cs.find_matches(text, location) if m.term not in rows]
     assert stray == [], "\n".join(m.render() for m in stray)
 
 

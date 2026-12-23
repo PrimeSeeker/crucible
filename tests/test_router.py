@@ -30,17 +30,19 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 TESTS_DIR = REPO_ROOT / "tests"
 SKILL_FILE = REPO_ROOT / "skills" / "using-crucible" / "SKILL.md"
 REFERENCES_DIR = REPO_ROOT / "skills" / "using-crucible" / "references"
-# Every shipped host map. Only the Claude one is injected; Codex sessions
-# read theirs from disk, so no envelope may carry it.
+# Every shipped host map. Only the Claude one is injected; sessions on the
+# other hosts read theirs from disk, so no envelope may carry one.
 ADAPTER_FILES = {
     "claude": REFERENCES_DIR / "claude-code.md",
     "codex": REFERENCES_DIR / "codex.md",
+    "antigravity": REFERENCES_DIR / "antigravity.md",
 }
 # The dispatch references: controller skills read them from disk, and no
 # envelope inlines one.
 DISPATCH_FILES = (
     REFERENCES_DIR / "claude-code-dispatch.md",
     REFERENCES_DIR / "codex-dispatch.md",
+    REFERENCES_DIR / "antigravity-dispatch.md",
 )
 
 sys.path.insert(0, str(TESTS_DIR))
@@ -86,12 +88,13 @@ def test_envelope_inlines_exactly_one_host_map(emitted_context: str) -> None:
 
     The break: rendering a pointer instead of the text (a fresh session
     would never read it), inlining the wrong runtime's reference, or
-    inlining both.
+    inlining more than one.
     """
     mine = ADAPTER_FILES["claude"].read_text(encoding="utf-8").strip()
     assert mine in emitted_context, "claude host map is not inlined"
-    theirs = ADAPTER_FILES["codex"].read_text(encoding="utf-8").strip()
-    assert theirs not in emitted_context, "the envelope carries codex.md"
+    for host in ADAPTER_FILES.keys() - {"claude"}:
+        theirs = ADAPTER_FILES[host].read_text(encoding="utf-8").strip()
+        assert theirs not in emitted_context, f"the envelope carries {host}'s"
 
 
 def test_envelope_inlines_no_dispatch_reference(emitted_context: str) -> None:

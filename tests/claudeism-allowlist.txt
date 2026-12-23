@@ -17,7 +17,7 @@
 # provider noun, so it has no entry here and a match there is a defect,
 # never an allowlist candidate.
 #
-# Model names are licensed only in the two host maps' Model roles entries:
+# Model names are licensed only in the host maps' Model roles entries:
 # skills and slot cards name a role, never a model, so no other skill file
 # has a model-name row.
 # A row locates a file, not an entry, so review keeps the names inside the
@@ -30,7 +30,8 @@
 #
 # `skills/using-crucible/references/codex.md` carries Codex model-line terms
 # only, in its Model roles entry, and no Claude-host term;
-# `codex-dispatch.md` carries no scanner term and has no entry. The hook
+# `codex-dispatch.md` carries no scanner term and has no entry; so with
+# `antigravity.md`, Gemini models only, and `antigravity-dispatch.md`. The hook
 # injects `claude-code.md` beside the router, and each file's entries allow
 # their terms at that file alone.
 # ---------------------------------------------------------------------------
@@ -44,6 +45,7 @@
 2 | claude-code | skills/using-crucible/references/claude-code-dispatch.md | the runtime this dispatch reference is for
 2 | codex-model-slug | skills/using-crucible/references/codex.md | Model roles: this host's models for the default, bounded and alternate roles, and the previous generation its floor line excludes
 2 | luna | skills/using-crucible/references/codex.md | Model roles: the fast class its floor line excludes
+2 | gemini-model | skills/using-crucible/references/antigravity.md | Model roles: this host's models for the default, bounded and alternate roles, and the fast tiers its floor line excludes
 #
 # Class 2, routing half. `skills/writing-skills/SKILL.md` routes an author
 # to each host's own skill creator, personal skill directory and authoring

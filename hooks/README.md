@@ -1,9 +1,9 @@
 # Crucible hooks
 
 Crucible registers one hook, on Claude Code: the SessionStart router
-injection. On Codex it registers none. A Codex session reaches the router
-through skill discovery and the router's read-from-path fallback (see "Hook
-registration per runtime" for why). This file documents the one hook: its
+injection. On Codex and on the Antigravity CLI it registers none. A session
+there reaches the router through skill discovery and the router's
+read-from-path fallback (see "Hook registration per runtime" for why). This file documents the one hook: its
 registration, what the hook script emits, how a failure surfaces, and how to
 port it to another host.
 
@@ -72,6 +72,14 @@ write fails, the text is cut at 10,000. Re-measure it on a host upgrade; the
 test's docstring names the strings that locate it.
 
 The registration carries no project's policy.
+
+**Why the Antigravity CLI registers none.** agy 1.6.2 has a SessionStart
+event, and a hook that injected the router there worked (2026-12-23, one
+run). Discovery reached the router without it in the one run made, and a
+hook would put the router into every headless review seat as well. agy
+reads a plugin's hooks only from a `hooks.json` at the plugin root, so
+`hooks/hooks.json` is never run there and the manifest needs no field to
+say so. A hook would also be started by `cmd.exe` on Windows.
 
 ## SessionStart injection
 

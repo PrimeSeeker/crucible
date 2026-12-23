@@ -11,7 +11,7 @@ next minor version, fixes the next patch. Each of the two branches moves
 only on the maintainer's word, and a release waits until what it holds
 has run on real work, a judgment with no cadence. The steps of a trial
 and a release: `docs/dual-runtime.md` § Release metadata; `AGENTS.md`,
-Git. The suite checks that the three versions are equal. None of
+Git. The suite checks that the four versions are equal. None of
 upstream's release tooling is carried (`docs/upstream.md`).
 
 **Installing from a tag.** Every release keeps its tag. Holding a

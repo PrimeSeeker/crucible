@@ -17,7 +17,8 @@ Skills and slot cards name a role, never a model
 
 Each host map's Model roles entry names that host's model for each role
 and the floor (`skills/using-crucible/references/claude-code.md`,
-`skills/using-crucible/references/codex.md`): never a weak, fast or mini
+`skills/using-crucible/references/codex.md`,
+`skills/using-crucible/references/antigravity.md`): never a weak, fast or mini
 tier, nor an earlier generation by the host's own labels, and every
 model the entry names qualifies. The one
 other site naming models is the
@@ -59,7 +60,7 @@ the bounded role the default role's model, escalation from it has no tier
 to bump to.
 
 **Effort is the operator's.** No flow sets or raises a dispatch's
-reasoning effort on either host; a dispatch sets one only on the
+reasoning effort on any host; a dispatch sets one only on the
 operator's request, `ultra` included. The rule is held lightly, so a
 measurement can change it. On Codex a seat whose dispatch names its model
 and omits effort runs at `default_subagent_reasoning_effort` in the
@@ -70,8 +71,9 @@ the key is absent, tells the operator which and recommends `high`
 (`skills/using-crucible/references/codex-dispatch.md`; `docs/codex.md`
 § Install). A seat started from Claude Code through `codex exec` takes
 `model_reasoning_effort` from that config instead
-(`skills/using-crucible/references/claude-code-dispatch.md`). There are
-no per-role levels. A Claude Code seat with effort unset was measured
+(`skills/using-crucible/references/claude-code-dispatch.md`). On the
+Antigravity CLI a model's name carries its thinking level, so the host map's
+choice of name sets it. There are no per-role levels. A Claude Code seat with effort unset was measured
 running at the session's effort on the default role and at `medium` on the
 bounded role (§ Why, Effort).
 
@@ -547,6 +549,7 @@ operator's config key.
 
 ## Changes
 
+- 2026-12-23: the Antigravity CLI's roles: default `Gemini Neon (High)`, the model its maintainer's install is set to and the runs were made on; alternate `Gemini Carbon (High)`, unmeasured; bounded the default's, since agy presents the rest as fast tiers. Google's posts call Carbon its strongest for long-horizon engineering, and a third-party index of late November puts Neon level with it or ahead, at unequal thinking levels, so which is the better default is open. Naming a model there sets its effort, which no flow otherwise does.
 - 2026-12-19: a fresh look's brief names, among the symptoms, each mechanism the shape rests on that exists only as text, and its mandate builds and runs a stand-in of such a step, a toy or fresh agents of its own on the model the real step takes, writing only in its scratch directory, outside the suite bound, reporting a step it could not run; because campaign rounds argued on paper over mechanisms a round's fix had re-shaped until a fresh look ran one, and under test the two clauses moved controllers' briefs to a stand-in run where the earlier text did not (§ A fresh look).
 - 2026-12-17: at a model release each role moves by default to the newest qualifying model of its line, an edit to the host map alone, and a departure from that default, a model kept included, adds a `## Changes` line with its basis, no paragraph; because the maintainer ruled the default, and the two moves before it had each taken a paragraph against `docs/dual-runtime.md` (§ Strong models, named by role).
 - 2026-12-12: Codex's alternate role moves to `gpt-6.3-astra`, at the maintainer's request; because Codex's list now puts that model first and labels `gpt-6.2-astra` previous generation, which the floor excludes.

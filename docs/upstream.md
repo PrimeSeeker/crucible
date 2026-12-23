@@ -40,7 +40,7 @@ the backlog item that decides it.
 
 | upstream | in crucible |
 |---|---|
-| `superpowers/skills/using-superpowers/` | `skills/using-crucible/`, rewritten; its `superpowers/skills/using-superpowers/references/codex-tools.md` became `skills/using-crucible/references/codex.md` and `skills/using-crucible/references/codex-dispatch.md` |
+| `superpowers/skills/using-superpowers/` | `skills/using-crucible/`, rewritten (its Antigravity CLI adapter is crucible's own, from agy 1.6.2 and not from upstream's `superpowers/skills/using-superpowers/references/antigravity-tools.md`); its `superpowers/skills/using-superpowers/references/codex-tools.md` became `skills/using-crucible/references/codex.md` and `skills/using-crucible/references/codex-dispatch.md` |
 | `superpowers/skills/receiving-code-review/` | `skills/receiving-review/`, a new skill keeping upstream's core |
 | `superpowers/skills/executing-plans/` | `crucible:subagent-driven-development § Inline mode` |
 | `superpowers/skills/test-driven-development/SKILL.md` | the implementer and task-reviewer prompts (`skills/subagent-driven-development/implementer-prompt.md`, `skills/subagent-driven-development/task-reviewer-prompt.md`) |
@@ -67,7 +67,7 @@ the backlog item that decides it.
 | `superpowers/scripts/package-codex-plugin.sh`, `superpowers/scripts/sync-to-codex-plugin.sh`, `superpowers/tests/codex-plugin-sync/`, and the packaging half of `superpowers/tests/codex/` | — | Crucible installs on Codex from its own repository's marketplace (`docs/codex.md`) and publishes into no other plugin repository. |
 | `superpowers/assets/` (icon and logo), `superpowers/scripts/render-antigravity-logo.sh` | — | Upstream's own branding. |
 | `superpowers/docs/superpowers/`, `superpowers/docs/plans/` | — | Upstream's own specs and plans: its project history, not the plugin. |
-| `superpowers/docs/porting-to-a-new-harness.md` | `hooks/README.md` § Porting to another host | Crucible serves two hosts; its porting note points at upstream for the others. |
+| `superpowers/docs/porting-to-a-new-harness.md` | `hooks/README.md` § Porting to another host | Crucible serves three hosts; its porting note points at upstream for the others. |
 | `superpowers/docs/testing.md` | — | It describes upstream's test directories, none of which is carried. |
 | `superpowers/tests/claude-code/`, `superpowers/tests/explicit-skill-requests/` | — | No model-launching tests: they are a maintenance burden and resource-heavy, and audits are the cheaper evidence route. |
 | other hosts' files: `superpowers/GEMINI.md`, `superpowers/gemini-extension.json`, `superpowers/package.json`, `superpowers/index.js`, `superpowers/.cursor-plugin/`, `superpowers/.kimi-plugin/`, `superpowers/.opencode/`, `superpowers/.pi/`, `superpowers/.antigravity-plugin/`, `superpowers/.devin-plugin/`, `superpowers/.hermes-plugin/`, `superpowers/.muse-plugin/`, `superpowers/hooks/hooks-cursor.json`, the antigravity, gemini, hermes, muse and pi references under `superpowers/skills/using-superpowers/references/`, and their tests and READMEs | — | Host scope: crucible serves Claude Code and Codex. |

@@ -3,22 +3,23 @@
 ## Decision
 
 **One skill tree, an adapter pair per host.** One canonical skill tree
-serves Claude Code and Codex; no host gets a copied or forked workflow.
-What is generated is the seven dispatch templates, rendered in place from
-their sources for both hosts, and Claude Code's instrument agents
+serves Claude Code, Codex and the Antigravity CLI; no host gets a copied
+or forked workflow. What is generated is the seven dispatch templates,
+rendered in place from their sources for every host, and Claude Code's
+instrument agents
 (`docs/decisions/instruments.md`). Each host's mechanics live in its
 adapter, a pair of files under `skills/using-crucible/references/`:
 
-- the **host map** (`claude-code.md`, `codex.md`): the instruction files
+- the **host map** (`claude-code.md`, `codex.md`, `antigravity.md`): the instruction files
   the host reads, its planning mode, the operations (load a skill, track
   a checklist, dispatch a fresh agent, wait, parallel fan-out, select
   model, edit, shell, worktree) and the Model roles. Every session reads
   it: on Claude Code the SessionStart hook inlines it, except in a session
   the host marks unattended, whose note gives its path for a skill the
-  prompt names (`docs/decisions/session-start-hook.md`); a Codex session
-  reads it from its path.
+  prompt names (`docs/decisions/session-start-hook.md`); a session on
+  another host reads it from its path.
 - the **dispatch reference** (`claude-code-dispatch.md`,
-  `codex-dispatch.md`): dispatch an instrument, a seat on another host,
+  `codex-dispatch.md`, `antigravity-dispatch.md`): dispatch an instrument, a seat on another host,
   resume an agent, select effort and the agent without instruction files,
   and on Claude Code the report-name filter, searching the workspace and
   compaction. SDD, redteaming and requesting-code-review read it when they
@@ -28,7 +29,7 @@ adapter, a pair of files under `skills/using-crucible/references/`:
 
 The router's § Runtime reference defines the pair as the runtime adapter.
 An adapter maps operations and may not redefine workflow policy: a rule
-that would read differently on the two hosts belongs in neither
+that would read differently on two hosts belongs in none
 (`docs/dual-runtime.md` § The separation). Adapter text carries no
 reference into crucible's own repository. The host-neutral rules the
 adapters once restated live where their readers act on them: never
@@ -66,6 +67,21 @@ Claude Code session
 - the adapter has no operation for closing an agent;
 - crucible's install sets no `[features] multi_agent` key: it is on by
   default on codex-cli 0.163.0.
+
+**The Antigravity CLI: a host, unmaintained from the start, and a review
+seat.** Crucible supports `agy` mechanically: a manifest
+(`.antigravity-plugin/plugin.json`), an adapter pair and a guide
+(`docs/antigravity.md`), with no promise beyond them. Most of its use is
+expected to be a review seat started from a Claude Code session through
+`agy -p` (`skills/using-crucible/references/claude-code-dispatch.md`, Seat
+on another host), at which the operator's asking is the only trigger, as
+for Codex. On it:
+
+- crucible registers no hook: a session reaches crucible through skill
+  discovery;
+- instruments go by the template path: its loader skips Claude Code's
+  instrument agents, and crucible ships none in its format;
+- the checklist stays in the session's messages.
 
 **The Codex guide.** `docs/codex.md` is what a Codex user follows:
 install, the two config keys (seat effort, the checklist tool), one rule
@@ -224,6 +240,42 @@ this, starting from a fresh measurement of the hook command's shape on
 the Codex release at hand. (Basis: measured; external; judgment, accepted
 by the maintainer.)
 
+### The Antigravity CLI
+
+On 2026-12-23 the maintainer, having set up `agy`, asked how to introduce
+crucible there, expecting it to be used mostly for `agy -p` review agents
+and not to be properly maintained. An agent recommended the review seat
+alone, which needs no install, since Codex as a host had gone unmaintained
+and a second such host adds upkeep; the maintainer chose the host too: "an
+ability to run a session is nice (say, bugfixing of process itself is
+better done from inside, and then the agent needs to know what crucible
+is)". (Basis: the maintainer's preference.)
+
+Five `agy -p` sessions of that day on agy 1.6.2 (Windows 11,
+`gemini-4-neon-high`, throwaway repositories, a draft of the port) are the
+evidence, one session for each statement. Given a small feature request, a
+session without a hook and one whose SessionStart hook injected the router
+both read brainstorming and stopped to ask before changing a file, where
+Codex's first-listed model had failed that gate in five sessions of six. A
+seat given a filled branch-reviewer card, with crucible installed, read
+the router, then its template, and returned the whole report with both
+planted defects. A dispatched agent did not know a codeword its parent
+held, and answered a follow-up from its own context. A session asked to
+write outside its repository was not refused, so only the prompt keeps a
+seat read-only, as on Codex. An interactive session, parallel agents,
+compaction, a refused tool call, a usage limit and everything past the
+design gate were not measured. (Basis: measured, one run each.)
+
+No hook, though the event exists and worked: discovery reached the router
+without it, and a hook would inject the router into every `agy -p` review
+seat, the main use. Upstream reaches its router on agy by discovery too,
+and reports 12 runs on agy 1.3.1 in which it worked, but by its release
+notes it did so because agy had no such event, so it is evidence for
+discovery and not against a hook (superpowers v7.1.0, `RELEASE-NOTES.md`).
+The known gap is Codex's: a session that never reads the router runs
+without crucible. (Basis: measured; external, for upstream; judgment,
+accepted by the maintainer.)
+
 ### The Codex guide
 
 On 2026-10-19 `docs/codex.md` replaced a cutover runbook. Its flip
@@ -244,6 +296,10 @@ preference.)
 - **A SessionStart hook on Codex**: it never ran, routing works without
   it, and upstream dropped its own; reopened only by a need.
 - **Installing crucible's instrument roles into the user's Codex configuration**: a new kind of side effect, for a saving the seat's read of its template by path already takes (`docs/decisions/instruments.md` § Instrument agents).
+- **A SessionStart hook on the Antigravity CLI**: it works, but discovery
+  reached the router without it, and it would put the router into every
+  headless review seat; reopened if sessions there are seen to skip the
+  router.
 - **Maintaining the desktop app and the IDE extension**: untested and
   unused by the maintainer.
 - **Telling Codex users to run crucible on the host map's models**, as
@@ -255,6 +311,7 @@ preference.)
 
 ## Changes
 
+- 2026-12-23: the Antigravity CLI joins as a third host, unmaintained from the start, and as a review seat started from Claude Code; because the maintainer wants its review agents and the ability to run a session there, and single runs showed routing, the design gate, a seat and a dispatch working (§ The Antigravity CLI).
 - 2026-12-22: the dispatch reference gains the agent without instruction files, read by the compacting procedure (`docs/decisions/authoring-crucible.md` § writing-skills).
 - 2026-12-10: telling Codex users to run the host map's models stays rejected for a changed reason; because the map's default and alternate roles moved to the 6.2 line (`docs/decisions/model-roles-and-effort.md`), on whose default the design gate failed, and the model it held on is one the map no longer names.
 - 2026-11-27: Codex as a host is labelled unmaintained, no longer experimental, and the seat started from Claude Code is named as the maintained use; because on the model Codex lists first since its 6.2 line the design gate failed in five sessions of six, the maintainer does not run Codex as a host and plans no further measurement, and telling users to run the host map's models was found inadequate.

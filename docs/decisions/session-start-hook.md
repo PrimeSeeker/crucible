@@ -26,7 +26,8 @@ It is measured on Git Bash 5.3 (Windows 11) and, on Debian 13.5, on bash
 5.2.37 and on GNU bash 3.2.57 built from source; Apple's `/bin/bash` has
 not run it, and Windows without Git Bash is not served
 (`hooks/README.md` § Hook registration per runtime, § Porting to another
-host). Codex registers no hook (`docs/decisions/runtime-adapters.md`).
+host). Codex and the Antigravity CLI register no hook
+(`docs/decisions/runtime-adapters.md`).
 
 **No guards.** Crucible ships no PreToolUse hook, no branch protection
 and no checkout rule, and names no replacement. Worktree and edit

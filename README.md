@@ -1,7 +1,8 @@
 # crucible
 
 Crucible is a set of process skills for AI coding agents, for Claude Code;
-a Codex port exists and is unmaintained (§ Codex). It turns "I want to
+ports to Codex and to the Antigravity CLI exist and are unmaintained
+(§ Codex, § Antigravity CLI). It turns "I want to
 build X" into a reviewed design, a plan, an implementation by fresh agents
 and a reviewed branch, with you steering through plain-language decisions
 along the way.
@@ -54,7 +55,8 @@ files can override them (§ Configuration).
 ## Platforms and prerequisites
 
 - **Hosts:** Claude Code, tested on 2.1.318. Codex as a host is
-  unmaintained, last measured on codex-cli 0.172.0 (§ Codex).
+  unmaintained, last measured on codex-cli 0.172.0 (§ Codex); so is the
+  Antigravity CLI, tried on agy 1.6.2 (§ Antigravity CLI).
 - **Operating systems:** the startup hook is measured on Windows (Git
   Bash) and Linux, not yet on macOS.
 - **git:** crucible works on branches and worktrees.
@@ -79,7 +81,8 @@ files can override them (§ Configuration).
    claude --plugin-dir ./crucible
    ```
 
-   On Codex, follow `docs/codex.md`.
+   On Codex, follow `docs/codex.md`; on the Antigravity CLI,
+   `docs/antigravity.md`.
 3. **Start a new session in your project.** On Claude Code, crucible's
    hook loads its router (the skill that decides which workflow applies)
    when a session starts, is cleared or is compacted. Success is silent.
@@ -88,14 +91,16 @@ files can override them (§ Configuration).
    crucible. So no notice means it loaded. A session that was already open
    when you installed never ran the hook: start a new one. On Codex,
    crucible registers no hook; check that its sessions reach the router
-   with `docs/codex.md` § Check: routing.
+   with `docs/codex.md` § Check: routing. The Antigravity CLI has no hook
+   of crucible's either: `docs/antigravity.md` § Check: routing.
 
    A headless run that Claude Code marks unattended (`claude -p`, for
    one) gets a short note instead of the router: nobody is there to
    answer crucible's questions, so it loads no crucible skill unless the
    prompt names one. Codex marks no run that way for crucible: turn
    crucible off before a `codex exec` run and back on after it, with the
-   plugin switch in `docs/codex.md` § Turning another router off. A
+   plugin switch in `docs/codex.md` § Turning another router off. An
+   `agy -p` run needs the same (`docs/antigravity.md` § Install). A
    reviewer crucible itself starts that way (§ Configuration) needs no
    switch: its prompt names its task, which held on the one run checked.
 4. **Say what you want to build**, for example "I'd like to add CSV export
@@ -118,7 +123,8 @@ Before installing crucible, turn superpowers off. On Claude Code,
 `claude plugin list` shows its exact name; then
 `claude plugin disable superpowers@<its-marketplace>`. Uninstalling works
 as well; either way, what counts is that no session starts with both. On
-Codex, `docs/codex.md` § Turning another router off gives the config.
+Codex, `docs/codex.md` § Turning another router off gives the config; on
+the Antigravity CLI, `agy plugin disable <name>` does it.
 
 Crucible has no visual companion, superpowers' browser page for showing
 mockups during brainstorming. It was left out on purpose, and a lighter
@@ -242,7 +248,8 @@ your instructions or your answer sent it.
 ## Configuration
 
 Crucible has no config file. Your instruction files (`CLAUDE.md` on Claude
-Code, `AGENTS.md` on Codex, user-level or the project's) and your direct
+Code, `AGENTS.md` on Codex, `AGENTS.md` or `GEMINI.md` on the Antigravity
+CLI, user-level or the project's) and your direct
 requests outrank the skills, so that is how you change a default: name
 another folder for feature folders, name a home for the work a
 feature leaves open, say to work in place rather than in
@@ -262,9 +269,9 @@ remarks on your steering, appear only where your instructions invite
 them, and a line in your instruction file can ask for no notes at all.
 The notes are deleted with the workspace.
 
-**A reviewer from the other model family.** Crucible's review panels run
-on one model family, which can share blind spots. If you use both hosts,
-the maintainer recommends adding one reviewer from the other family to a
+**A reviewer from another model family.** Crucible's review panels run
+on one model family, which can share blind spots. If you also use another host,
+the maintainer recommends adding one reviewer from its family to a
 redteam's first round: a line in your instruction file asks for it (say,
 "add a seat on Codex to each redteam's first round"), and crucible never
 starts one unasked. The evidence is anecdotal: on record it once caught a
@@ -275,8 +282,10 @@ A line can also ask for such a seat in the branch review's full-scope
 passes, beside the branch reviewer; there, as for the branch reviewer's
 own findings, the fixer confirms each finding a fix wave takes before
 editing, and one that does not hold goes to a dispute. A seat on the
-other host spends that host's usage. Only Codex started from Claude Code has been
-measured, not the reverse.
+other host spends that host's usage. The evidence above is all from Codex
+started from Claude Code. A seat on the Antigravity CLI ("add a seat on
+the Antigravity CLI") can be started the same way and has run once, on a
+toy; no other pairing has been tried.
 
 ## Cost, models and permissions
 
@@ -294,7 +303,8 @@ several sessions at once need Max.
 role, a strong model, and the session running the workflow should be on a
 strong model too. Each host's models are named in its host map's Model
 roles entry (`skills/using-crucible/references/claude-code.md`,
-`skills/using-crucible/references/codex.md`).
+`skills/using-crucible/references/codex.md`,
+`skills/using-crucible/references/antigravity.md`).
 
 **Permissions.** Crucible assumes agents can work without you approving
 each step, such as in Claude Code's auto mode. Any other permission setup
@@ -322,7 +332,7 @@ default of crucible's Codex host map, which Codex now describes as
 previous generation, three of three stopped for the approval
 (`docs/codex.md` § Status). The use of
 Codex that is maintained is a review seat started from a Claude Code
-session (§ Configuration, a reviewer from the other model family).
+session (§ Configuration, a reviewer from another model family).
 
 Earlier, on codex-cli 0.162.1, crucible failed two checks: one fresh
 session in three acted before reading the router, and the checklist tool
@@ -331,6 +341,17 @@ accept a call. The desktop app and the IDE extension are untested.
 `docs/codex.md` covers installing it, the two config settings it needs,
 checking that it is the only router and that sessions reach it, and
 rolling back.
+
+## Antigravity CLI
+
+As a host, Google's Antigravity CLI (`agy`) is unmaintained from the
+start: the port is there so that a session can run crucible, and the
+maintainer expects to use it mostly for review seats started from a
+Claude Code session (§ Configuration, a reviewer from another model
+family). In single runs on agy 1.6.2, a session given a small feature
+request read the router and stopped for the design approval, and a review
+seat returned a full report; the rest is untested. `docs/antigravity.md`
+covers installing it, checking it and rolling back.
 
 ## Updates and versions
 
@@ -345,10 +366,11 @@ To update on Claude Code, run `claude plugin update crucible@crucible`,
 then start a new session. To stay on a version, or go back to one,
 install from its tag: `claude plugin marketplace add
 PrimeSeeker/crucible#v<version>` on Claude Code, `--ref v<version>` on
-Codex. Note your installed version before updating: it is the one you
-would go back to. `claude plugin list` and `codex plugin list` show it.
-`docs/dual-runtime.md` § Upgrades and rollback has the full commands for
-both hosts, and those for following `testing`.
+Codex, `/tree/v<version>` after the repository's URL on the Antigravity
+CLI. Note your installed version before updating: it is the one you
+would go back to. `claude plugin list`, `codex plugin list` and
+`agy plugin list` show it. `docs/dual-runtime.md` § Upgrades and rollback
+has the full commands for every host, and those for following `testing`.
 
 ## Glossary
 

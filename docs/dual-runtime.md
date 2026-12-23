@@ -1,11 +1,12 @@
 # Dual-runtime architecture
 
-How one canonical skill tree serves both Claude Code and Codex: what is
+How one canonical skill tree serves Claude Code, Codex and the Antigravity
+CLI (the file keeps its two-host name, which others cite): what is
 canonical, what is adapter-mediated, what each runtime registers, and how
 releases, upgrades and rollbacks stay trustworthy.
 
-Companions: `docs/codex.md` (installing crucible on Codex, its checks and
-rollback). Hook mechanics: `hooks/README.md`.
+Companions: `docs/codex.md` and `docs/antigravity.md` (installing crucible
+on those hosts, its checks and rollback). Hook mechanics: `hooks/README.md`.
 
 ## Layout
 
@@ -14,13 +15,14 @@ rollback). Hook mechanics: `hooks/README.md`.
 .claude-plugin/marketplace.json  # Claude Code marketplace descriptor
 .codex-plugin/plugin.json        # Codex plugin manifest
 .agents/plugins/marketplace.json # Codex marketplace descriptor
+.antigravity-plugin/plugin.json  # Antigravity CLI plugin manifest
 skills/<name>/SKILL.md           # process skills (+ sibling prompt templates, their sources, scripts)
 skills/<name>/agents/openai.yaml # Codex presentation metadata, per skill
 agents/<name>.md                 # Claude Code instrument agents (generated; never hand-edited)
 tools/                           # authoring tools: instrument_agents.py writes/checks templates and agents/
-hooks/                           # SessionStart router injection (Claude Code; Codex registers none)
+hooks/                           # SessionStart router injection (Claude Code; the other hosts register none)
 tests/                           # repo test suite (python -m pytest tests/)
-docs/                            # runtime docs (this file, codex.md), authoring rules, backlog/
+docs/                            # runtime docs (this file, codex.md, antigravity.md), authoring rules, backlog/
 docs/decisions/<slug>.md         # decision records: why crucible is as it is
 docs/upstream.md                 # the upstream map: where superpowers' files went
 docs/crucible/<date>-<slug>/     # one folder per feature: its spec and plan
@@ -38,27 +40,31 @@ Three layers, deliberately not collapsed into each other:
    (`seat-prompt.source.md` beside `seat-prompt.md`) with the sections of the
    shared references
    (`skills/subagent-driven-development/references/seat-rules.md`, and `review-terms.md` beside it for the sections controllers also read) it names
-   spliced in, read by both hosts at the paths they always had; and Claude
+   spliced in, read by every host at the paths they always had; and Claude
    Code's instrument agents (layer 2), each rendered from its template. The
    source and the shared references stay the fixed text's only home.
 2. **Runtime registration** — the manifests and the hook registration that
    tell a host this plugin exists and how to run its hooks
-   (`.claude-plugin/`, `.codex-plugin/`, `.agents/plugins/`, `hooks/hooks.json`
+   (`.claude-plugin/`, `.codex-plugin/`, `.agents/plugins/`,
+   `.antigravity-plugin/`, `hooks/hooks.json`
    — Claude Code's; Codex registers no hook, its manifest declaring
-   `"hooks": {}` — and the per-skill `agents/openai.yaml` presentation files
+   `"hooks": {}`, and the Antigravity CLI none, reading no hooks file but
+   one at the plugin root — and the per-skill `agents/openai.yaml` presentation files
    Codex reads), plus the seven generated instrument agents
    under the repo-root `agents/`, which Claude Code's plugin loader offers as
-   `crucible:<name>` and Codex ignores.
+   `crucible:<name>`, Codex ignores and the Antigravity CLI's loader skips.
 3. **Runtime mapping** — each runtime's adapter, a pair of references under
    `skills/using-crucible/references/` that say how to *enact* a process rule
    on this host: the **host map**
    (`skills/using-crucible/references/claude-code.md`,
-   `skills/using-crucible/references/codex.md`), which every session reads,
-   and the **dispatch reference** beside it (`claude-code-dispatch.md`,
-   `codex-dispatch.md`), which a skill that dispatches seats reads.
+   `skills/using-crucible/references/codex.md`,
+   `skills/using-crucible/references/antigravity.md`), which every session
+   reads, and the **dispatch reference** beside it (`claude-code-dispatch.md`,
+   `codex-dispatch.md`, `antigravity-dispatch.md`), which a skill that
+   dispatches seats reads.
 
 An adapter may map an operation. It may not redefine workflow policy: if a rule
-would read differently on the two runtimes, it belongs in neither adapter. The
+would read differently on two runtimes, it belongs in no adapter. The
 report-file procedure — confirm an instrument's report is on disk, resume it
 once, then persist the text under a mark saying the controller saved it — is
 such a rule: it lives in the dispatch composition's report item, and the Claude
@@ -77,7 +83,7 @@ it.
 
 Each runtime's two references answer the same fixed set of questions, in the
 same order, so a workflow can name an operation once and have it resolve on
-either host.
+any host.
 
 - **The host map** — the instruction files the host reads (user-level and
   project); planning mode; then the Operations list — load a skill, track a
@@ -85,13 +91,13 @@ either host.
   edit, shell, worktree — then Model roles. It is what every session needs:
   on Claude Code the SessionStart hook inlines it into the session, except
   one the host marks unattended, whose note gives its path
-  (`hooks/README.md` § SessionStart injection), and a Codex session reads
-  it from its path, as the router directs.
+  (`hooks/README.md` § SessionStart injection), and a session on another
+  host reads it from its path, as the router directs.
 - **The dispatch reference** — dispatch an instrument, a seat on another
   host, resume an agent, select effort, the agent without instruction files
   (read by `skills/writing-skills/compacting.md`); on Claude Code also the
   report-name filter, searching the workspace and compaction
-  (Codex has no compaction entry). It is what a skill that dispatches seats
+  (no other host has a compaction entry). It is what a skill that dispatches seats
   needs: SDD, redteaming and requesting-code-review each say near their
   start to read it, and to
   read it again after compaction, since the hook re-injects only the host
@@ -115,6 +121,13 @@ Selected divergences worth knowing before reading either runtime's files:
 | edit | the host's edit/write tools | `apply_patch` |
 | shell | the host shell tool | `exec_command` |
 | worktree | a native worktree tool where exposed | no native operation; individual Git invocations through the shell |
+
+The Antigravity CLI follows Codex's column in kind: no hook, instruments by
+the template path, Git through the shell. It differs in that a dispatched
+agent always starts with a clean context, the checklist stays in messages,
+a wait is the end of the controller's turn, and a model's name carries its
+thinking level. A seat on it can be started from Claude Code too, through
+`agy -p`.
 
 Two properties are contracts rather than convenience:
 
@@ -144,11 +157,13 @@ none of it.
   which every session loads, ad hoc dispatches included. A slot card's Model line, or a skill's row for a seat with no card, names a seat's role where it departs from the default; the dispatch composition's § Models and effort holds the rules.
 - **The models** — each host map's **Model roles** entry
   (`skills/using-crucible/references/claude-code.md`,
-  `skills/using-crucible/references/codex.md`): this host's model for each
+  `skills/using-crucible/references/codex.md`,
+  `skills/using-crucible/references/antigravity.md`): this host's model for each
   role and the floor no dispatch goes below. Skills and slot cards name no
   model.
 - **Effort** — each dispatch reference's **Select effort** entry
-  (`claude-code-dispatch.md`, `codex-dispatch.md`): this host's effort
+  (`claude-code-dispatch.md`, `codex-dispatch.md`,
+  `antigravity-dispatch.md`): this host's effort
   mechanism and any exception this host makes to the escalation rule,
   which `skills/subagent-driven-development/references/dispatch-composition.md`
   § Models and effort states.
@@ -180,7 +195,7 @@ depends on the dispatch path:
   `tools/instrument_agents.py` fills the template's one runtime slot with
   "Claude Code" when it renders the agent, and the prompt carries only the
   slot card's filled Slots and Selectors. The generator reads no runtime reference.
-- **Template path** — Codex, and the Claude Code fallback when an instrument agent is not offered: the seat reads its template from the plugin root, and the dispatch's opening line, which names the template, names the runtime its runtime slot stands for.
+- **Template path** — Codex, the Antigravity CLI, and the Claude Code fallback when an instrument agent is not offered: the seat reads its template from the plugin root, and the dispatch's opening line, which names the template, names the runtime its runtime slot stands for.
 - **Controller-composed dispatches** no template serves: the controller names
   the host and tells the seat to use its own tools.
 
@@ -207,19 +222,21 @@ validated without inventing a version field the schema does not have.
 | `.claude-plugin/plugin.json` | yes | the plugin version |
 | `.claude-plugin/marketplace.json` | yes | the entry's version must equal it |
 | `.codex-plugin/plugin.json` | yes | must equal both of the above |
+| `.antigravity-plugin/plugin.json` | yes | must equal the three above |
 | `.agents/plugins/marketplace.json` | **no** | the Codex marketplace schema has no version field; none may be invented at any nesting level |
 
-The automated suite checks all of it: the three versions are equal and present;
+The automated suite checks all of it: the four versions are equal and present;
 the Codex marketplace file contains no `version` key anywhere; both marketplace
 sources point at this repository (`./` / `{"source": "local", "path": "./"}`);
 the Codex plugin manifest's `skills` path points at the canonical tree and its
 `hooks` field is exactly `{}`, with no Codex hook registration file shipped;
+the plugin root holds no other file the Antigravity CLI would load;
 the Codex marketplace entry declares explicit installation and
 authentication policy plus a category; every shipped skill carries its
 `agents/openai.yaml` presentation metadata; and no registration or presentation
 file bakes in any project's policy.
 
-A version change therefore edits three files together, or fails the suite.
+A version change therefore edits four files together, or fails the suite.
 
 **Three branches.** Features land on `master`, with no version change.
 `testing` holds what is on trial, and the maintainer's installs follow
@@ -287,19 +304,25 @@ codex plugin remove crucible@crucible
 codex plugin marketplace remove crucible
 codex plugin marketplace add PrimeSeeker/crucible --ref v<version>
 codex plugin add crucible@crucible
+
+# Antigravity CLI
+agy plugin uninstall crucible
+agy plugin install https://github.com/PrimeSeeker/crucible/tree/v<version>
 ```
 
 **Follow `testing`** to run changes on trial: add the marketplace at
 that branch, with `testing` in place of `v<version>` above, and install.
 To update, on Claude Code run `claude plugin marketplace update crucible`
 and then `claude plugin update crucible@crucible`; on Codex,
-`codex plugin marketplace upgrade crucible`. To go back, pin a release
+`codex plugin marketplace upgrade crucible`; on the Antigravity CLI, run
+the install again. To go back, pin a release
 tag, or re-add the marketplace without a ref to follow `stable` again.
 
 After any install, upgrade or rollback, check routing in a new session. On
 Claude Code, no `crucible: router not loaded` notice means the router
 loaded (`hooks/README.md` § SessionStart injection). On Codex, run
-`docs/codex.md` § Check: routing.
+`docs/codex.md` § Check: routing; on the Antigravity CLI,
+`docs/antigravity.md` § Check: routing.
 
 On Claude Code, a session running through an upgrade keeps its copy of each
 skill it invoked before it, after compaction too, until that skill is invoked
@@ -307,7 +330,8 @@ again, which loads the new version once the session has reloaded its plugins.
 
 A version rollback leaves crucible on. Switching back to another router is
 a separate step: on Claude Code, `claude plugin disable crucible@crucible`
-and re-enable the other; on Codex, `docs/codex.md` § Rollback.
+and re-enable the other; on Codex, `docs/codex.md` § Rollback; on the
+Antigravity CLI, `docs/antigravity.md` § Rollback.
 
 On Codex all of this is per surface: the CLI is the one tested, and the
 desktop app and IDE extension are untested (`docs/codex.md` § Status).

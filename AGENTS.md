@@ -1,8 +1,8 @@
 # Working on crucible
 
 Instructions for agents (and people) changing this repository. Crucible is a
-process plugin for Claude Code and Codex: one canonical skill tree serves
-both hosts, and per-host adapters map the host mechanics. What it is and how
+process plugin for Claude Code, Codex and the Antigravity CLI: one canonical
+skill tree serves every host, and per-host adapters map the host mechanics. What it is and how
 to install it: `README.md`; the layout: `docs/dual-runtime.md`.
 
 ## Where things are
@@ -61,7 +61,7 @@ to install it: `README.md`; the layout: `docs/dual-runtime.md`.
   to each host's own skill tooling and guidance, so it names the hosts,
   and no model. The claude-ism scanner (`tests/claudeism_scanner.py`, run
   by `tests/test_claudeism_scanner.py`) checks shipped text for
-  host-specific terms, Claude and Codex model names included; its
+  host-specific terms, Claude, Codex and Gemini model names included; its
   allowlist is `tests/claudeism-allowlist.txt`.
 - **The seven dispatch templates and `agents/` are generated.** Never edit
   either by hand: edit the template's source beside it (`seat-prompt.md`'s
@@ -140,14 +140,14 @@ print why. A skip is not a pass. The suite launches no model.
   branch by rebasing onto it, not merging.
 - A feature's landing changes no version and updates no install.
 - A trial puts landed work on the maintainer's installs, which follow
-  `testing`: set the version in the three manifests to the next
+  `testing`: set the version in the four manifests to the next
   pre-release of the version the release will take (`0.38.0-rc.1`, then
   `rc.2`) in a commit landed on `master` as above, fast-forward `testing`
   to it, and update the installs. That version is the next minor once
   anything since the last release changes behaviour, the next patch until
   then. No tag, no GitHub release.
 - A release is cut from what `testing` has run: on a branch from its tip,
-  set the version in the three manifests to the pre-release's without its
+  set the version in the four manifests to the pre-release's without its
   suffix; tag that commit `v<version>`; fast-forward `testing` and
   `stable` to it and merge it into `master`; publish a GitHub release
   with a few lines of notes. `stable`, the default branch, holds only

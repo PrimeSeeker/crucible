@@ -143,6 +143,14 @@ TERMS: tuple[Term, ...] = (
     Term("terra", r"\bterra\b", "Codex model line outside the model mapping"),
     Term("astra", r"\bastra\b", "Codex model line outside the model mapping"),
     Term("luna", r"\bluna\b", "Codex model line outside the model mapping"),
+    # Gemini models, which the Antigravity CLI runs: the slug its command line
+    # takes, or the display name its dispatch tool takes. The display name
+    # needs its "Gemini", so the element words alone stay ordinary words.
+    Term(
+        "gemini-model",
+        r"\bgemini-[\w.-]*\w|\bgemini\s+(?:neon|carbon|hydrogen|helium|argon)\b",
+        "Gemini model name outside the model mapping",
+    ),
 )
 
 TERM_IDS = frozenset(term.id for term in TERMS)

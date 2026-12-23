@@ -1,6 +1,6 @@
-"""Codex packaging, the one registration, presentation metadata.
+"""Every host's packaging, the one registration, presentation metadata.
 
-Covers both hosts' packaging, with Codex registering no hook:
+Covers the three hosts' packaging, only Claude Code registering a hook:
 
 - happy: both plugin manifests (``.claude-plugin/plugin.json``,
   ``.codex-plugin/plugin.json``) and both marketplace entries
@@ -12,6 +12,9 @@ Covers both hosts' packaging, with Codex registering no hook:
   exactly ``{}``, which suppresses the auto-discovery of
   ``hooks/hooks.json`` that a missing field would trigger -- and no Codex
   registration file exists;
+- happy: the Antigravity manifest is the one agy loads, names the plugin
+  and carries a version, and nothing at the plugin root registers a hook
+  or rules there;
 - happy: the Claude registration registers exactly one event,
   SessionStart, with one hook script, ``hooks/session-start``, and is
   pinned whole: its native variables, its ``startup|clear|compact``
@@ -54,6 +57,7 @@ CLAUDE_MANIFEST = REPO_ROOT / ".claude-plugin" / "plugin.json"
 CLAUDE_MARKETPLACE = REPO_ROOT / ".claude-plugin" / "marketplace.json"
 CODEX_MANIFEST = REPO_ROOT / ".codex-plugin" / "plugin.json"
 CODEX_MARKETPLACE = REPO_ROOT / ".agents" / "plugins" / "marketplace.json"
+ANTIGRAVITY_MANIFEST = REPO_ROOT / ".antigravity-plugin" / "plugin.json"
 
 CLAUDE_HOOKS = REPO_ROOT / "hooks" / "hooks.json"
 #: The Codex registration crucible no longer ships. Named only so its
@@ -370,8 +374,34 @@ def test_version_bearing_metadata_is_synchronized() -> None:
             "version"
         ),
         ".codex-plugin/plugin.json": _load(CODEX_MANIFEST).get("version"),
+        ".antigravity-plugin/plugin.json": _load(ANTIGRAVITY_MANIFEST).get(
+            "version"
+        ),
     }
     assert not validate_version_sync(versions), versions
+
+
+# --- the Antigravity CLI: a manifest, and nothing else it would load -----
+
+
+def test_antigravity_manifest_names_the_plugin() -> None:
+    """agy names the installed folder and the plugin by the manifest's
+    ``name``; the presentation fields are the ones Claude Code's carries."""
+    # Consumer: agy's plugin loader and `agy plugin install`.
+    data = _load(ANTIGRAVITY_MANIFEST)
+    problems = validate_claude_plugin_manifest(data)
+    assert not problems, "\n".join(problems)
+    assert data["name"] == PLUGIN_NAME
+
+
+def test_plugin_root_holds_nothing_else_the_antigravity_loader_reads() -> None:
+    """The break: a root ``plugin.json``, which could be taken for the
+    manifest; a root ``hooks.json``, which agy would run as crucible's hooks,
+    though crucible registers none there; a root ``rules/``, which it would
+    load into every session."""
+    # Consumer: agy's plugin loader, which reads these paths at the root.
+    for name in ("plugin.json", "hooks.json", "rules"):
+        assert not (REPO_ROOT / name).exists(), f"root {name} is loaded by agy"
 
 
 # --- edge: no invented marketplace version field ------------------------
@@ -512,6 +542,7 @@ _UNC_ANCHOR = re.compile(r"^\\\\[^\\]")
     [
         CLAUDE_HOOKS,
         CODEX_MANIFEST,
+        ANTIGRAVITY_MANIFEST,
         CLAUDE_MANIFEST,
         CODEX_MARKETPLACE,
         CLAUDE_MARKETPLACE,
@@ -519,6 +550,7 @@ _UNC_ANCHOR = re.compile(r"^\\\\[^\\]")
     ids=[
         "claude-hooks",
         "codex-plugin",
+        "antigravity-plugin",
         "claude-plugin",
         "codex-market",
         "claude-market",
