@@ -308,7 +308,7 @@ def test_marketplace_sources_point_at_this_repository() -> None:
 def test_codex_manifest_paths_point_at_the_canonical_tree() -> None:
     """No copied or generated skill tree: the Codex package points at the
     one canonical ``skills/`` directory, the rendered templates inside it at
-    the paths both hosts read."""
+    the paths every host reads."""
     data = _load(CODEX_MANIFEST)
     assert data["skills"] == "./skills/"
     assert (REPO_ROOT / "skills").is_dir()
@@ -398,10 +398,10 @@ def test_plugin_root_holds_no_other_known_antigravity_component() -> None:
     """The break: a root ``plugin.json``, which could be taken for the
     manifest; a root ``hooks.json``, which agy would run as crucible's hooks,
     though crucible registers none there; a root ``rules/``,
-    ``mcp_config.json`` or ``themes/``, which it would load into every
-    session."""
+    ``mcp_config.json``, ``themes/`` or ``sidecars/``, which it would load
+    into every session."""
     # Consumer: agy's plugin loader, which reads these paths at the root.
-    for name in ("plugin.json", "hooks.json", "rules", "mcp_config.json", "themes"):
+    for name in ("plugin.json", "hooks.json", "rules", "mcp_config.json", "themes", "sidecars"):
         assert not (REPO_ROOT / name).exists(), f"root {name} is loaded by agy"
 
 

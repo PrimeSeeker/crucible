@@ -234,7 +234,7 @@ it, read afresh at each pass as a spec campaign reads them each round, so
 crucible keeps no seat set of its own; what the failure needs is that
 the controller never leaves an asked-for seat out by its own choice, and
 that a pass lacking one says so. The mechanism serves any number of
-extra seats on either host, the controller's generalization of the
+extra seats on any host, the controller's generalization of the
 maintainer's answer: "In abstract, fully parallel review would be nice
 (partially to support more model diversity, partially to support
 different frames, similarly to redteaming). In practice I don't expect

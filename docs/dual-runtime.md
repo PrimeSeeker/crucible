@@ -231,7 +231,7 @@ sources point at this repository (`./` / `{"source": "local", "path": "./"}`);
 the Codex plugin manifest's `skills` path points at the canonical tree and its
 `hooks` field is exactly `{}`, with no Codex hook registration file shipped;
 the plugin root holds none of the other components the Antigravity CLI is
-known to load from there (a second manifest, hooks, rules, MCP servers, themes);
+known to load from there (a second manifest, hooks, rules, MCP servers, themes, sidecars);
 the Codex marketplace entry declares explicit installation and
 authentication policy plus a category; every shipped skill carries its
 `agents/openai.yaml` presentation metadata; and no registration or presentation

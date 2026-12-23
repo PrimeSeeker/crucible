@@ -53,7 +53,7 @@ the backlog item that decides it.
 
 | upstream | where it went | reason |
 |---|---|---|
-| executing-plans' fallback for a host without subagents (`superpowers/skills/executing-plans/SKILL.md`) | — | Both supported hosts dispatch subagents, and crucible's review gates need a fresh reviewer seat that a host without them cannot supply. |
+| executing-plans' fallback for a host without subagents (`superpowers/skills/executing-plans/SKILL.md`) | — | Every supported host dispatches subagents, and crucible's review gates need a fresh reviewer seat that a host without them cannot supply. |
 | verification-before-completion as a skill (`superpowers/skills/verification-before-completion/SKILL.md`) | the router's evidence line, the implementer's quoted-run rule, SDD Finish's suite run | One always-loaded line instead of a skill that has to trigger; each seat states its own checks. |
 | test-driven-development's red-green-refactor walkthrough and its "every new function has a test" checklist (`superpowers/skills/test-driven-development/SKILL.md`) | the implementer and task-reviewer prompts | Review checks RED before GREEN, not a coverage checklist, and whether new tests are adequate is the reviewer's judgment. |
 | process diagrams (brainstorming, subagent-driven-development) and worked examples (SDD's Example Workflow, requesting-code-review's example, the code reviewer's Example Output) | numbered steps | Every session that loads the skill reads them, and they drew upstream's flow, which the rewrite changed. |
