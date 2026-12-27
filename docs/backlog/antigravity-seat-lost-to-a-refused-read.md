@@ -1,4 +1,4 @@
-# A headless Antigravity seat refused one read returns no report at all
+# A headless Antigravity seat refused one tool call returns no report at all
 
 ## Observation
 
@@ -19,6 +19,13 @@
   the feature workspace, and a card saying so, the seat returned a whole
   report. That the refused read was one outside the worktree is inferred
   from this, not shown.
+- In another feature's branch review (2026-12-27, Windows), a
+  seat ended the same way, exit 0 and an empty report, over the `command`
+  permission. The message named no command. The same kind of card had
+  given a whole report two passes earlier. For the next pass the
+  controller put the range's diff in the workspace as a file and had the
+  card name the few git commands to use; the seat's usage quota ran out
+  before it could show whether that helps (exit 3, empty report).
 
 ## Follow-up
 
@@ -28,4 +35,6 @@ workspace's `scratch/`, with the card naming the copies. It costs a few
 copies per dispatch, which must be of the version the controller runs.
 The other way, an allow rule for the plugin root in the operator's own
 Antigravity settings, is theirs to make. First find what decides whether
-such a read is refused, since two of three runs were not. One instance.
+such a read is refused, since two of three runs were not. For commands
+the like would be the diff handed over as a file and the allowed commands
+named in the card. Two instances, one of a read and one of a command.
