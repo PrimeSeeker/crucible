@@ -289,10 +289,12 @@ of 194 such commands; an allow rule for `git` would also cover what
 changes the repository, so that case is left to the check for an empty
 report. Copying the template into the worktree, proposed first, prevents
 nothing: one of the three seats had the copies. By the permissions agy logs
-at its start, a list given with the command replaces the same list in the
-user's settings and leaves the others: with an allow and a deny rule saved,
-the run kept the deny rule and lost the allow rule. So the reference has
-the controller add the user's own allow entries. (Basis: measured;
+at its start, an allow list given with the command replaces the one in the
+user's `antigravity-cli/settings.json` and leaves the deny and ask lists
+there: with one rule saved in each, the run lost the allow rule alone. So
+the reference has the controller add the user's own allow entries. Not
+measured: allow entries saved in agy's shared `config/config.json`, whose
+form was not found. (Basis: measured;
 judgment, an agent's proposal, accepted by the maintainer, for the rule and
 its width; judgment, an agent's call the maintainer has not ruled on, for
 adding the user's entries.)
@@ -342,6 +344,7 @@ preference.)
 
 ## Changes
 
+- 2026-12-31: the controller adds the operator's saved allow entries to the Antigravity seat's setting; because an allow list given with the command replaces the saved one for that run (§ The Antigravity CLI).
 - 2026-12-31: the Antigravity seat's command allows, for its run only, a read of the worktree's `.git` file; because agy refuses that read, seats try it when `git` fails in the sandbox, and the refusal ends the run with an empty report (§ The Antigravity CLI).
 - 2026-12-23: the Antigravity CLI joins as a third host, unmaintained from the start, and as a review seat started from Claude Code; because the maintainer wants its review agents and the ability to run a session there, and single runs showed routing, the design gate, a seat and a dispatch working (§ The Antigravity CLI).
 - 2026-12-22: the dispatch reference gains the agent without instruction files, read by the compacting procedure (`docs/decisions/authoring-crucible.md` § writing-skills).
