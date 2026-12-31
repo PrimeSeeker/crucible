@@ -61,6 +61,12 @@
   built work), one reader coded 200 as special cases. 140 of them sat on 29
   mechanisms holding three or more each, and in 28 of the 29 they had
   entered in more than one phase.
+- They mostly do not repeat from one feature to the next, so a rule for the
+  whole project would not reach many. Two fresh readers grouped the 200 by
+  the one rule that would decide them: 60 and 7 cases fell in groups
+  spanning three or more features, and 28 and 3 of those came after the
+  second feature to meet the group, the most such a rule made then could
+  have spared.
 - Redesigning a mechanism once its cases gather was tested on that
   project's code as it stood at that point, and scored on what its later
   reviews had really found (2026-12-31). No rule was written: each test
