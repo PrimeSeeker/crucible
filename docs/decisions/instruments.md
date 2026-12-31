@@ -44,12 +44,13 @@ part of the assignment: the composition's seventh item, and a line in
 every template.
 
 **Report files.** Every instrument writes its own report file, a write
-its template names as the exception to a host rule against report files,
-saying why the controller requires the file, but for the branch reviewer
-in standalone mode,
+its template says overrides a host rule against report files, by the
+operator's choice of the workflow, saying why the controller asks for the
+file and that the clash is known, to be mentioned only by a seat that
+thinks the override wrong; but for the branch reviewer in standalone mode,
 which returns its report as its final message; and if the host refuses the write it returns the
 report as text and says so. A seat the controller composes itself is
-given the same exception and reason, copied into its dispatch
+given the same passage, copied into its dispatch
 (`skills/subagent-driven-development/references/dispatch-composition.md`,
 item 5). Review seats and the adjudicator write under
 the feature workspace's `sdd/reports/` and `sdd/branch-review/`
@@ -470,6 +471,37 @@ reports. One campaign's mix of seats cannot say whether something changed
 since the 10 of 255. The cost is a line in a reply. (Basis: measured, one
 campaign.)
 
+On 2026-12-31 § Report file came to call the host's bar a default that
+this workflow, by the operator's choice, overrides, and the clash a known
+one, to be mentioned only by a seat that thinks the override wrong. The
+reports had risen: by a text match over seat transcripts from 2026-12-15
+on, 3 of 260 seats on Opus 5.5 named the clash and 356 of 990 on Opus 5.6,
+the wording unchanged between them. The host's version moved at about the
+same time, so which of the two did it is not known. Of the redteam seats
+on Opus 5.6 from 2026-12-23 on, all on one code project, 103 of 140 named
+it. Many said they had followed the stated exception: they understood it,
+and answered the question on what was off. The host's note, quoted again
+by a subagent that day, was still a flat "Do NOT", with no exception for
+files that were asked for. That it encodes a default preference is the
+maintainer's reading; the seat text says so and does not give it as the
+host's motive.
+
+Two micro-tests did not show that the wording works. Their seats were
+general-purpose agents on Opus 5.6 reading the redteam template from a
+file, each reviewing a shipped spec. In the first, 2 of 5 named the clash
+under the old wording and 1 of 5 under the new without its last sentence,
+on a spec already marked landed, which most seats named as what was off
+instead. In the second, 1 of 6 under the old, 0 of 6 under the new without
+the last sentence and 0 of 6 with it. The old wording barely drew the
+report there, so there was little to improve on; the likely cause is that
+an instrument carries its template in its system prompt, beside the
+host's note. All 28 seats wrote their file, and none disputed the
+override. Real use is to show the effect: a recount of redteam seats once
+an install carries the wording, against the 103 of 140. (Basis: measured,
+for the counts; the maintainer's preference, for calling the bar a
+default; judgment, accepted by the maintainer, for the last sentence and
+for shipping untested.)
+
 ### The plugin root
 
 On 2026-10-08 the implementer's template named systematic-debugging and
@@ -610,6 +642,7 @@ judgment, accepted by the maintainer.)
 
 ## Changes
 
+- 2026-12-31: § Report file calls the host's bar on report files a default the workflow overrides by the operator's choice, and the clash known, to be mentioned only by a seat that thinks the override wrong, in place of naming the dispatch the exception; because seats on Opus 5.6 that followed the exception still reported the clash. Two micro-tests did not settle whether it works.
 - 2026-12-23: a campaign in which 8 of 19 seats named the clash between § Report file and the host's bar is recorded, all 19 having written their file and a controller's repeat of the exception not having quieted it. No position changes.
 - 2026-12-19: a fresh look's assignment grants it fresh agents of its own as a stand-in for a step no run has shown; because its mandate now runs such a step, and the no-delegation item stands unless an assignment grants it.
 - 2026-12-08: a blind read of four reads the seat templates leave to their seats is recorded, with its two lessons, and the maintainer's ruling keeping the implementer's § Premise findings; no position changes, since no comparison settled a pointer.
