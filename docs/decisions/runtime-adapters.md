@@ -275,6 +275,24 @@ to, and ran once agy let it outside, with nobody asked. In smaller runs of
 the command the saved text opened with the seat's interim messages; in this
 one it did not. (Basis: measured, one run and two smaller ones.)
 
+The seat command allows, for its run only, a read of the worktree's `.git`
+file. Of one code project's agy runs of 2026-12-24 to 2026-12-29, four
+ended with exit 0 and an empty report after a refused tool call. The saved
+conversations show that three had tried to read that file; no other of the
+113 then saved tried it, and none was refused a read under the plugin root
+or in the temporary folder. In a throwaway linked worktree (agy 1.6.7,
+Windows 11) the read was refused again and ended the run, and with the
+allow rule three runs of three read the file and finished, one by a
+backslash path and one by the command as shipped. The fourth refusal was a
+`git` command outside the sandbox whose safety check did not complete, one
+of 194 such commands; an allow rule for `git` would also cover what
+changes the repository, so that case is left to the check for an empty
+report. Copying the template into the worktree, proposed first, prevents
+nothing: one of the three seats had the copies. Not measured: whether the
+rule adds to or replaces allow rules in the operator's own settings, which
+held none. (Basis: measured; judgment, an agent's proposal, accepted by the
+maintainer, for the rule and its width.)
+
 No hook, though the event exists and worked: discovery reached the router
 without it, and a hook would inject the router into every `agy -p` review
 seat, the main use. Upstream reaches its router on agy by discovery too,
@@ -320,6 +338,7 @@ preference.)
 
 ## Changes
 
+- 2026-12-31: the Antigravity seat's command allows, for its run only, a read of the worktree's `.git` file; because agy refuses that read, seats try it when `git` fails in the sandbox, and the refusal ends the run with an empty report (§ The Antigravity CLI).
 - 2026-12-23: the Antigravity CLI joins as a third host, unmaintained from the start, and as a review seat started from Claude Code; because the maintainer wants its review agents and the ability to run a session there, and single runs showed routing, the design gate, a seat and a dispatch working (§ The Antigravity CLI).
 - 2026-12-22: the dispatch reference gains the agent without instruction files, read by the compacting procedure (`docs/decisions/authoring-crucible.md` § writing-skills).
 - 2026-12-10: telling Codex users to run the host map's models stays rejected for a changed reason; because the map's default and alternate roles moved to the 6.2 line (`docs/decisions/model-roles-and-effort.md`), on whose default the design gate failed, and the model it held on is one the map no longer names.

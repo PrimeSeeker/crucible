@@ -29,9 +29,11 @@ You edit nothing, the feature workspace included, and never change this checkout
 
 The reviewed branch is in your worktree. Inspect history with `git show`, `git diff` and `git log`; for another revision's working copy, add a throwaway worktree under the host's temporary directory, named for your scratch directory (`git worktree add <tmp>/<scratch-name>-<sha> <sha>`).
 
+[[when run = standalone]]
 ## Standalone Mode
 
-A report file of "none" means standalone mode: the branch had no SDD run, so no feature workspace, ledger or Decision Log. Read no `sdd/` path; a deviation from binding content is an ordinary finding, not DRIFT.
+The branch had no SDD run, so no feature workspace, ledger or Decision Log. Read no `sdd/` path; a deviation from binding content is an ordinary finding, not DRIFT.
+[[end]]
 
 ## Your Mandate, in One Line
 

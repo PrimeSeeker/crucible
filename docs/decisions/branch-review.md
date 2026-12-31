@@ -12,7 +12,7 @@
 
 **The loop.** A fix wave opens for what must change before landing, which the skill states with its cost, and otherwise only as the cleanup wave; a defect counts at the controller's grade where that is higher than the reviewer's,  and a wave's fixer completes an incomplete fix once within it: one fresh implementer with the complete findings list, then a scoped re-review, disputes ruled as `docs/decisions/adjudication.md` states. A wave that leaves no BLOCKER or MAJOR open is followed by a full-scope pass, and the pass that ends the review is the branch review's terminal pass, a branch-reviewer dispatch. The cap is three waves, every wave counting; a finding that would need a fourth goes to the operator as a decision ask. A premise finding is a decision ask, not an open BLOCKER or MAJOR, and holds no merge gate by itself. Off the very-small lane a DRIFT finding is a decision ask to the operator, revert or repair; on the lane, drift from the note is a wave finding. A red suite at SDD's Finish is a BLOCKER that opens a wave. A conflict the controller resolves by hand, in a rebase or at the merge, takes a full-scope pass on the result before landing (`skills/subagent-driven-development/references/finish.md`, step 5). Fixes are never the controller's, the very-small lane excepted (`crucible:requesting-code-review § The branch-review loop`; `skills/subagent-driven-development/references/drift.md`).
 
-**Extra seats.** Beside the branch reviewer, a full-scope pass runs every extra seat, on any host, that the operator's instructions or request ask for at it; crucible never proposes one, and the controller never leaves one out by its own choice. Each report is taken by itself as the branch reviewer's is, nothing in one lowering, closing or answering anything in another, and the review ends on a pass none of whose reports leaves a BLOCKER or MAJOR open. An extra seat owes no verdict; a lost one is not replaced and holds up nothing, its loss named in the ledger, and in the close readout where the terminal pass lacks it. A seat on another host is told its time limit (`skills/requesting-code-review/extra-seats.md`; `skills/subagent-driven-development/references/finish.md`; `skills/using-crucible/references/claude-code-dispatch.md`).
+**Extra seats.** Beside the branch reviewer, a full-scope pass runs every extra seat, on any host, that the operator's instructions or request ask for at it; crucible never proposes one, and the controller never leaves one out by its own choice. Each report is taken by itself as the branch reviewer's is, nothing in one lowering, closing or answering anything in another, nor entering the ledger or another file a seat's card points at before the pass's last seat has returned or been lost, and the review ends on a pass none of whose reports leaves a BLOCKER or MAJOR open. An extra seat owes no verdict; a lost one is not replaced and holds up nothing, its loss named in the ledger, and in the close readout where the terminal pass lacks it. A seat on another host is told its time limit (`skills/requesting-code-review/extra-seats.md`; `skills/subagent-driven-development/references/finish.md`; `skills/using-crucible/references/claude-code-dispatch.md`).
 
 **Changes that ride a wave.** An improvement the controller adopts, an operator's ruling and work the operator asked for enter a wave's findings list as labelled changes, applied or declined with a reason; with no defect to confirm, none is answered NOT CONFIRMED or disputed. A declined ruling or requested change goes back to the operator in the next close readout; a declined improvement is work left open (`crucible:requesting-code-review § The branch-review loop`; `skills/subagent-driven-development/references/very-small-lane.md`; `docs/decisions/records-and-workspace.md`).
 
@@ -22,7 +22,7 @@
 
 **The cleanup wave.** Once the review has ended with a wave left under the cap, the controller may open one more per branch, for the minors, leads and improvements it judges worth a fixer, a re-review and a full-scope pass; polish that changes nothing a reader would do or believe is not. It runs as any wave, counted against the cap (`crucible:requesting-code-review § The branch-review loop`).
 
-**Standalone mode.** On a branch with no SDD run, the reviewer gets no ledger inputs and returns its report as its final message, and the invoking agent handles the findings under `crucible:receiving-review`, with no wave loop, no cap and no cleanup wave (`crucible:requesting-code-review § Standalone mode`; `skills/requesting-code-review/code-reviewer.md` § Standalone Mode).
+**Standalone mode.** On a branch with no SDD run, the reviewer gets no ledger inputs and returns its report as its final message, and the invoking agent handles the findings under `crucible:receiving-review`, with no wave loop, no cap and no cleanup wave. The card's `run` selector alone says that a review is standalone; its report slot says nothing of it (§ Why, One owner, and a standalone use; `crucible:requesting-code-review § Standalone mode`; `skills/requesting-code-review/code-reviewer.md` § Standalone Mode).
 
 **Review seats build their own diff.** The task reviewer, re-reviewer, branch reviewer and adjudicator each check that both ends of their range are commits and the base an ancestor of the head, have git write the diff into files in their scratch subdirectory, and read it there; a failed check is reported, never reviewed as an empty diff. The controller records the base before each dispatch, never uses `HEAD~1`, and never takes the diff into its own context (`skills/subagent-driven-development/references/seat-rules.md` § Building the diff; `skills/subagent-driven-development/task-reviewer-prompt.md` § Diff Under Review; `skills/requesting-code-review/code-reviewer.md` § Git Range to Review).
 
@@ -354,6 +354,16 @@ withdrew the design's approved non-goal of adding no host mechanics.
 (Basis: measured, for the time-boxed seats; judgment, the controller's
 proposal, accepted by the maintainer.)
 
+A pass's findings wait for its last seat before they enter the ledger or
+another file a seat's card points at. In one code project's review
+(2026-12-27) the controller entered the findings of the seat that came back
+first while the branch reviewer was still reading; the branch reviewer read
+the ledger and wrote that another seat raised two of its points, so whether
+it would have found them alone cannot be told. That does by accident what
+is rejected above, one seat's findings reaching another as leads, and no
+status check shows it, the ledger being untracked. (Basis: a single
+incident; judgment, an agent's proposal, accepted by the maintainer.)
+
 ### What the branch reviewer does with the extra seat's findings
 
 A backlog item held that the branch reviewer reads without running: on two
@@ -644,6 +654,21 @@ merging any branch", as upstream's "Before merge to main" does: an edit
 made under the trivial-edit waiver is already outside the process. (Basis: judgment, accepted by the
 maintainer; external, for upstream's trigger.)
 
+Until 2026-12-31 the template took a report slot of "none" for standalone
+mode. A seat on another host writes no report file, so controllers wrote
+"none" there, though the card asks for the path, and the seat was then
+barred from every `sdd/` path. On one code project and crucible's own
+repository, 13 of the 27 features whose cards for extra seats were found
+(2026-12-21 to 2026-12-31) had such a card. Fourteen reports of the Codex
+seat, over 8 features, say that the standalone rule clashed with the card,
+and by six of them the seat left `sdd/` reports unread for it. The
+`run` selector now says it outright. The other way, a sentence telling the
+controller to keep the path in the slot, is shorter, and the card already
+asked for that. No seat on another host has been run under the selector.
+(Basis: measured, by a script's search of saved cards and reports, one
+reader taking the clash from the seats' own words; judgment, an agent's
+proposal, accepted by the maintainer, for the selector.)
+
 ### The last line of defence
 
 The maintainer asked for the reviewers' mandate to be extended "to
@@ -929,6 +954,7 @@ controller put, "OK with 1, I guess".)
 
 ## Changes
 
+- 2026-12-31: the card's `run` selector says that a review is standalone, no longer a report slot of "none"; because controllers wrote "none" for seats that write no report file, in 13 of 27 features, and the seat then left `sdd/` reports unread (§ One owner, and a standalone use). Nothing of a pass's reports enters the ledger, or another file a seat's card points at, before the pass's last seat has returned or been lost; because a branch reviewer read another seat's findings there mid-pass (§ Extra seats in a full-scope pass).
 - 2026-12-23: a comparison of the branch reviewer's reports with the extra seat's over 31 passes is recorded, and the template stays as it is; because the backlog item that asked for a run on the seat's own input blamed the wrong cause: the reviewer mostly looked at the same behaviour and cleared it, graded it lower or said nothing, whether or not it ran code (§ What the branch reviewer does with the extra seat's findings).
 - 2026-12-18: the branch reviewer's triage gains `GONE` for a deferred line the tree no longer has, which Finish leaves out of the work left open where every report of the terminal pass gives it, because Finish kept filing lines later waves had fixed; a ledger mark hiding such lines from later passes is rejected (§ Lines the tree no longer has); a site or case missing from a list in an open item the branch files is a MINOR unless the list is promised complete, because a census drew a BLOCKER or MAJOR at every pass of one review, and a wording test moved its one omission-only finding to MINOR without demoting wrong rows (§ Lists in open items); a severity definition tested beside them is rejected (§ A severity definition, tested and not written).
 - 2026-12-17: the section states what a wave costs and is for, in place of the lists of what opens one, what rides one and what the cleanup wave may not take; a wave's fixer completes once, within the wave, what the re-review finds incomplete; every minor left gets a reason in the close readout; a break restored to what the base did, where that gives up nothing the operator approved, is a fix they are told of, no longer asked about; a correction without a wave rests on any review seat's evidence, not only a pass's MINOR; the controller may grade a defect above its reviewer; a lead confirmed as an intent or scope gap no longer opens a wave at any severity, the reviewer staking it MAJOR unless the operator would plainly let it land (§ A confirmed gap goes by its grade); because four backlog items recorded the lists blocking the sensible move, and paper tests resolved those cases on the new text with no overstep (§ Purposes in place of lists).

@@ -23,6 +23,9 @@
 - lane: very-small | off
   - very-small: the lane passage under Binding Content, the goal check and its report section; on the very-small lane
   - off: none; any other branch, standalone mode included
+- run: standalone | off
+  - standalone: the Standalone Mode section; on a branch with no SDD run
+  - off: none; on a branch with one, whatever its report slot holds
 
 ## Dispatch
 
