@@ -288,10 +288,14 @@ backslash path and one by the command as shipped. The fourth refusal was a
 of 194 such commands; an allow rule for `git` would also cover what
 changes the repository, so that case is left to the check for an empty
 report. Copying the template into the worktree, proposed first, prevents
-nothing: one of the three seats had the copies. Not measured: whether the
-rule adds to or replaces allow rules in the operator's own settings, which
-held none. (Basis: measured; judgment, an agent's proposal, accepted by the
-maintainer, for the rule and its width.)
+nothing: one of the three seats had the copies. By the permissions agy logs
+at its start, a list given with the command replaces the same list in the
+user's settings and leaves the others: with an allow and a deny rule saved,
+the run kept the deny rule and lost the allow rule. So the reference has
+the controller add the user's own allow entries. (Basis: measured;
+judgment, an agent's proposal, accepted by the maintainer, for the rule and
+its width; judgment, an agent's call the maintainer has not ruled on, for
+adding the user's entries.)
 
 No hook, though the event exists and worked: discovery reached the router
 without it, and a hook would inject the router into every `agy -p` review

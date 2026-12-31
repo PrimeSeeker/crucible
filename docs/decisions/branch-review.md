@@ -664,8 +664,9 @@ seat, over 8 features, say that the standalone rule clashed with the card,
 and by six of them the seat left `sdd/` reports unread for it. The
 `run` selector now says it outright. The other way, a sentence telling the
 controller to keep the path in the slot, is shorter, and the card already
-asked for that. No seat on another host has been run under the selector.
-(Basis: measured, by a script's search of saved cards and reports, one
+asked for that. One Codex seat, reviewing this change on the new template
+with "none" in its slot, reported no clash; its card named no `sdd/`
+report, so a seat reading one is not shown. (Basis: measured, by a script's search of saved cards and reports, one
 reader taking the clash from the seats' own words; judgment, an agent's
 proposal, accepted by the maintainer, for the selector.)
 
