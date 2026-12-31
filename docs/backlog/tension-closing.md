@@ -75,7 +75,8 @@
   with five or more; within a feature the files with earlier citations had
   the higher rate in 7 of 9. A file is not a mechanism, piles older than
   the ten days are unseen, and one finding named by three seats counts
-  three times.
+  three times. Nor can a rate per changed line show a change that costs
+  more: the cost enlarges its divisor.
 - Redesigning a mechanism once its cases gather was tested on that
   project's code as it stood at that point, and scored on what its later
   reviews had really found (2026-12-31). No rule was written: each test
@@ -134,6 +135,22 @@
     finding's situation and passed: the rule they asserted was weaker than
     what the review asked. A test that fails on the code as it stands
     cannot show a later loss in the same place.
+  - The cost of a later change once its finding is known, on two of those
+    mechanisms (2027-01-01): missed. Eight implementers each fixed one
+    later finding that every version had missed, on a redesign or on the
+    ordinary fix, saying first which places they expected to change; one
+    pair, on a finding where both starting points held the same code,
+    showed how far two implementers differ. By a blind scorer's reading
+    all eight handled their finding, and none newly failed a project test.
+    The change needed was one place in seven and two in the eighth, each
+    named beforehand. On the three findings where the code differed, the
+    redesigns' implementers changed 7, 14 and 17 functions against 4, 9
+    and 6; the same-code pair differed 5 against 2, so this shows no gain
+    rather than a loss. The scorer found four minor losses, three on a
+    redesign, every one in a place changed beyond the one needed, where
+    the implementer followed the same flaw elsewhere. Nothing here was
+    hard to change on either starting point: what differed was how wide
+    a fix went, not whether it was right.
   - Limits: one project, rulings by reading and not by running, few runs a
     mechanism, and mechanisms picked because their later findings were
     known. Rule counts compare only within one reader: five readers counted
@@ -152,7 +169,10 @@
   lowers that at a price worth paying. Redesigning where special cases
   gather needs new evidence before it is tried again; a rule count as its
   goal, and a longer run of checks and restatements, have been tried.
-  So has a mechanism's rule written as tests over generated situations.
+  So have a mechanism's rule written as tests over generated situations,
+  and the cost of a known later change on a redesign. Unmeasured: what a
+  fix's search for the same flaw elsewhere prevents against what it adds
+  and breaks; in that last test every loss found sat there.
 - Inside campaigns, when a read gives a rate for one of them: what, if
   anything, lowers the defects of fixes that add a mechanism. Unmeasured
   candidates are whether adopted seat questions and improvements should
