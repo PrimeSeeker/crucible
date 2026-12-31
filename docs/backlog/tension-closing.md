@@ -67,6 +67,15 @@
   spanning three or more features, and 28 and 3 of those came after the
   second feature to meet the group, the most such a rule made then could
   have spared.
+- Files that earlier branch reviews had found much in drew no more
+  findings a changed line afterwards (2027-01-01, the project's 28 features
+  with archived reviews, ten days). Among files older than the feature, in
+  the later 14: 10.8 citations per 1,000 changed lines where no earlier
+  review had cited the file, 10.9 with one to four earlier citations, 7.2
+  with five or more; within a feature the files with earlier citations had
+  the higher rate in 7 of 9. A file is not a mechanism, piles older than
+  the ten days are unseen, and one finding named by three seats counts
+  three times.
 - Redesigning a mechanism once its cases gather was tested on that
   project's code as it stood at that point, and scored on what its later
   reviews had really found (2026-12-31). No rule was written: each test
@@ -113,6 +122,18 @@
     of the three is not ruled out as a minor loss a reader found. So the
     redesigns kept what tests held and lost what none did, and the readers
     missed what the three show.
+  - A mechanism's rules written as tests over generated situations, by two
+    authors on each of two of those mechanisms, changing no code
+    (2027-01-01): missed. Run on the code as it stood, they showed 3 and 3
+    of the 8 later findings on one mechanism and 1 and 0 on the other,
+    where the fixes had handled 3. On the six final versions they newly
+    failed once, and on none of the nine known losses. Of 31 causes of
+    failure a scorer ruled 2 false alarms, and found 14 distinct flaws
+    outside the later findings, two of them the finding the authors were
+    given, their truth by reading only. Several tests made a later
+    finding's situation and passed: the rule they asserted was weaker than
+    what the review asked. A test that fails on the code as it stands
+    cannot show a later loss in the same place.
   - Limits: one project, rulings by reading and not by running, few runs a
     mechanism, and mechanisms picked because their later findings were
     known. Rule counts compare only within one reader: five readers counted
@@ -131,9 +152,7 @@
   lowers that at a price worth paying. Redesigning where special cases
   gather needs new evidence before it is tried again; a rule count as its
   goal, and a longer run of checks and restatements, have been tried.
-  Untested: whether a mechanism's rule written as a test over generated
-  situations would hold what its tests leave unpinned, and show the later
-  findings before their reviews do.
+  So has a mechanism's rule written as tests over generated situations.
 - Inside campaigns, when a read gives a rate for one of them: what, if
   anything, lowers the defects of fixes that add a mechanism. Unmeasured
   candidates are whether adopted seat questions and improvements should
