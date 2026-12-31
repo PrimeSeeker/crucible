@@ -44,10 +44,9 @@ part of the assignment: the composition's seventh item, and a line in
 every template.
 
 **Report files.** Every instrument writes its own report file, a write
-its template says overrides a host rule against report files, by the
-operator's choice of the workflow, saying why the controller asks for the
-file and that the clash is known, to be mentioned only by a seat that
-thinks the override wrong; but for the branch reviewer in standalone mode,
+its template says overrides a host rule against report files
+(`skills/subagent-driven-development/references/seat-rules.md` § Report
+file), but for the branch reviewer in standalone mode,
 which returns its report as its final message; and if the host refuses the write it returns the
 report as text and says so. A seat the controller composes itself is
 given the same passage, copied into its dispatch
@@ -479,12 +478,14 @@ on, 3 of 260 seats on Opus 5.5 named the clash and 356 of 990 on Opus 5.6,
 the wording unchanged between them. The host's version moved at about the
 same time, so which of the two did it is not known. Of the redteam seats
 on Opus 5.6 from 2026-12-23 on, all on one code project, 103 of 140 named
-it. Many said they had followed the stated exception: they understood it,
+it, counting a seat whose hand-back message has a line that speaks of the
+host, its notes or its system prompt and of a bar on report or `.md`
+files. Many said they had followed the stated exception: they understood it,
 and answered the question on what was off. The host's note, quoted again
 by a subagent that day, was still a flat "Do NOT", with no exception for
 files that were asked for. That it encodes a default preference is the
-maintainer's reading; the seat text says so and does not give it as the
-host's motive.
+maintainer's reading. The seat text calls the bar a default, and does not
+say what the host meant by it.
 
 Two micro-tests did not show that the wording works. Their seats were
 general-purpose agents on Opus 5.6 reading the redteam template from a
@@ -493,14 +494,20 @@ under the old wording and 1 of 5 under the new without its last sentence,
 on a spec already marked landed, which most seats named as what was off
 instead. In the second, 1 of 6 under the old, 0 of 6 under the new without
 the last sentence and 0 of 6 with it. The old wording barely drew the
-report there, so there was little to improve on; the likely cause is that
+report there, so there was little to improve on. An untested guess at why:
 an instrument carries its template in its system prompt, beside the
 host's note. All 28 seats wrote their file, and none disputed the
-override. Real use is to show the effect: a recount of redteam seats once
-an install carries the wording, against the 103 of 140. (Basis: measured,
-for the counts; the maintainer's preference, for calling the bar a
-default; judgment, accepted by the maintainer, for the last sentence and
-for shipping untested.)
+override. The branch's review then shortened the passage and took out of
+the override a seat whose dispatch makes its final message the report,
+since it owes no file; the shipped wording was not itself tested. Real use is to show the
+effect: the same count over redteam seats once an install carries the
+wording, against the 103 of 140. A fall would at most show that seats
+obey the last sentence, not that the override convinces them, so the recount also takes
+the seats that dispute the override and those that write no file. (Basis:
+measured, for the counts; the maintainer's preference, for calling the
+bar a default; judgment, accepted by the maintainer, for the last
+sentence and for shipping without a test that settled it; an agent's
+unverified judgment, for the guess.)
 
 ### The plugin root
 
@@ -598,7 +605,7 @@ judgment, accepted by the maintainer.)
 - **A fixed header for a controller-saved report**: its one reader is
   gone; a first-line mark does the remaining job (§ Why).
 - **Seat-facing wording against skipped report writes**, beyond § Report
-  file's framing of the file as the host rule's exception: a control
+  file's override of the host's rule: a control
   without the host's note did not reproduce the skip; the controller's
   check and one resume cover it. From 2026-11-04 to 2026-11-26 the
   verifier's and the re-reviewer's templates also said the report file is
