@@ -208,8 +208,8 @@ proposed a stance, "directionally, this is probably too radical": "assume
 that the documents represent a flawed statement of intent; does the code do
 good?" They also warned that "what was asked for" is where a reader takes an
 approval for a ruling on everything it approved, so the wording says what an
-approval means and sets neither the Intent nor an accepted cost above the
-outcome.
+approval means and calls the Intent an attempt at what was asked, as fallible
+as the spec.
 
 The wording was tested before it was built, on one code project, one Opus
 run a branch, scored blind against a key and marks fixed beforehand:
@@ -224,11 +224,21 @@ run a branch, scored blind against a key and marks fixed beforehand:
 The marks asked the new opening for two of the five, for 60% of its staked
 findings on the four branches deserving their grade, and for three of the
 four. It met the first two and missed the third, so the test as a whole was
-missed. The old opening's own rerun came to three of the four, which the rule
-set before it said would settle nothing. Of the two the new opening did not
+missed. The old opening was then run on the same three branches, two or fewer
+of the four to clear the new wording of the loss and all four to blame it;
+three settled nothing. Of the two the new opening did not
 stake, it graded one MINOR where the scorer would have kept MAJOR, and left
 the other, which the scorer would have graded MINOR. A run cost no more
 input tokens than under the old opening.
+
+The text that shipped differs from the one tested in its last rule. The tested
+one said of a cost the documents accept: "say what their reasoning misses, or
+grade it MINOR". The review of the change pointed out that this asks for a
+finding even where the reviewer agrees, and forgets a cost the operator has
+ruled on; and one test run had graded a finding MINOR because the spec
+accepted the cost while listing what the spec's reasoning missed. An accepted
+ending is now a finding only for what the acceptance misses, at the grade the
+ending deserves. This was not tested.
 
 The change was made on judgment, with these doubts standing. Two against none
 of five may be chance. The author of the wording knew the five defects. The
@@ -239,16 +249,18 @@ grade too low a defect the old opening staked. And more staked MAJORs mean
 more waves in reviews that already pass the cap
 (`docs/backlog/passes-past-the-wave-cap-are-unbounded.md`).
 
-Every seat takes the opening, a seat on another host included, though no run
-tried it on another host's model. An agent had proposed leaving those seats on
+Every seat takes the opening, a seat on another host included, though the test
+tried no other host's model. The review of this change was the first run of it
+on Codex and on the Antigravity CLI, and shows only that each returned a whole
+report. An agent had proposed leaving those seats on
 the old one, which would also have kept the old view in the pass; the
 maintainer chose otherwise "on priors", and one template for all seats needs
 no selector. The question reopens if reviews under the new opening pass over
 departures from the spec, or stake MAJORs that fixers and rulings turn down
 more often than before. (Basis: measured, for the test; the maintainer's
 preference, for the stance and for every seat taking it; judgment, an agent's
-proposal accepted by the maintainer, for the wording and for changing on this
-evidence.)
+proposal accepted by the maintainer, for changing on this evidence; judgment,
+an agent's call the maintainer has not ruled on, for the wording.)
 
 ### Extra seats in a full-scope pass
 
@@ -482,7 +494,7 @@ chosen at random. A defect neither seat found appears nowhere, so the read
 does not show what reading a large range in part costs
 (`docs/backlog/range-too-large-for-one-reading.md`). (Basis: measured;
 judgment, the controller's proposal, accepted by the maintainer, for
-leaving the template as it is.)
+leaving the template as it was.)
 
 ### Changes that ride a wave
 
@@ -1015,7 +1027,7 @@ controller put, "OK with 1, I guess".)
 
 ## Changes
 
-- 2026-12-31: every seat of the review judges first what the branch does, reading the request, the spec and the plan as fallible, and checks against spec and plan second; because the branch review had left standing defects the spec itself asked for, and a test on one project found two of five such defects with the new opening and none with the old. The test's marks as a whole were missed, and no run tried another host's model (§ What the reviewer judges by).
+- 2026-12-31: every seat of the review judges first what the branch does, reading the request, the spec and the plan as fallible, and checks against spec and plan second; because the branch review had left standing defects the spec itself asked for, and a test on one project found two of five such defects with the new opening and none with the old. The test's marks as a whole were missed, it tried no other host's model, and one rule was reworded after it (§ What the reviewer judges by).
 - 2026-12-31: the card's `run` selector says that a review is standalone, no longer a report slot of "none"; because controllers wrote "none" for seats that write no report file, in 13 of 27 features, and the seat then left `sdd/` reports unread (§ One owner, and a standalone use). Nothing of a pass's reports enters the ledger, or another file a seat's card points at, before the pass's last seat has returned or been lost; because a branch reviewer read another seat's findings there mid-pass (§ Extra seats in a full-scope pass).
 - 2026-12-23: a comparison of the branch reviewer's reports with the extra seat's over 31 passes is recorded, and the template stays as it is; because the backlog item that asked for a run on the seat's own input blamed the wrong cause: the reviewer mostly looked at the same behaviour and cleared it, graded it lower or said nothing, whether or not it ran code (§ What the branch reviewer does with the extra seat's findings).
 - 2026-12-18: the branch reviewer's triage gains `GONE` for a deferred line the tree no longer has, which Finish leaves out of the work left open where every report of the terminal pass gives it, because Finish kept filing lines later waves had fixed; a ledger mark hiding such lines from later passes is rejected (§ Lines the tree no longer has); a site or case missing from a list in an open item the branch files is a MINOR unless the list is promised complete, because a census drew a BLOCKER or MAJOR at every pass of one review, and a wording test moved its one omission-only finding to MINOR without demoting wrong rows (§ Lists in open items); a severity definition tested beside them is rejected (§ A severity definition, tested and not written).

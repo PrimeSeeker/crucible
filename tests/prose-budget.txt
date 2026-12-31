@@ -6,7 +6,7 @@ dispatching-parallel-agents 409
 finishing-a-development-branch 1454
 receiving-review 508
 redteaming 12051
-requesting-code-review 3966
+requesting-code-review 3985
 subagent-driven-development 15925
 systematic-debugging 1964
 using-crucible 3308
