@@ -91,9 +91,23 @@
     author did not report. Of the second test's two, the ordinary fixes
     lost the milder one as well, and the fresh checkers found the worse one
     only.
+  - Fewer rules as the redesign's goal, a fifth at the least, on three
+    further mechanisms, two redesigns and one ordinary fix each. A fresh
+    reader compared each redesign with the old code for lost protections,
+    and its author repaired once. By a blind scorer's count the redesigns
+    ended 21, 14 and 3% below the start, and the ordinary fixes 15 to 17%
+    above it. Both handled the same share of the later findings, 20 of 48
+    and 10 of 24. Five of the six redesigns still lacked a protection the
+    old code gave, all but one of these losses minor; so did two of the
+    three ordinary fixes, one minor loss each.
+  - The goal and the repair each did harm there. One author, by its own
+    account, removed four guards only to reach the number, and the fresh
+    reader found one of the removals a serious loss. The one serious loss
+    left at the end came in with a repair, which nobody read afterwards.
   - Limits: one project, rulings by reading and not by running, few runs a
     mechanism, and mechanisms picked because their later findings were
-    known.
+    known. Rule counts compare only within one reader: five readers counted
+    113 to 230 rules in the same code.
 
 ## Follow-up
 
@@ -104,10 +118,10 @@
   test's fresh implementers, given the same findings, avoided both of its
   failures. Whether a lane's fix waves, or only its repeat findings, should
   go to a fresh implementer is untested.
-- Where a mechanism is redesigned anyway: two things the tests point to and
-  did not measure as goals. The redesign ends with fewer special cases than
-  it began with, and someone other than its author checks it, for lost
-  protections first.
+- Ordinary fixes went on adding rules in these tests, and nothing tested
+  lowers that at a price worth paying. Redesigning where special cases
+  gather needs new evidence before it is tried again; a rule count as its
+  goal, and a longer run of checks and restatements, have been tried.
 - Inside campaigns, when a read gives a rate for one of them: what, if
   anything, lowers the defects of fixes that add a mechanism. Unmeasured
   candidates are whether adopted seat questions and improvements should
