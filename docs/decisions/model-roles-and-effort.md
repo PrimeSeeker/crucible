@@ -154,12 +154,12 @@ I'd replace it right away (usage limits are a thing)", and on the
 alternate, which no measurement covers and no seat started from Claude
 Code takes: "Sol 6.2/Astra 6 split doesn't make much sense on development
 loads anyway". Unmeasured: how much of either line's reports holds
-against the files, from one card; the branch-review passes a 6.2 seat sat
-on, beyond a count of the waves a seat on that host opened, which does
-not separate its models (`docs/decisions/branch-review.md` § Extra seats
-in a full-scope pass); `gpt-6.2-astra` as a seat; a Codex session dispatching on either
+against the files, from one card; `gpt-6.2-astra` as a seat; a Codex session dispatching on either
 model; and the default's weak-spots note, written for an earlier default
-and carried over. Those campaigns all ran under their operator's standing
+and carried over. The branch-review passes a `gpt-6.2-sol` seat sat on,
+unmeasured at the move, were read by 2026-12-31
+(`docs/decisions/branch-review.md` § What the extra seats leave in the
+built work). Those campaigns all ran under their operator's standing
 caution about the line, so its effect is not separated. (Basis: measured;
 external, for the roundup; the maintainer's preference, for both moves.)
 
@@ -549,6 +549,7 @@ operator's config key.
 
 ## Changes
 
+- 2026-12-31: the branch-review passes a `gpt-6.2-sol` seat sat on are no longer listed as unmeasured, their read recorded in `docs/decisions/branch-review.md`; no position changes.
 - 2026-12-23: the Antigravity CLI's roles: default `Gemini Neon (High)`, the model the runs were made on; alternate `Gemini Carbon (High)`, unmeasured; bounded the default's, since agy presents the rest as fast tiers. Google's posts call Carbon its strongest for long-horizon engineering, and a third-party index of late November puts Neon level with it or ahead, at unequal thinking levels, so which is the better default is open. Naming a model there sets its effort, which no flow otherwise does.
 - 2026-12-19: a fresh look's brief names, among the symptoms, each mechanism the shape rests on that exists only as text, and its mandate builds and runs a stand-in of such a step, a toy or fresh agents of its own on the model the real step takes, writing only in its scratch directory, outside the suite bound, reporting a step it could not run; because campaign rounds argued on paper over mechanisms a round's fix had re-shaped until a fresh look ran one, and under test the two clauses moved controllers' briefs to a stand-in run where the earlier text did not (§ A fresh look).
 - 2026-12-17: at a model release each role moves by default to the newest qualifying model of its line, an edit to the host map alone, and a departure from that default, a model kept included, adds a `## Changes` line with its basis, no paragraph; because the maintainer ruled the default, and the two moves before it had each taken a paragraph against `docs/dual-runtime.md` (§ Strong models, named by role).
