@@ -104,6 +104,15 @@
     account, removed four guards only to reach the number, and the fresh
     reader found one of the removals a serious loss. The one serious loss
     left at the end came in with a repair, which nobody read afterwards.
+  - The project's own tests pinned none of those losses. Run afterwards on
+    that test's nine versions, some 2,400, 7,900 and 17,100 tests touching
+    the three mechanisms, 451 of the last skipped on the host, newly failed
+    12 times in all: six checks of code layout or lint, three for an option
+    a redesign had removed, and three of behaviour that no reader had
+    reported, their causes not traced. None matched the serious loss; one
+    of the three is not ruled out as a minor loss a reader found. So the
+    redesigns kept what tests held and lost what none did, and the readers
+    missed what the three show.
   - Limits: one project, rulings by reading and not by running, few runs a
     mechanism, and mechanisms picked because their later findings were
     known. Rule counts compare only within one reader: five readers counted
@@ -122,6 +131,9 @@
   lowers that at a price worth paying. Redesigning where special cases
   gather needs new evidence before it is tried again; a rule count as its
   goal, and a longer run of checks and restatements, have been tried.
+  Untested: whether a mechanism's rule written as a test over generated
+  situations would hold what its tests leave unpinned, and show the later
+  findings before their reviews do.
 - Inside campaigns, when a read gives a rate for one of them: what, if
   anything, lowers the defects of fixes that add a mechanism. Unmeasured
   candidates are whether adopted seat questions and improvements should
