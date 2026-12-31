@@ -55,6 +55,39 @@
   four of five samples with the rule left open a sibling site that all
   five without it had fixed
   (`docs/decisions/fix-verification-and-merge.md` § Repeat hits).
+- Special cases gather on a few mechanisms, across phases. Of the 461 items
+  that 20 features of one code project held beyond their intent
+  (`docs/decisions/branch-review.md` § What the extra seats leave in the
+  built work), one reader coded 200 as special cases. 140 of them sat on 29
+  mechanisms holding three or more each, and in 28 of the 29 they had
+  entered in more than one phase.
+- Redesigning a mechanism once its cases gather was tested on that
+  project's code as it stood at that point, and scored on what its later
+  reviews had really found (2026-12-31). No rule was written: each test
+  missed the bar set before it ran.
+  - One redesign, three mechanisms: six redesigns handled 10 of 32 later
+    findings, three ordinary fixes 1 of 16. The lead was clear on one
+    mechanism only. The redesigners stated a general rule and then changed
+    the places the known findings pointed at.
+  - A redesign that checked every place against its rule and restated the
+    rule, up to three rounds, on three other mechanisms: 24 of 34, against
+    10 of 17 for ordinary fixes given the same check. The first round alone
+    reached 22. So most of the gain over the first test came with the
+    check, not with the redesign or its repetition, though the mechanisms
+    differ between the two tests.
+  - A fresh checker given the purpose and the code, on the six redesigns of
+    the second test: 4 of the 10 later findings they still missed, among 65
+    findings whose truth was not checked, in 4 to 10 minutes each.
+  - Special cases did fall. The second test's redesigns left 20 to 39%
+    fewer on two mechanisms, where the ordinary fixes added to them; on the
+    third every arm added.
+  - Redesigns lose protections: three of the twelve dropped one their
+    author did not report. Of the second test's two, the ordinary fixes
+    lost the milder one as well, and the fresh checkers found the worse one
+    only.
+  - Limits: one project, rulings by reading and not by running, few runs a
+    mechanism, and mechanisms picked because their later findings were
+    known.
 
 ## Follow-up
 
@@ -65,6 +98,10 @@
   test's fresh implementers, given the same findings, avoided both of its
   failures. Whether a lane's fix waves, or only its repeat findings, should
   go to a fresh implementer is untested.
+- Where a mechanism is redesigned anyway: two things the tests point to and
+  did not measure as goals. The redesign ends with fewer special cases than
+  it began with, and someone other than its author checks it, for lost
+  protections first.
 - Inside campaigns, when a read gives a rate for one of them: what, if
   anything, lowers the defects of fixes that add a mechanism. Unmeasured
   candidates are whether adopted seat questions and improvements should
