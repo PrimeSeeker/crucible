@@ -344,8 +344,7 @@ saw campaigns reach the cap in one of 23 and two of 13, and on
 2026-12-03 the maintainer ruled that the cap stays at four rounds, the
 reads recording what controllers chose rather than what serves. (Basis:
 measured, for the counts; judgment, accepted by the maintainer, for
-keeping it.) What would settle the cap
-stays open in `docs/backlog/campaign-early-stop-investigation.md`.
+keeping it.) Rounds past a stop were run and scored later (below).
 
 Whether a multi-round campaign is net-positive was read from the
 transcripts on disk on 2026-11-06: 48 sessions and 2,476 seats, 6 of the
@@ -460,12 +459,60 @@ checking a claim against the code, and four of the first read's six
 re-patched a rule after the close
 (`docs/decisions/fix-verification-and-merge.md` § Repeat hits). So
 on that project no stop the rule accepted is shown overturned after code
-by a defect its panels could have seen, and whether stopping later pays
-stays open (`docs/backlog/campaign-early-stop-investigation.md`). The first
+by a defect its panels could have seen; whether stopping later pays was
+tested later (below). The first
 read took task and branch findings as the controller relayed them, so a
 finding it never relayed that changed no file is missed; the second took
 the rulings of seven partly rebuilt ledgers from the transcripts. (Basis:
 measured, one reader per read, each class a reader's judgment.)
+
+Three rounds past a stop, run at the operator's request (read on
+2026-12-10), had merged 3, 1 and 4 major findings, never scored against
+the code. The test the maintainer chose on 2026-12-03 scored such rounds:
+on 20 features of one code project,
+2026-12-11 to 2026-12-31, one more fresh panel read the spec after the
+campaign had closed, its reports to stay unread until the branch review
+ended, and a fresh agent then scored each finding against the finished
+branch and its trail. The campaigns had stopped after one round in 2, two
+in 12 and three in 6. Two panels were a seat short. In 2 of the 20 the
+controller saw one report each early, and in one of them used one finding
+of it; a further run was ended unscored after two of its reports had
+reached the controller. Of 224 findings, 73 of them staked MAJOR or
+higher, 118 still stood in the branch, 90 had been dealt with on the way,
+11 had been built right with nobody noticing and 5 did not hold or had
+been overtaken by a later change. The scorers
+graded 9 of the 118 MAJOR, in 8 of the 20 features, and the rest MINOR.
+None of the 9 was dismissed when its feature's controller checked it: 8
+were fixed, in 7 fix waves, 4 of them past the cap of three, and the
+operator accepted one as it was. The plan, the build and the branch review
+had left all 9 standing, at least two of them after a seat or the plan had
+named the matter. Of the 90, about 24 had cost something after the plan
+phase, rework, a share of a fix wave or an ask, by one reader's
+classification; a recount by another landed between 22 and 29.
+
+At 1.5 to 3 million input-equivalent tokens a round, an estimate from
+recorded round costs and not measured on these, the 20 rounds cost 30 to
+60 million, some 3 to 7 million per confirmed MAJOR. The 7 waves alone
+come to 7 to 14 million at the wave costs above; the passes and further
+waves they led to, the late cost of the 24 and the controller's share were
+not priced. So a further round finds real defects, and is not shown to
+repay itself in review cost; what a MAJOR that lands costs is not priced
+either. There was no comparison arm: in 3 of the features the passes that
+followed the late waves raised MAJORs unrelated to the panel's, so another
+fresh reading elsewhere may find as much, while in 3, two of them the
+same, they raised ones that followed from the panel's findings or their
+fixes. On this the stop
+rule stays. The cap stays too, but not by this test: none of the 20 had
+stopped at it. (Basis: measured, one scorer per feature, the scorers'
+grades taken as given; judgment, an agent's proposal accepted by the
+maintainer, 2026-12-31, for changing nothing.)
+
+In one of the 20, stopped after a single round, a seat of the extra panel
+forecast an overturn, and the branch review then re-shaped that mechanism
+twice. The flaw came in after that round, with a ruling applied at the
+terminal pass and an amendment made after the close, neither read by a
+numbered round; so the case speaks to changes made after the last round
+more than to the judgment to stop. (Basis: a single incident.)
 
 The hypothesis-specs umbrella asked that a seat be able to say the spec,
 or the goal behind it, is wrong without costing a fix wave, so a premise
@@ -638,6 +685,7 @@ maintainer in its round readouts, for the question kind and the line.)
 
 ## Changes
 
+- 2026-12-31: the test of a round past a stop is recorded: on 20 features it found 9 confirmed MAJORs that the plan, the build and the branch review had left standing, and is not shown to repay itself in review cost. No position changes.
 - 2026-12-07: the seat on another host is told in its dispatch the time limit at which it is stopped, a clause the branch review's extra seats brought into the one dispatch entry both phases share; because a seat not told reads at its own pace and is cut off with no report (`docs/decisions/branch-review.md` § Why, Extra seats in a full-scope pass). The 30-minute figure stays the unruled judgment of § Why.
 - 2026-12-03: the round-1 panel calibration and the cap of four rounds stay as they are by the maintainer's ruling, advisory and one project's, since the reads of real runs record what controllers chose, never what serves, and controlled runs to re-derive them cost too much; the cap's one approved test stays in the early-stop backlog item.
 - 2026-12-03: what round 0 buys is recorded, from a read of all 36 spec round-0 pre-passes in both re-audits and a replay of round 1 without it: panels would meet nearly every round-0 MAJOR, so the pass saves duplicate work at the merge, and whether that load crowds out design findings is left untested; dropping round 0 joins Rejected. No position changes; the backlog item that held these figures is closed.
