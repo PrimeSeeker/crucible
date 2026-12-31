@@ -4,7 +4,7 @@
 
 **One owner.** `crucible:requesting-code-review` owns the branch-review loop and states it once. It is mandatory when SDD hands over a branch whose tasks are complete, and before merging any branch (`crucible:subagent-driven-development § Whole-Branch Review`).
 
-**The reviewer.** A fresh branch reviewer reads MERGE_BASE..HEAD full-scope, for what task-scoped gates cannot see: cross-task integration, drift accumulated across the branch, and anything the gates let through. It triages every deferred item, a `deferred-minor` entry for its effect on the code alone, never editing spec or plan text for it (`docs/decisions/fix-verification-and-merge.md`), checks each ruling against the final code, and flags undisclosed drift from binding content in a completed task as DRIFT (`skills/requesting-code-review/code-reviewer.md` § Read Scoping, § Execution Trail, § What to Check). On the very-small lane it runs the goal check; it may raise premise findings, reports a binding item that is itself wrong and an unrecorded consequential choice, and writes a `Questions` section (`docs/decisions/evidence-and-findings.md`); for each rule the branch ties to a trigger it asks whether every route and phase that must apply it reaches it; a break that follows from what the branch sets out to do, which its spec or requirements source does not state, is labelled apart: the controller has it restored to what the base did and tells the operator, where that gives up nothing they approved, and otherwise asks them (`docs/decisions/the-spec.md`; `crucible:requesting-code-review § The branch-review loop`). A review reopened after SDD's Finish has committed reads that commit, the feature's umbrella mark and the open items written to an in-repository home, as part of the branch. Its check for build history exempts decision records, changelogs, the feature folder's files and open items in the project's home, all of which exist to hold it (`skills/subagent-driven-development/references/seat-rules.md` § What shipped work carries). It runs on the default role, never lowered to save cost (`docs/decisions/model-roles-and-effort.md`).
+**The reviewer.** A fresh branch reviewer reads MERGE_BASE..HEAD full-scope, for what task-scoped gates cannot see: cross-task integration, drift accumulated across the branch, and anything the gates let through. It judges first what the branch does to the people and work it serves, reading the request, the spec and the plan as fallible, so that a bad ending is a finding where the code obeys them too; the checks against spec and plan come second (`skills/requesting-code-review/code-reviewer.md` § What you judge by; § Why, What the reviewer judges by). It triages every deferred item, a `deferred-minor` entry for its effect on the code alone, never editing spec or plan text for it (`docs/decisions/fix-verification-and-merge.md`), checks each ruling against the final code, and flags undisclosed drift from binding content in a completed task as DRIFT (`skills/requesting-code-review/code-reviewer.md` § Read Scoping, § Execution Trail, § What to Check). On the very-small lane it runs the goal check; it may raise premise findings, reports a binding item that is itself wrong and an unrecorded consequential choice, and writes a `Questions` section (`docs/decisions/evidence-and-findings.md`); for each rule the branch ties to a trigger it asks whether every route and phase that must apply it reaches it; a break that follows from what the branch sets out to do, which its spec or requirements source does not state, is labelled apart: the controller has it restored to what the base did and tells the operator, where that gives up nothing they approved, and otherwise asks them (`docs/decisions/the-spec.md`; `crucible:requesting-code-review § The branch-review loop`). A review reopened after SDD's Finish has committed reads that commit, the feature's umbrella mark and the open items written to an in-repository home, as part of the branch. Its check for build history exempts decision records, changelogs, the feature folder's files and open items in the project's home, all of which exist to hold it (`skills/subagent-driven-development/references/seat-rules.md` § What shipped work carries). It runs on the default role, never lowered to save cost (`docs/decisions/model-roles-and-effort.md`).
 
 **Tasks completed branch review only.** For a task the ledger completes branch review only (`docs/decisions/task-loop.md`), the branch reviewer is the first review, its implementer's concerns reaching it as leads. The controller names each such task in the card's `[FIRST_REVIEW_TASKS]` slot, and every full-scope pass reads its report and Decision Log against the diff over its range, as the task review would; what it finds opens waves by its staked severity, and no line is owed per task (`crucible:requesting-code-review § Dispatch the branch reviewer`; `skills/requesting-code-review/code-reviewer.md` § Execution Trail).
 
@@ -196,6 +196,59 @@ and all 8, and no run on either overstepped. Not measured: behaviour in a
 long session. (Basis: measured, for the cases; judgment, the controller's
 proposal, accepted by the maintainer, who notes that their approval means
 they see no obvious flaw.)
+
+### What the reviewer judges by
+
+Until 2026-12-31 the template opened with "review a completed branch
+against its plan or requirements". The test of a round past a stop
+(`docs/decisions/spec-campaign.md`) had just scored nine confirmed MAJORs
+that the plan, the build and the branch review had left standing, and the
+maintainer asked whether the branch review was aggressive enough. They
+proposed a stance, "directionally, this is probably too radical": "assume
+that the documents represent a flawed statement of intent; does the code do
+good?" They also warned that "what was asked for" is where a reader takes an
+approval for a ruling on everything it approved, so the wording says what an
+approval means and sets neither the Intent nor an accepted cost above the
+outcome.
+
+The wording was tested before it was built, on one code project, one Opus
+run a branch, scored blind against a key and marks fixed beforehand:
+
+| | New opening | Opening until then |
+|---|---|---|
+| Five known defects that follow from the spec, on four branches: found | 2 | 0 |
+| BLOCKERs and MAJORs staked on those four, and how many deserved it | 4, 3 | 2, 1 |
+| Four MAJORs staked at the first review of three other branches: staked again | 2 | 3 |
+| BLOCKERs and MAJORs staked on those three, and how many deserved it | 7, 4 | 5, 3 |
+
+The marks asked the new opening for two of the five, for 60% of its staked
+findings on the four branches deserving their grade, and for three of the
+four. It met the first two and missed the third, so the test as a whole was
+missed. The old opening's own rerun came to three of the four, which the rule
+set before it said would settle nothing. Of the two the new opening did not
+stake, it graded one MINOR where the scorer would have kept MAJOR, and left
+the other, which the scorer would have graded MINOR. A run cost no more
+input tokens than under the old opening.
+
+The change was made on judgment, with these doubts standing. Two against none
+of five may be chance. The author of the wording knew the five defects. The
+old opening's runs on the first four branches had the template as the agent's
+own instructions, the new one's in a file, which may matter by itself
+(`docs/backlog/micro-test-seat-placement.md`). A reviewer that reads alone may
+grade too low a defect the old opening staked. And more staked MAJORs mean
+more waves in reviews that already pass the cap
+(`docs/backlog/passes-past-the-wave-cap-are-unbounded.md`).
+
+Every seat takes the opening, a seat on another host included, though no run
+tried it on another host's model. An agent had proposed leaving those seats on
+the old one, which would also have kept the old view in the pass; the
+maintainer chose otherwise "on priors", and one template for all seats needs
+no selector. The question reopens if reviews under the new opening pass over
+departures from the spec, or stake MAJORs that fixers and rulings turn down
+more often than before. (Basis: measured, for the test; the maintainer's
+preference, for the stance and for every seat taking it; judgment, an agent's
+proposal accepted by the maintainer, for the wording and for changing on this
+evidence.)
 
 ### Extra seats in a full-scope pass
 
@@ -410,8 +463,9 @@ By what triggers them, 43 of the 57 need a fault or an unusual input and 3
 an ordinary run. The branch reviewer staked six BLOCKERs or MAJORs of its
 own in the 31 passes, four of which the other seat did not raise as high,
 three of them on the newer model and one of those breaking ordinary test
-runs. So the two seats complement each other, and the template stays as it
-is. The cost: where the other host's seat is missing, its findings are
+runs. So the two seats complement each other, and this read left the template
+as it was; its opening changed on 2026-12-31 on other evidence (§ What the
+reviewer judges by). The cost: where the other host's seat is missing, its findings are
 likely missed. Pushing the branch reviewer towards them would also lengthen
 reviews that already pass the cap
 (`docs/backlog/passes-past-the-wave-cap-are-unbounded.md`). The question
@@ -910,6 +964,12 @@ controller put, "OK with 1, I guess".)
 
 ## Rejected
 
+- **A seat of its own that reads from the spec and asks where following it
+  ends badly**: in the same test it found three of the five known defects in
+  each of two runs, one find of the first on a lenient reading, but 14 of its 24
+  staked MAJORs did not deserve the grade, and nothing showed what it adds
+  over one more seat in the spec campaign (§ Why, What the reviewer judges
+  by).
 - **A severity definition for the branch review**, keyed on reach: the
   seat whose MAJORs it aimed at did not move under it, and the default
   role diverged (§ Why, A severity definition, tested and not written).
@@ -955,6 +1015,7 @@ controller put, "OK with 1, I guess".)
 
 ## Changes
 
+- 2026-12-31: every seat of the review judges first what the branch does, reading the request, the spec and the plan as fallible, and checks against spec and plan second; because the branch review had left standing defects the spec itself asked for, and a test on one project found two of five such defects with the new opening and none with the old. The test's marks as a whole were missed, and no run tried another host's model (§ What the reviewer judges by).
 - 2026-12-31: the card's `run` selector says that a review is standalone, no longer a report slot of "none"; because controllers wrote "none" for seats that write no report file, in 13 of 27 features, and the seat then left `sdd/` reports unread (§ One owner, and a standalone use). Nothing of a pass's reports enters the ledger, or another file a seat's card points at, before the pass's last seat has returned or been lost; because a branch reviewer read another seat's findings there mid-pass (§ Extra seats in a full-scope pass).
 - 2026-12-23: a comparison of the branch reviewer's reports with the extra seat's over 31 passes is recorded, and the template stays as it is; because the backlog item that asked for a run on the seat's own input blamed the wrong cause: the reviewer mostly looked at the same behaviour and cleared it, graded it lower or said nothing, whether or not it ran code (§ What the branch reviewer does with the extra seat's findings).
 - 2026-12-18: the branch reviewer's triage gains `GONE` for a deferred line the tree no longer has, which Finish leaves out of the work left open where every report of the terminal pass gives it, because Finish kept filing lines later waves had fixed; a ledger mark hiding such lines from later passes is rejected (§ Lines the tree no longer has); a site or case missing from a list in an open item the branch files is a MINOR unless the list is promised complete, because a census drew a BLOCKER or MAJOR at every pass of one review, and a wording test moved its one omission-only finding to MINOR without demoting wrong rows (§ Lists in open items); a severity definition tested beside them is rejected (§ A severity definition, tested and not written).
