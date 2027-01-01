@@ -72,7 +72,7 @@ Here a consequential choice is one the code makes with no decision recording it.
 
 ## Read Scoping
 
-Read only what this dispatch enumerates (the pinned spec, the umbrellas it names, the request file, the requirements source, the diff you build, the execution-trail items below with the files their branch-review-only tasks name, and the plugin files this template names) and this worktree's code beyond the diff wherever the branch's correctness depends on it; search only this worktree's code and those files. Of `.crucible/<feature-slug>/sdd/`, read only the ledger and the reports the execution-trail items point at; other seats' reports may appear beside yours and are not yours to read.
+Read only what this dispatch enumerates (the pinned spec, the umbrellas it names, the request file, the requirements source, the diff you build, the execution-trail items below with the files their branch-review-only tasks call for, and the plugin files this template names) and this worktree's code beyond the diff wherever the branch's correctness depends on it; search only this worktree's code and those files. Of `.crucible/<feature-slug>/sdd/`, read only the ledger and the reports the execution-trail items point at; other seats' reports may appear beside yours and are not yours to read.
 
 ## Campaign exhaust
 
@@ -106,13 +106,13 @@ Triage every other deferred item; nothing after you looks at them again: PROMOTE
 
 Check each ruling against the code it covers: one the final code contradicts is a finding.
 
-Your dispatch also lists the tasks completed branch review only, whose first review is yours, or "none", each with its commit range, its implementer's report, any brainstorm decision record its plan section names, and its range's amendment commits. For each, read its plan section and its report, the report's claims unverified until its range bears them out, and check, as a task review would:
+Your dispatch also lists the tasks completed branch review only, whose first review is yours, or "none", each with its commit range, its implementer's report, and its range's amendment commits. For each, read its plan section and its report, the report's claims unverified until its range bears them out, and check, as a task review would:
 - its Decision Log against the diff over its range: each entry justified, no deviation undisclosed;
 - each deleted test, case or assertion, and each loosened test, justified as § Tests in review lists;
 - the test-first evidence real: RED before GREEN, or the exception logged with its reason;
 - no change to the plan, a folded document or the spec other than a named amendment commit.
 
-Where a decision record is named, check each position's stated basis against its entry's proposer and status there. Each finding on these tasks names its task.
+Where its range writes or edits a decision record, check each position's stated basis against its entry's proposer and status in the brainstorm decision record, `.crucible/<feature-slug>/brainstorm-decisions.md` in the workspace holding your report file. Each finding on these tasks names its task.
 
 ## Git Range to Review
 

@@ -34,14 +34,18 @@ A record's sections, in order:
 
 A record states a position as held firmly only where the maintainer
 said so: "the maintainer's preference" names a position's origin, not
-its strength, and no existing record is re-read as firm. A plan task
-that writes or edits a record names the feature's brainstorm decision
-record among its inputs, and each position's basis is attributed from
-its entry's proposer and status, the maintainer's preference where the
+its strength, and no existing record is re-read as firm. Each position's
+basis is attributed from its entry's proposer and status in the feature's
+brainstorm decision record, the maintainer's preference where the
 operator proposed it and judgment, accepted by the maintainer, where the
-controller did (`crucible:writing-plans § Per-task structure`; the
-attribution, `skills/subagent-driven-development/implementer-prompt.md`
-§ Requirements). An
+controller did. The implementer whose work changes a record reads the
+brainstorm record at its fixed place in the workspace, and so does the
+change's first reviewer, the task reviewer or, where no task review ran,
+the branch reviewer; no plan or dispatch has to name it
+(`skills/subagent-driven-development/implementer-prompt.md`
+§ Requirements; `skills/subagent-driven-development/task-reviewer-prompt.md`
+§ What Was Requested; `skills/requesting-code-review/code-reviewer.md`
+§ Execution Trail). An
 entry recorded `accepted — delegated to the
 controller` is judgment, accepted by the maintainer, its text saying
 that the maintainer left the call to the agent, never stating it as the
@@ -188,6 +192,26 @@ implementer and its task reviewer, was an agent's follow-up the
 maintainer agreed to. (Basis: a single incident; judgment, accepted by
 the maintainer.)
 
+Until 2027-01-01 the plan's author named it in the task, and nothing
+checked that. Of 14 plan tasks on one code project that edit a decision
+record, written since the rule and read by script, 6 do not name it,
+though recent plans mostly do. In one feature there (2026-12-28) the
+omission passed the author, round 0, three panel seats, the blind verifier
+and the terminal pass, and the amended records left the controller's own
+unanswered calls reading as the maintainer's. The file's place is fixed,
+so the seats' templates now name it, and the author's duty is gone. Under
+test on a toy task that did not name the file, five implementers of five
+on the new wording read it and attributed all four positions rightly, and
+five task reviewers of five caught the three wrong ones. On the old
+wording all five implementers stopped and asked for the file, four
+reviewers could say only that the bases had no source, and one opened it
+unasked. So the test shows a stop and a re-dispatch saved, not the silent
+wrong basis of the real case. Its limits: one toy, whose plan asked for
+the bases by name, one model and host, hits scored by the change's author,
+and the branch reviewer's wording not run. The case against, put to the
+maintainer: the templates lean on a fixed location. (Basis: measured;
+judgment, the controller's proposal accepted by the maintainer.)
+
 With approvals recorded `accepted` by default and `firm` only on the
 operator's word (`docs/decisions/the-spec.md`), "the maintainer's
 preference" could be read as firmness; the sentence keeping origin and
@@ -205,6 +229,9 @@ judgment, accepted by the maintainer, 2026-10-29.)
 
 ## Rejected
 
+- **A check that the task names the brainstorm record**, in the plan's
+  self-review or the pre-pass: one more check of a step the fixed location
+  makes unneeded (§ Origin and strength).
 - **An append-only log** whose entries supersede earlier ones by naming
   them: the form these records replace (§ Why).
 - **Immutable records with a status line**, superseded by successor
@@ -219,6 +246,7 @@ judgment, accepted by the maintainer, 2026-10-29.)
 
 ## Changes
 
+- 2027-01-01: the seats that write or first review a change to a record read the brainstorm decision record at its fixed place, and a plan task no longer names it; because nothing checked the naming, tasks went without it, and in one feature the omission passed every review of the plan.
 - 2026-11-05: the goal of cutting the remaining 22 records is retired, with a one-off repair of what a check of them confirmed; because nothing shipped reads a record and the check found few statements out of step.
 - 2026-11-04: a position not yet cut takes the short shape when an edit rewrites it, no longer a whole record at the next edit of its Decision; because a clause-sized edit would have carried a far larger cut, and the lanes making such edits did not follow it.
 - 2026-11-04: a Changes line goes with an edit that changes a decision or its reasoning, no longer every edit, and a Decision points at the skill heading holding the procedure rather than restating it; because the lines were a fifth of the records' words with one reader, and restated procedure could go untrue with no test failing.

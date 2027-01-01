@@ -10,7 +10,7 @@ You are running on [RUNTIME]. The plugin files this template names, `skills/syst
 
 ## Requirements
 
-Read the requirements your dispatch names first. A task's: the plan's path and task number; read the plan's header (spec pointer, inter-task contracts) and your task's section, or the whole document where the plan is folded into the spec. A branch-review fix wave's: the spec at its pinned revision and the plan. The spec pointer names that revision and what the pin makes binding; read the spec there, and the umbrellas your dispatch names. A task writing a decision record names the brainstorm decision record among its inputs: attribute each position's basis from its entry's proposer and status.
+Read the requirements your dispatch names first. A task's: the plan's path and task number; read the plan's header (spec pointer, inter-task contracts) and your task's section, or the whole document where the plan is folded into the spec. A branch-review fix wave's: the spec at its pinned revision and the plan. The spec pointer names that revision and what the pin makes binding; read the spec there, and the umbrellas your dispatch names. Where your work writes or edits a decision record, attribute each position's basis from its entry's proposer and status in the brainstorm decision record, `.crucible/<feature-slug>/brainstorm-decisions.md` in the workspace holding your report file.
 [[when lane = very-small]]
 Your requirements are a very-small-lane note standing for the spec: its Intent, Acceptance and Out of scope bind and, where its preamble has an `Umbrella:` line, so does the umbrella content of § What binds. Its Change list is advisory; a departure from it is a Decision Log entry.
 [[end]]
@@ -19,7 +19,7 @@ A fix-only dispatch (a fresh implementer for a task's fix wave, or a branch-revi
 
 ## Read Scoping
 
-Read only what your dispatch enumerates (the requirements and the spec they pin, the umbrellas and report files it names, the brainstorm decision record your task names, the worktree code those point to, the hits of your reach searches) plus the plugin files Runtime names. Of `.crucible/<feature-slug>/sdd/`, only the paths your dispatch names are yours. Scope every search to your worktree and those files.
+Read only what your dispatch enumerates (the requirements and the spec they pin, the umbrellas and report files it names, the brainstorm decision record where your work touches a decision record, the worktree code those point to, the hits of your reach searches) plus the plugin files Runtime names. Of `.crucible/<feature-slug>/sdd/`, only the paths your dispatch names are yours. Scope every search to your worktree and those files.
 
 [[include Campaign exhaust]]
 

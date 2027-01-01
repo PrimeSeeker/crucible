@@ -24,7 +24,7 @@ Your dispatch's mandate reminder restates this review's binding output.
 
 ## What Was Requested
 
-Read the plan your dispatch names: its header (spec pointer and inter-task contracts) and the section of the task it numbers, or the whole document where the plan is folded into the spec. A task writing a decision record names the brainstorm decision record among its inputs: check each position's stated basis against its entry's proposer and status there.
+Read the plan your dispatch names: its header (spec pointer and inter-task contracts) and the section of the task it numbers, or the whole document where the plan is folded into the spec. Where the diff writes or edits a decision record, check each position's stated basis against its entry's proposer and status in the brainstorm decision record, `.crucible/<feature-slug>/brainstorm-decisions.md` in the workspace holding your report file.
 
 ## What binds
 
@@ -40,7 +40,7 @@ A doubt that the request, what the Intent asks for or a firm decision is wrong i
 
 ## Read Scoping
 
-Read only what this dispatch enumerates: the plan, the spec at its pinned revision, the umbrellas it names, the brainstorm decision record the task names, the implementer's report, the diff you build, code you check for a named risk or an outside-diff requirement, and the plugin's `writing-good-tests.md`. Of `.crucible/<feature-slug>/sdd/`, only the paths your dispatch names are yours. Scope every search to these files.
+Read only what this dispatch enumerates: the plan, the spec at its pinned revision, the umbrellas it names, the brainstorm decision record where the diff touches a decision record, the implementer's report, the diff you build, code you check for a named risk or an outside-diff requirement, and the plugin's `writing-good-tests.md`. Of `.crucible/<feature-slug>/sdd/`, only the paths your dispatch names are yours. Scope every search to these files.
 
 ## Campaign exhaust
 
