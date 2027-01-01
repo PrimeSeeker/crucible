@@ -1,33 +1,27 @@
-# A reviewer's proposed fix took away a check that caught another case
+# A reviewer's proposed fix is not tried on what the old code caught
 
 ## Observation
 
-- An implementer is told that a finding is a symptom description, not an
-  edit instruction, and to report the fix's reach: the sites describing
-  or depending on the changed behaviour
-  (`skills/subagent-driven-development/implementer-prompt.source.md`).
-  Neither asks what else a check caught before a fix removes or narrows
-  it. Nor is a review seat that proposes a fix asked to say what it
-  tried the fix against.
+- A review seat that proposes a fix is not asked what it tried the fix
+  against.
 - On one code project's branch review (2026-12-24), the first wave's
   re-reviewer found that a gate refused a harmless tree, a MINOR, and
   proposed replacing one of the gate's two questions with a narrower one.
-  It had tried the narrower question on the harmless tree and on the
-  cases the gate was meant for, and it passed.
-- The implementer applied it as proposed, completing the wave. The
-  question it replaced had also been the only one to see a further case:
-  an edit the other question can miss when it falls within the same
-  second as the last commit. The gate then accepted changes it had to
-  refuse.
-- The same re-reviewer found this on its second check, partly because a
-  test failed by chance, raised it as a MAJOR and wrote that its own
-  proposal had opened it. It took the second of the three waves.
+  It had tried that on the harmless tree and on the cases the gate was
+  meant for. The implementer applied it as proposed. The question it
+  replaced had been the only one to see a further case, an edit within the
+  same second as the last commit, so the gate accepted changes it had to
+  refuse. The same re-reviewer raised that as a MAJOR on its second check,
+  and it took a second wave.
+- In a rebuilt run of that wave (2027-01-01) six fresh implementers were
+  given the proposal. All six used the narrower question, all six lost two
+  minor cases that came with it, and three lost the same-second case too.
+- Asking the implementer instead for a comparison of the code before and
+  after the fix did not reduce the cases lost
+  (`docs/decisions/task-loop.md` § The old cases a fix loses).
 
 ## Follow-up
 
-Weigh one sentence where the implementer's prompt states a fix's reach:
-where a fix removes, replaces or narrows a check, name what the old one
-refused that the new one lets through, by trying both on the same inputs.
-It would bind whoever thought of the fix. The dispatches of the next two
-waves asked in words for the case a fix could itself break, and neither
-wave opened a BLOCKER or MAJOR, which shows little. One instance.
+Weigh a few words where a review seat may propose a fix: it says what it
+ran the proposal on, cases the old code caught among them, or that it ran
+none. Untested, and one project's wave.
