@@ -40,10 +40,11 @@ brainstorm decision record, the maintainer's preference where the
 operator proposed it and judgment, accepted by the maintainer, where the
 controller did. The implementer whose work changes a record reads the
 brainstorm record at its fixed place in the workspace, and so do the task
-reviewer and the branch reviewer, the latter for its whole range, which
-takes in the changes no task review reads: the very-small lane's, a task
-completed branch review only and a fix wave's. No plan or dispatch has to
-name the file (`skills/subagent-driven-development/implementer-prompt.md`
+reviewer and, save on a branch with no workspace, the branch reviewer, the
+latter for its whole range, which takes in the changes no task review
+reads: the very-small lane's, a task completed branch review only and a
+fix wave's. No plan or dispatch has to name the file
+(`skills/subagent-driven-development/implementer-prompt.md`
 § Requirements; `skills/subagent-driven-development/task-reviewer-prompt.md`
 § What Was Requested; `skills/requesting-code-review/code-reviewer.md`
 § Execution Trail). An

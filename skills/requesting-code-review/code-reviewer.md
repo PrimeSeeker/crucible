@@ -114,7 +114,7 @@ Your dispatch also lists the tasks completed branch review only, whose first rev
 
 Each finding on these tasks names its task.
 
-Where the range you review writes or edits a decision record, check each position's stated basis against its entry's proposer and status in the brainstorm decision record, `.crucible/<feature-slug>/brainstorm-decisions.md` in the workspace holding your report file.
+Where the branch has a feature workspace and the range you review writes or edits a decision record, check each position's stated basis against its entry's proposer and status in the brainstorm decision record, `.crucible/<feature-slug>/brainstorm-decisions.md` in the workspace holding your report file.
 
 ## Git Range to Review
 
