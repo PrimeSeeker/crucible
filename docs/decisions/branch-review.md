@@ -243,8 +243,8 @@ ending deserves. This was not tested.
 The change was made on judgment, with these doubts standing. Two against none
 of five may be chance. The author of the wording knew the five defects. The
 old opening's runs on the first four branches had the template as the agent's
-own instructions, the new one's in a file, which may matter by itself
-(`docs/backlog/micro-test-seat-placement.md`). A reviewer that reads alone may
+own instructions, the new one's in a file, a difference since shown to matter for
+another behaviour (`docs/decisions/instruments.md` § Report files). A reviewer that reads alone may
 grade too low a defect the old opening staked. And more staked MAJORs mean
 more waves in reviews that already pass the cap
 (`docs/backlog/passes-past-the-wave-cap-are-unbounded.md`).
@@ -1075,6 +1075,7 @@ controller put, "OK with 1, I guess".)
 
 ## Changes
 
+- 2027-01-01: the doubt that the old opening's runs had their template in another place than the new one's is firmer; because a test showed the place to decide whether seats name a clash (`docs/decisions/instruments.md` § Report files). No position changes.
 - 2026-12-31: every seat of the review judges first what the branch does, reading the request, the spec and the plan as fallible, and checks against spec and plan second; because the branch review had left standing defects the spec itself asked for, and a test on one project found two of five such defects with the new opening and none with the old. The test's marks as a whole were missed, it tried no other host's model, and one rule was reworded after it (§ What the reviewer judges by).
 - 2026-12-31: what 20 features held beyond their intent is recorded, by where it entered and who raised it, and the extra seats stay as they are; because the seat on another host led to 36 of 461 items through the branch review and staked a BLOCKER or MAJOR in 42 of the 56 passes it shared with the branch reviewer, against 7 (§ What the extra seats leave in the built work).
 - 2026-12-31: the card's `run` selector says that a review is standalone, no longer a report slot of "none"; because controllers wrote "none" for seats that write no report file, in 13 of 27 features, and the seat then left `sdd/` reports unread (§ One owner, and a standalone use). Nothing of a pass's reports enters the ledger, or another file a seat's card points at, before the pass's last seat has returned or been lost; because a branch reviewer read another seat's findings there mid-pass (§ Extra seats in a full-scope pass).

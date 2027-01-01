@@ -10,6 +10,9 @@
   re-reviewer agents launched with the list, and the session's agent list
   showed each instrument's tools as all but the four artifact tools.
   Whether the host refuses such a call from one was not tested.
+- On 2027-01-01 (2.1.358) the host offered artifact tools from an MCP server
+  as well, under names the list does not hold. An instrument asked for its
+  tools listed none of them; a general-purpose agent listed them all.
 - The list reaches only the generated agents. Seats on the template path
   (Claude Code's fallback when an instrument agent is not offered) and the
   seats a controller composes itself (the pre-pass, adjudicators, a fresh

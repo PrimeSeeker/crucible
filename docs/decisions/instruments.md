@@ -185,7 +185,10 @@ tools absent from the session still launches (Claude Code 2.1.330, a
 project agent). On 2026-12-02 (Claude Code 2.1.334) the generated
 branch-reviewer and re-reviewer launched with the list, the session's
 agent list showing each instrument's tools as all but the four artifact
-tools; whether the host refuses such a call from one was not tested. The list adds a
+tools; whether the host refuses such a call from one was not tested. On
+2027-01-01 (2.1.358), in a session whose artifact tools came from an MCP
+server under names the list does not hold, an instrument asked for its tools
+listed none of them, and a general-purpose agent listed them all. The list adds a
 difference between hosts only in the Claude Code agent files, which Codex
 does not read; no skill text changes. An agent's proposal, which the
 maintainer accepted, noting the divergence. (Basis: measured, for the
@@ -494,9 +497,8 @@ under the old wording and 1 of 5 under the new without its last sentence,
 on a spec already marked landed, which most seats named as what was off
 instead. In the second, 1 of 6 under the old, 0 of 6 under the new without
 the last sentence and 0 of 6 with it. The old wording barely drew the
-report there, so there was little to improve on. An untested guess at why:
-an instrument carries its template in its system prompt, beside the
-host's note. All 28 seats wrote their file, and none disputed the
+report there, so there was little to improve on; the test of 2027-01-01, below,
+shows why. All 28 seats wrote their file, and none disputed the
 override. The branch's review then shortened the passage and took out of
 the override a seat whose dispatch makes its final message the report,
 since it owes no file; the shipped wording was not itself tested. Real use is to show the
@@ -506,8 +508,20 @@ obey the last sentence, not that the override convinces them, so the recount als
 the seats that dispute the override and those that write no file. (Basis:
 measured, for the counts; the maintainer's preference, for calling the
 bar a default; judgment, accepted by the maintainer, for the last
-sentence and for shipping without a test that settled it; an agent's
-unverified judgment, for the guess.)
+sentence and for shipping without a test that settled it.)
+
+On 2027-01-01 the place of the template was tested by itself, on the old
+wording: the second test's card and spec, twelve redteam seats on Opus 5.6
+launched together. Of six installed instruments, the template in their
+system prompt, 5 named the clash; of six general-purpose agents reading the
+same template from a file, none did. All twelve wrote their file. So the two
+micro-tests above could not have shown what either wording does in real use.
+The seats of the second had also been handed the maintainer's own remarks on
+the clash, which the host copies into subagents
+(`docs/decisions/runtime-adapters.md` § What a fresh agent starts with), but
+that is not what kept them quiet: the six here carried nothing on it. The
+agent type also changes a seat's tools and how its card arrives, which the
+test did not separate from the place. (Basis: measured.)
 
 ### The plugin root
 
@@ -649,6 +663,7 @@ judgment, accepted by the maintainer.)
 
 ## Changes
 
+- 2027-01-01: a test shows why the two micro-tests of § Report file's wording settled nothing: seats with the template in their system prompt name the clash, and seats reading it from a file do not; and the deny list is seen to keep an MCP server's artifact tools from an instrument too. No position changes.
 - 2026-12-31: § Report file calls the host's bar on report files a default the workflow overrides by the operator's choice, and the clash known, to be mentioned only by a seat that thinks the override wrong, in place of naming the dispatch the exception; because seats on Opus 5.6 that followed the exception still reported the clash. Two micro-tests did not settle whether it works.
 - 2026-12-23: a campaign in which 8 of 19 seats named the clash between § Report file and the host's bar is recorded, all 19 having written their file and a controller's repeat of the exception not having quieted it. No position changes.
 - 2026-12-19: a fresh look's assignment grants it fresh agents of its own as a stand-in for a step no run has shown; because its mandate now runs such a step, and the no-delegation item stands unless an assignment grants it.
