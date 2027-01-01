@@ -231,16 +231,21 @@ it and 2 of 5 without.
 It makes the author list handlers, not read each one fully: on that
 second draft no run, with the list or without, saw that one handler
 swallows the exception the design relied on. A draft with the list was
-about 250 to 350 words longer. The list stands after the breaks, where
-all five runs on the first draft put it, since an error handled inside
-its unit breaks nothing; the tested wording put it in them. All runs were
-one host's default model on one project, no run tried a design that
-widens no error, and the shipped last sentence replaces one that pointed
-at the test's own notes file.
+about 250 to 350 words longer.
+
+Two things changed after those runs. They were told to write the list
+into the breaks, and all ten wrote it after them; the check now says so,
+since an error handled inside its unit breaks nothing. On the first
+draft all five then left the break above the list at its old, narrower
+cost, and the breaks are what the close readout shows the operator: so a
+stop wider than today's is also stated as a break. With the shipped
+wording five more runs on that draft all found the stage-wide stop, and
+all five stated it as a break. All runs were one host's default model on
+one project, and none tried a design that widens no error.
 (Basis: measured, 2027-01-01, the runs with the list and without it
 scored blind against keys written before the first run on each draft
-returned, the 3 of 5 by the controller and not blind; judgment, for
-shipping it, an agent's proposal accepted by the maintainer, 2027-01-01.)
+returned, the 3 of 5 and the last five runs by the controller and not
+blind; judgment, for shipping it, an agent's proposal accepted by the maintainer, 2027-01-01.)
 
 ### Promises that cannot both hold
 

@@ -36,9 +36,10 @@ reviewers graded such a finding rightly without it
 (`docs/decisions/the-spec.md` § Promises that cannot both hold).
 
 - Where a spec does rank a feature's errors, review seats grade by it: a
-  breach to the safe side is MINOR. For it: in the same test a ranking
-  written in the spec moved both hosts' seats, and a real loss kept its
-  grade. Against it: a severity definition keyed on reach did not move the
+  breach to the safe side is MINOR. For it: in the same test, with a
+  ranking written in the spec, MAJOR grades of a lesser breach fell from 5
+  of 17 to none over two hosts' seats together, too few on either to tell
+  the hosts apart, and a real loss kept its grade. Against it: a severity definition keyed on reach did not move the
   other host's seat when tested (`docs/decisions/branch-review.md` § A
   severity definition, tested and not written), and a ranking the author
   writes can point the wrong way.
