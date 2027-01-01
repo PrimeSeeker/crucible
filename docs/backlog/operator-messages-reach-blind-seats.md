@@ -2,9 +2,9 @@
 
 ## Observation
 
-- Claude Code copies messages the operator typed in a session into the
-  subagents that session starts, instruments included, under a label calling
-  them background (`docs/decisions/runtime-adapters.md` § What a fresh agent
+- Claude Code copies messages the operator typed in a session into many of
+  the subagents that session starts, instruments included, under a label
+  calling them background (`docs/decisions/runtime-adapters.md` § What a fresh agent
   starts with). No setting that stops it was found.
 - Crucible keeps some seats from some of what the controller knows. The
   blind verifier gets the fix list and the diff, never the rationale
