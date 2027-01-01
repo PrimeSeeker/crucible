@@ -56,7 +56,7 @@
 # test_claudeism_scanner.py holds that). Per term per location, as above.
 2 | anthropic | skills/writing-skills/SKILL.md | routing prose: names whose authoring guidance is cited on descriptions
 2 | claude-code | skills/writing-skills/SKILL.md | routing prose: names the host whose skill creator, skill path, guidance and instruction file are cited
-2 | claude | skills/writing-skills/SKILL.md | routing prose: that host's documentation URLs
+2 | claude | skills/writing-skills/SKILL.md | routing prose: that host's documentation URLs and its headless command
 2 | claude-home-path | skills/writing-skills/SKILL.md | routing prose: cites that host's personal skill path AS one host's, beside the Codex path
 2 | claude-md | skills/writing-skills/SKILL.md | routing prose: one named example of a project-instruction surface, paired with its Codex counterpart
 #
