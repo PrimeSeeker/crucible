@@ -49,11 +49,12 @@ findings ask to change.
 1. Today's template, three runs a case. Fewer than 3 failures in 9: no rule
    is written, and the record calls the question unsettled, since the setup
    may hide the failure.
-2. Otherwise five runs a case for each of today's template and the template
-   with the requirement, the first stage's runs counting toward today's. The
-   requirement goes in only if its failures are at most half of today's and
-   at least 4 fewer, and it handles the findings in no more than one run
-   fewer.
+2. Otherwise three runs a case of the template with the requirement, against
+   the first stage's nine. The requirement goes in only if its failures are
+   at most half of today's and at least 4 fewer, and it handles the findings
+   in no more than one run fewer. (Until the first stage's cost was known
+   this stage was five runs a case in both arms. The maintainer approved the
+   smaller one; its two arms are not interleaved.)
 
 Cost is reported beside the result. The scorer is fresh, and is told neither
 the arms nor the purpose.
