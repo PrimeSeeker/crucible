@@ -294,9 +294,9 @@ sees where the evidence is thin. It calls none a defect, since a missing
 program or a crash can be shown no other way.
 
 Two wordings changed after the test, on the review's questions. The seat was
-told to run the real path "if you can"; it now does so only where that has no
-effect outside its scratch directory, since a project's real path may publish
-or spend. And the Coverage line takes constraints as the question does.
+told to run the real path "if you can"; it now does so only where that spends
+nothing and has no effect outside its scratch directory, since a project's real
+path may publish or spend. And the Coverage line takes constraints as the question does.
 
 Doubts that stand: one feature, and two against none may be chance. Three of
 the six reports read a later head than the replays, with both defects still
@@ -306,8 +306,9 @@ another matter (`docs/decisions/instruments.md` § Report files), and could run 
 project's tests. The question was not tried together with the opening of
 2026-12-31, nor on another host's model. (Basis: measured, for the test;
 judgment, an agent's proposal accepted by the maintainer, for the question,
-the list and for every seat taking them; judgment, an agent's call the
-maintainer has not ruled on, for the two wordings changed after the test.)
+the list and for every seat taking them; judgment, an agent's
+proposal accepted by the maintainer, for the two wordings changed after the
+test.)
 
 ### Extra seats in a full-scope pass
 

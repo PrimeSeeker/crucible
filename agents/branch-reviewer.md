@@ -153,7 +153,7 @@ Architecture:
 
 Testing:
 - Tests verify real behavior, not mocks; edge cases covered; integration tests where they matter; all passing?
-- For each acceptance criterion and constraint: which code meets it on the real path, and does its test replace, stub or steer the part the criterion is about? Where one does, run the real path yourself if that has no effect outside your scratch directory.
+- For each acceptance criterion and constraint: which code meets it on the real path, and does its test replace, stub or steer the part the criterion is about? Where one does, run the real path yourself if that spends nothing and has no effect outside your scratch directory.
 
 Production readiness:
 - Migration strategy if the schema changed, backward compatibility, documentation complete, no obvious bugs?
