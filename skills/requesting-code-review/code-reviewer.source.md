@@ -108,6 +108,7 @@ Architecture:
 
 Testing:
 - Tests verify real behavior, not mocks; edge cases covered; integration tests where they matter; all passing?
+- For each acceptance criterion and constraint: which code meets it on the real path, and does its test replace, stub or steer the part the criterion is about? Where one does, run the real path yourself if you can.
 
 Production readiness:
 - Migration strategy if the schema changed, backward compatibility, documentation complete, no obvious bugs?
@@ -176,4 +177,4 @@ One line each. Per lead: CONFIRMED (naming the issue it became), RECOMMENDED, LE
 
 **Reasoning:** [1-2 sentence technical assessment]
 
-**Coverage:** [what you read beyond the diff; the checks you ran]
+**Coverage:** [what you read beyond the diff; the checks you ran; each criterion whose only evidence is a test that replaces, stubs or steers the part it is about]
