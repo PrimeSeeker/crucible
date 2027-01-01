@@ -523,9 +523,9 @@ were traced to the controller's own calls.
 
 Against that cost stands the yield. In the 56 full-scope passes both sat on,
 of 17 of these features, the `gpt-6.2-sol` seat staked a BLOCKER or MAJOR in
-42 and the branch reviewer in 8, never in a pass where the other seat staked
-none. (Within a pass each still raises what the other does not: the read of
-2026-12-23, above.) Of the seat's 91 such findings the ledgers show 14
+42 and the branch reviewer in 7, never in a pass where the other seat staked
+none; in an eighth an extra Claude seat staked one. (Within a pass each still raises what the other does not: the read of
+2026-12-23, above.) Of the seat's 92 such findings the ledgers show 14
 dismissed and 2 left open on the operator's ruling. It kept staking them
 late, in 29 of its 39 passes after the first and 14 of its 19 after the
 third, the late ones often resting on a second fault or on a damaged record
@@ -1075,7 +1075,7 @@ controller put, "OK with 1, I guess".)
 ## Changes
 
 - 2026-12-31: every seat of the review judges first what the branch does, reading the request, the spec and the plan as fallible, and checks against spec and plan second; because the branch review had left standing defects the spec itself asked for, and a test on one project found two of five such defects with the new opening and none with the old. The test's marks as a whole were missed, it tried no other host's model, and one rule was reworded after it (§ What the reviewer judges by).
-- 2026-12-31: what 20 features held beyond their intent is recorded, by where it entered and who raised it, and the extra seats stay as they are; because the seat on another host led to 36 of 461 items through the branch review and staked a BLOCKER or MAJOR in 42 of the 56 passes it shared with the branch reviewer, against 8 (§ What the extra seats leave in the built work).
+- 2026-12-31: what 20 features held beyond their intent is recorded, by where it entered and who raised it, and the extra seats stay as they are; because the seat on another host led to 36 of 461 items through the branch review and staked a BLOCKER or MAJOR in 42 of the 56 passes it shared with the branch reviewer, against 7 (§ What the extra seats leave in the built work).
 - 2026-12-31: the card's `run` selector says that a review is standalone, no longer a report slot of "none"; because controllers wrote "none" for seats that write no report file, in 13 of 27 features, and the seat then left `sdd/` reports unread (§ One owner, and a standalone use). Nothing of a pass's reports enters the ledger, or another file a seat's card points at, before the pass's last seat has returned or been lost; because a branch reviewer read another seat's findings there mid-pass (§ Extra seats in a full-scope pass).
 - 2026-12-23: a comparison of the branch reviewer's reports with the extra seat's over 31 passes is recorded, and the template stays as it is; because the backlog item that asked for a run on the seat's own input blamed the wrong cause: the reviewer mostly looked at the same behaviour and cleared it, graded it lower or said nothing, whether or not it ran code (§ What the branch reviewer does with the extra seat's findings).
 - 2026-12-18: the branch reviewer's triage gains `GONE` for a deferred line the tree no longer has, which Finish leaves out of the work left open where every report of the terminal pass gives it, because Finish kept filing lines later waves had fixed; a ledger mark hiding such lines from later passes is rejected (§ Lines the tree no longer has); a site or case missing from a list in an open item the branch files is a MINOR unless the list is promised complete, because a census drew a BLOCKER or MAJOR at every pass of one review, and a wording test moved its one omission-only finding to MINOR without demoting wrong rows (§ Lists in open items); a severity definition tested beside them is rejected (§ A severity definition, tested and not written).

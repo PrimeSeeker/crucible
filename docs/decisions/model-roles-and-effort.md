@@ -156,11 +156,11 @@ Code takes: "Sol 6.2/Astra 6 split doesn't make much sense on development
 loads anyway". Unmeasured: how much of either line's reports holds
 against the files, from one card; `gpt-6.2-astra` as a seat; a Codex session dispatching on either
 model; and the default's weak-spots note, written for an earlier default
-and carried over. The branch-review passes a `gpt-6.2-sol` seat sat on,
-unmeasured at the move, were read by 2026-12-31
-(`docs/decisions/branch-review.md` § What the extra seats leave in the
-built work). Those campaigns all ran under their operator's standing
-caution about the line, so its effect is not separated. (Basis: measured;
+and carried over. The campaigns read all ran under their operator's standing
+caution about the line, so its effect is not separated. The
+branch-review passes a `gpt-6.2-sol` seat sat on, unmeasured at the move,
+were read by 2026-12-31 (`docs/decisions/branch-review.md` § What the
+extra seats leave in the built work). (Basis: measured;
 external, for the roundup; the maintainer's preference, for both moves.)
 
 On 2026-12-12 the alternate role moved to `gpt-6.3-astra`, at the

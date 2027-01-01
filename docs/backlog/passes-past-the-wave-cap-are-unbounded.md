@@ -81,7 +81,7 @@
     rule, said to the operator at the landing ask.
 - Over 17 features of the same project, three of the four above among them, the
   other-host seat staked a BLOCKER or MAJOR in 14 of the 19 passes past the
-  third it sat on, 21 in all
+  third it sat on, 22 such findings in all
   (`docs/decisions/branch-review.md` § What the extra seats leave in the
   built work, with the read's limits).
 - Related: `fresh-look-change-spends-the-last-wave.md` (how the cap's
