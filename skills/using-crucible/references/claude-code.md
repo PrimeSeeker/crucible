@@ -8,7 +8,7 @@
 
 - **Load a skill** — the Skill tool, by the namespaced name in the Skill Index.
 - **Track a checklist** — TodoWrite: one item per entry, moved to in-progress and completed as the work moves. Where your tool list has no TodoWrite, keep the checklist in your messages.
-- **Dispatch a fresh agent** — the Agent tool. The agent carries none of this session's history: the fresh-context guarantee the workflows depend on.
+- **Dispatch a fresh agent** — the Agent tool. Of this session it sees only some of the operator's messages, which the host copies in.
 - **Wait** — when the agent finishes, the dispatch returns its final report and notifies you.
 - **Parallel fan-out** — several dispatches can run concurrently.
 - **Select model** — stated on the dispatch; roles below.

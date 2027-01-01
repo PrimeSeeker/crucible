@@ -125,6 +125,27 @@ otherwise have lost both. The adapters' fuller definition of independence replac
 that skill's narrower one in its step 3, crucible's own text there.
 (Basis: judgment, accepted by the maintainer.)
 
+### What a fresh agent starts with
+
+The Claude Code host map said that an agent dispatched there carries none
+of the session's history, "the fresh-context guarantee the workflows
+depend on". On 2027-01-01 that was found untrue. Two subagents on Claude
+Code 2.1.358, one of them an instrument, each quoted back both messages
+the maintainer had typed in the parent session, which the host had put
+ahead of their dispatch under a label calling them background. By the
+opening records of the subagent transcripts on one machine since
+2026-12-10, none of 399 on versions up to 2.1.346 carried such copies, and
+1,360 of 2,945 on versions 2.1.351 to 2.1.358 did, 533 of the 1,358
+instrument seats among them, at most nine messages to a seat. What decides
+whether a seat gets them was not found, nor a setting that stops it. A
+subagent of a headless session (`claude -p`) saw none, in one run.
+
+The host map now states what the agent carries. Whether the copies change
+what a seat reports is not measured; what they mean for the seats crucible
+keeps blind is open (`docs/backlog/operator-messages-reach-blind-seats.md`).
+(Basis: measured; judgment, accepted by the maintainer, for correcting the
+host map alone.)
+
 ### Codex as a host
 
 On 2026-08-06 Codex was to be an optional extension: reached from inside
@@ -344,6 +365,7 @@ preference.)
 
 ## Changes
 
+- 2027-01-01: the Claude Code host map says that a fresh agent carries copies of some messages the operator typed in the session, no longer that it carries none of the session's history; because the host has added them since a version between 2.1.346 and 2.1.351 (§ What a fresh agent starts with).
 - 2026-12-31: the controller adds the operator's saved allow entries to the Antigravity seat's setting; because an allow list given with the command replaces the saved one for that run (§ The Antigravity CLI).
 - 2026-12-31: the Antigravity seat's command allows, for its run only, a read of the worktree's `.git` file; because agy refuses that read, seats try it when `git` fails in the sandbox, and the refusal ends the run with an empty report (§ The Antigravity CLI).
 - 2026-12-23: the Antigravity CLI joins as a third host, unmaintained from the start, and as a review seat started from Claude Code; because the maintainer wants its review agents and the ability to run a session there, and single runs showed routing, the design gate, a seat and a dispatch working (§ The Antigravity CLI).
