@@ -286,9 +286,9 @@ scored blind against a key and a mark written beforehand:
 | The output not delivered: its criterion named as resting on a stand-in | 2 | 0 |
 
 The mark, two of three runs finding either, was met. The case the question was
-written for was not found: two runs named its criterion and went no further,
-one of them with a real input in hand that the program could not finish, and
-the third judged the criterion well enough covered. The Coverage line lists
+written for was not found: two runs named its criterion and did not report the
+failure, one of them with a real input in hand that the program could not
+finish, and the third judged the criterion well enough covered. The Coverage line lists
 such criteria so that the controller, who can hand the list to the next pass,
 sees where the evidence is thin. It calls none a defect, since a missing
 program or a crash can be shown no other way.
