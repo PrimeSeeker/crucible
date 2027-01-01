@@ -212,12 +212,16 @@ Under test on a toy task that did not name the file, five runs per seat
 and wording, every implementer on the new wording read it and attributed
 all four positions rightly, and every task reviewer and branch reviewer
 caught the three wrong ones. On the old wording all five implementers
-stopped and asked for the file; of ten reviewers one opened it unasked
-and the rest could say only that the bases had no source. So for the
+stopped and asked for the file. One of its five task reviewers opened it
+unasked and caught all three; the other four called the bases unsourced.
+Its five branch reviewers had no instruction that applied, since no task
+was theirs to review first, and none named all three. So for the
 implementer the test shows a stop and a re-dispatch saved, not the silent
-wrong basis of the real case. Its limits: one toy, whose plan asked for
-the bases by name, one model and host, and hits scored by the change's
-author. The case against, put to the maintainer: the templates lean on a
+wrong basis of the real case, and for the branch reviewer what the
+sentence adds, not a failure of the old one. Its limits: one toy, whose
+plan asked for the bases by name, one model and host, hits scored by the
+change's author, and the branch reviewer's sentence run before its
+condition on a workspace was added. The case against, put to the maintainer: the templates lean on a
 fixed location. (Basis: measured; judgment, the controller's proposal
 accepted by the maintainer, save for the branch reviewer's whole range,
 an agent's call the maintainer has not ruled on.)

@@ -78,9 +78,11 @@ landed or partly landed, and a delta claim found FALSE, takes one scoped
 repair edit and a re-check of it alone by whoever gave the failing
 verdict, the verifier or the controller. Text still failing is a decision
 ask where a decision, constraint or acceptance criterion rests on it or
-cutting it would leave its finding unanswered; otherwise, while a full
-read is still to come, the controller deletes it, or cuts it to what the
-evidence shows, and records why nothing rests on it. A FALSE claim a
+cutting it would leave its finding unanswered; otherwise the controller
+deletes it, or cuts it to what the evidence shows, and records why nothing
+rests on it. Where that re-check is the second read, which no full read
+follows, what it leaves open goes as the close says
+(`crucible:redteaming` § Stop rule and terminal pass). A FALSE claim a
 decision rests on is an ask without a repair. The
 verifier's re-check is a fresh seat given the repairs alone, writing
 `verifier-recheck.md`. A hunk the verifier traces
