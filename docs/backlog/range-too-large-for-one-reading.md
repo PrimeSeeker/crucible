@@ -15,10 +15,11 @@
   reviews the next pass was then asked for the tests left out, and read them
   in full.
 - What goes unread is mostly the same kind of file: the bodies of added
-  tests, and generated files. Seats read the code, the texts agents read and
-  the removed test lines. Since 2027-01-01 the template asks for each
-  acceptance criterion whether its test replaces what the criterion is about,
-  which sends a seat to some of those tests.
+  tests, and generated files. Seats read the code and the texts agents read,
+  and the removed tests by their lines in some passes, by name alone in
+  others. Since 2027-01-01 the template asks for each acceptance criterion
+  whether its test replaces what the criterion is about, which sends a seat
+  to some of those tests.
 - What the rest costs is not known. A comparison of both seats' findings
   (`docs/decisions/branch-review.md` § What the branch reviewer does with
   the extra seat's findings) cannot show it: a defect in code neither seat
