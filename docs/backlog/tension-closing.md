@@ -128,21 +128,12 @@
   remedy cannot be shown to work against a cost no measurement makes
   visible. A change in a project's own history that went badly because of
   gathered cases would be a better case to rebuild than mechanisms picked
-  for their later findings. Redesigning where cases gather waits for that,
-  by the judgment of the agent that ran the tests, which the maintainer has
-  not ruled on. One candidate was rebuilt (2027-01-01) and was not shown to
-  be such a case: a feature whose two shapes each drew MAJOR findings in a spec
-  campaign, on a mechanism of about 15,000 lines and 200 commits, and which
-  its controller then took out of that spec. Three implementers given its
-  outcomes each built it on the mechanism as it stood in 33 to 36 minutes,
-  adding 644 to 764 lines and, by the scorers' count, 43 to 67 conditions,
-  with no new failing test of the mechanism's. Two scorers reading the code
-  found one of round 1's eight MAJOR-or-above flaws at MAJOR in each
-  of two builds and none in the third. Nothing was run on real input. A
-  small model the original run's controller ran against the mechanism's
-  code, the night of the campaign, had pointed the same way: several of
-  the campaign's flaws came from one device of the two shapes, and some
-  stood. It was one run, and no review checked its results.
+  for their later findings; one candidate was rebuilt and was not shown to
+  be such a case. Redesigning where cases gather is closed until a case or
+  a measurement shows that cost, on an agent's recommendation the
+  maintainer accepted ("OK with closing", 2027-01-01;
+  `docs/decisions/fix-verification-and-merge.md` § Redesigning where
+  special cases gather).
 - Whether a case should be added for a situation nothing produces. One
   in five of the coded special cases was for one by its own text, and on
   one mechanism of the search test every fix, narrow or wide, added cases

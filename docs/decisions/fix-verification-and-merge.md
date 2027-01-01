@@ -517,9 +517,9 @@ On one code project the special cases a feature ends up holding gather on a
 few mechanisms (`docs/backlog/tension-closing.md`). The proposal was to
 answer a finding on such a mechanism by redesigning it from its purpose, in
 place of one more case. It was tested on 2026-12-31 and 2027-01-01 and not
-written. Each test took mechanisms of that project at a commit its branch
-review had still to pass over. Most of its agents worked from the
-findings known at that commit, on the default role but for three of the
+written. Each of the first seven took mechanisms of that project at a
+commit its branch review had still to pass over. Most of their agents
+worked from the findings known at that commit, on the default role but for three of the
 fresh checkers, and what they built was scored against findings the later
 passes really made, which no agent was shown but the seventh test's, each
 given one. A scorer who was not told the arms ruled by reading the code. Six of
@@ -610,8 +610,8 @@ project, mechanisms picked by the controller for their known later
 findings, rulings by reading and not by running, and one or
 two samples a cell; rule counts compare only within one reader, five
 readers having counted 113 to 230 rules in the same code. (Basis:
-measured; judgment, an agent's call the maintainer has not ruled on, for
-writing no rule and for stopping the tests.)
+measured; judgment, accepted by the maintainer on 2027-01-01 after the
+ninth test below, for writing no rule and for stopping the tests.)
 
 An eighth test (2027-01-01) asked what a fix's search for the same flaw
 elsewhere finds, adds and breaks. The seventh test's fixes had been told
@@ -659,6 +659,24 @@ fixes were run some hours earlier and reused; one run a cell; two starting
 points share each finding, so the eight cells are fewer than eight cases;
 every flaw is a reader's ruling; and one mechanism's findings concern
 stored data that only damage leaves. (Basis: measured. No rule follows.)
+
+A ninth test (2027-01-01) took a candidate for the missing measurement: a
+change in that project's history that looked to have gone badly because of
+gathered cases. It was a feature whose two shapes each drew MAJOR findings
+in a spec campaign, on a mechanism of about 15,000 lines and 200 commits,
+and which its controller then took out of that spec. The first stage asked
+whether the mechanism as it stood could take the feature; a redesign from
+its purpose was to follow only if it could not. Three implementers given
+the feature's outcomes each built it in 33 to 36 minutes, adding 644 to 764
+lines and, by the scorers' count, 43 to 67 conditions, with no new failing
+test of the mechanism's. Two scorers reading the code found one of round
+1's eight MAJOR-or-above flaws at MAJOR in each of two builds and none in
+the third. So the test stopped there, the candidate not shown to be such a
+case. A small model the original run's controller ran against the
+mechanism's code, the night of the campaign, had pointed the same way:
+several of the campaign's flaws came from one device of the two shapes, and
+some stood; it was one run, and no review checked its results. Limits: one
+feature, and nothing run on real input. (Basis: measured. No rule follows.)
 
 ### Blind verification
 
@@ -1017,9 +1035,9 @@ and keeping the ids a quoted line carries.)
   code project, each missing its bar, the redesigns ended with fewer rules
   on most mechanisms and showed no gain from it, making a later change no
   cheaper and usually losing a protection (§ Redesigning where special
-  cases gather). It returns with a measurement that shows what gathered
-  cases cost. (Basis: measured;
-  judgment, an agent's call the maintainer has not ruled on.)
+  cases gather). It returns with a case or a measurement that shows what
+  gathered cases cost. (Basis: measured; judgment, accepted by the
+  maintainer.)
 - **A stand-in run at fix authoring**, for a fix that adds or re-shapes
   a mechanism no run has shown: rebuilt at round 1's merge of the one
   campaign whose fix had deferred such a probe "to before the plan", all
@@ -1053,6 +1071,7 @@ and keeping the ids a quoted line carries.)
 
 ## Changes
 
+- 2027-01-01: the maintainer accepted writing no redesign rule and stopping its tests, and a ninth test is recorded; because its first stage, on a change in one code project's history that looked to have gone badly for gathered cases, found that the mechanism as it stood took the feature, so no test has yet shown what gathered cases cost.
 - 2027-01-01: tests of redesigning a mechanism where special cases gather are recorded, the redesign listed as rejected, with a test of what a fix's search for the same flaw through a whole mechanism finds, adds and breaks; because on one code project six tests of the redesign each missed the bar set beforehand, the redesigns ending with fewer rules on most mechanisms and no gain shown from it, and the wide search added three times the conditions of a narrow fix, nearly all of the difference on one of two mechanisms, while breaking about as much (§ Redesigning where special cases gather). No position changes.
 - 2026-12-19: a stand-in run at fix authoring, for a fix that adds or re-shapes a mechanism no run has shown, is listed as rejected; because rebuilt at the merge where a real campaign had deferred such a probe, today's text planned the stand-in in five runs of five.
 - 2026-12-18: a round readout carrying a decision ask quotes, before the asks, the first line of the `## Verdict` of each seat of the round that reported, any id in it kept, a phase's close quoting none; because on one code project a readout put the controller's cut of half a design to the operator as the review's finding against two seats' verdicts, and under test the sentence moved such readouts from 4 of 5 to 0 of 5. Three alternatives are listed as rejected: a premise ask quoting its finding's claim, today's reference not reproducing that failure; quoting the claim of every finding an ask turns on, which did not show the lean; and verdict lines from every round an ask reaches, which pulled in rounds a carried ask came from.
