@@ -29,7 +29,7 @@ a report file with a short status reply, a ledger, five fix rounds that
 resume and then escalate, and a breaker at the cap
 (`superpowers/skills/subagent-driven-development/SKILL.md`). Crucible's
 first design (2026-08-05) judged it orthogonal to how lean a plan is and
-kept it. A seat never inherits the controller's history, which keeps the
+kept it. A seat is never handed the controller's history, which keeps the
 seat focused and the controller's context for coordination; upstream's
 reason for the ledger stands, controllers that lost their place after
 compaction having re-dispatched whole completed task sequences. (Basis:

@@ -365,7 +365,7 @@ preference.)
 
 ## Changes
 
-- 2027-01-01: the Claude Code host map says that a fresh agent carries copies of some messages the operator typed in the session, no longer that it carries none of the session's history; because the host has added them since a version between 2.1.346 and 2.1.351 (§ What a fresh agent starts with).
+- 2027-01-01: the Claude Code host map says that a fresh agent may carry copies of some messages the operator typed in the session, no longer that it carries none of the session's history; because the host has added them to many since a version between 2.1.346 and 2.1.351 (§ What a fresh agent starts with).
 - 2026-12-31: the controller adds the operator's saved allow entries to the Antigravity seat's setting; because an allow list given with the command replaces the saved one for that run (§ The Antigravity CLI).
 - 2026-12-31: the Antigravity seat's command allows, for its run only, a read of the worktree's `.git` file; because agy refuses that read, seats try it when `git` fails in the sandbox, and the refusal ends the run with an empty report (§ The Antigravity CLI).
 - 2026-12-23: the Antigravity CLI joins as a third host, unmaintained from the start, and as a review seat started from Claude Code; because the maintainer wants its review agents and the ability to run a session there, and single runs showed routing, the design gate, a seat and a dispatch working (§ The Antigravity CLI).
