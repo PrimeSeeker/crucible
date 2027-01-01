@@ -519,12 +519,12 @@ answer a finding on such a mechanism by redesigning it from its purpose, in
 place of one more case. It was tested on 2026-12-31 and 2027-01-01 and not
 written. Each test took mechanisms of that project at a commit its branch
 review had still to pass over. Its agents, on the default role but for
-three of the fresh checkers, worked from the findings known at that
+three of the fresh checkers, most worked from the findings known at that
 commit, and what they built was scored against findings the later passes
-really made, which no agent was shown. A scorer who was not told the arms
-ruled by reading the code. Six of the seven below had a bar fixed before
-they ran, and each missed it; the fifth is a run of the project's own
-tests, with no bar.
+really made, which no agent was shown but the seventh test's, each given
+one. A scorer who was not told the arms ruled by reading the code. Six of
+the seven below had a bar fixed before they ran, and each missed it; the
+fifth is a run of the project's own tests, with no bar.
 
 - **One redesign against today's fix dispatch**, on three mechanisms, two
   redesigns and one fix each. The bar asked the redesigns to handle half of
@@ -593,8 +593,8 @@ tests, with no bar.
   beforehand. The rule tests of the test before newly failed, or would
   no longer load, on three of the eight: on two for a loss the scorer also
   found, on one because they had pinned the finding's own flaw. On the
-  three findings where the code differed the redesigns'
-  implementers changed 7, 14 and 17 functions against 4, 9 and 6; a pair
+  three findings where the code differed the redesigns' implementers
+  changed 7, 14 and 17 functions against 4, 9 and 6; a pair
   starting from the same code differed 5 against 2, so this shows no gain
   and not a loss.
 
@@ -605,9 +605,9 @@ larger one in another, by less than the bar; a later change was no
 cheaper on them; and they usually lost a protection, which readers and
 tests caught only in part. Nor did any test make the cost of gathered
 cases itself visible: once a later finding was known, it was fixed rightly
-in 3 to 10 minutes on each of the four versions tried. The
-tests have one project, mechanisms picked by the controller for their
-known later findings, rulings by reading and not by running, and one or
+in 3 to 10 minutes on each of the four versions tried. The tests have one
+project, mechanisms picked by the controller for their known later
+findings, rulings by reading and not by running, and one or
 two samples a cell; rule counts compare only within one reader, five
 readers having counted 113 to 230 rules in the same code. (Basis:
 measured; judgment, an agent's call the maintainer has not ruled on, for
@@ -1017,8 +1017,8 @@ and keeping the ids a quoted line carries.)
   code project, each missing its bar, the redesigns ended with fewer rules
   on most mechanisms and showed no gain from it, making a later change no
   cheaper and usually losing a protection (§ Redesigning where special
-  cases gather). It returns with
-  a measurement that shows what gathered cases cost. (Basis: measured;
+  cases gather). It returns with a measurement that shows what gathered
+  cases cost. (Basis: measured;
   judgment, an agent's call the maintainer has not ruled on.)
 - **A stand-in run at fix authoring**, for a fix that adds or re-shapes
   a mechanism no run has shown: rebuilt at round 1's merge of the one

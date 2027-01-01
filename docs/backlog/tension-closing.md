@@ -113,7 +113,7 @@
   reading, and almost none was something the project's later reviews had
   raised; they changed 23 more that were no flaw, mostly text and
   supporting code. Fixes told to search and only list the places listed
-  as many flaws and added 16 conditions.
+  at least as many flaws and added 16 conditions.
 
 ## Follow-up
 

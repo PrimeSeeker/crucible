@@ -524,8 +524,9 @@ were traced to the controller's own calls.
 Against that cost stands the yield. In the 56 full-scope passes both sat on,
 of 17 of these features, the `gpt-6.2-sol` seat staked a BLOCKER or MAJOR in
 42 and the branch reviewer in 7, never in a pass where the other seat staked
-none; in an eighth an extra Claude seat staked one. (Within a pass each still raises what the other does not: the read of
-2026-12-23, above.) Of the seat's 92 such findings the ledgers show 14
+none; in an eighth an extra Claude seat staked one. (Within a pass each
+still raises what the other does not: the read of 2026-12-23, above.) Of
+the seat's 92 such findings the ledgers show 14
 dismissed and 2 left open on the operator's ruling. It kept staking them
 late, in 29 of its 39 passes after the first and 14 of its 19 after the
 third, the late ones often resting on a second fault or on a damaged record
