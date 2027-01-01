@@ -518,11 +518,11 @@ few mechanisms (`docs/backlog/tension-closing.md`). The proposal was to
 answer a finding on such a mechanism by redesigning it from its purpose, in
 place of one more case. It was tested on 2026-12-31 and 2027-01-01 and not
 written. Each test took mechanisms of that project at a commit its branch
-review had still to pass over. Its agents, on the default role but for
-three of the fresh checkers, most worked from the findings known at that
-commit, and what they built was scored against findings the later passes
-really made, which no agent was shown but the seventh test's, each given
-one. A scorer who was not told the arms ruled by reading the code. Six of
+review had still to pass over. Most of its agents worked from the
+findings known at that commit, on the default role but for three of the
+fresh checkers, and what they built was scored against findings the later
+passes really made, which no agent was shown but the seventh test's, each
+given one. A scorer who was not told the arms ruled by reading the code. Six of
 the seven below had a bar fixed before they ran, and each missed it; the
 fifth is a run of the project's own tests, with no bar.
 
