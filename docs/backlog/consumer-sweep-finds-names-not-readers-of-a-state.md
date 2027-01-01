@@ -45,4 +45,6 @@ paths (`docs/decisions/the-spec.md` § The raise list). Four stay open:
   widened raise followed to the code that catches it.
 - A campaign's fix that widens a raise after the self-review does not
   reach the list: `skills/redteaming/references/fix-application.md` sends
-  its author to the consumer sweep and the trace only.
+  its author to the consumer sweep and the trace only. Nor does a scoped
+  amendment after the campaign: `skills/redteaming/references/flip-paths.md`
+  asks for no self-review check.

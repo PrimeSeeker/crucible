@@ -20,7 +20,7 @@
 
 **Rules tied to a trigger are traced.** The same check traces each rule a design ties to a trigger through every route and phase that must reach it; where the trigger occurs and nothing reaches the rule, the design has a gap. The branch reviewer asks the same of the shipped text (`docs/decisions/branch-review.md`).
 
-**Newly raised errors are listed.** The spec lists each error type its design lets be raised where it was not before, with its handlers up to the run's end and what stops there, as a required output of the author's self-review (`crucible:brainstorming § Spec self-review`, check 6).
+**Newly raised errors are listed.** The spec lists each error type its design lets be raised where it was not before, with its handlers up to the run's end and what stops there, as a required output of the author's self-review; a stop wider than today's is also stated as a break (`crucible:brainstorming § Spec self-review`, check 6).
 
 **A break is stated.** A landing that leaves the base unable to do what it did, or a path someone can reach failing, says so in its Intent; the operator sees it at the design presentation and again before the landing, and the branch reviewer labels an unstated one that follows from what the branch sets out to do, which is restored to what the base did with the operator told, where that gives up nothing they approved, and is otherwise put to them (`crucible:brainstorming § Spec contract`; `skills/subagent-driven-development/references/finish.md`; `skills/requesting-code-review/code-reviewer.md` § What to Check; `crucible:requesting-code-review § The branch-review loop`). A permanent removal counts, stated as permanent. Work nobody can reach yet is not a break.
 
@@ -233,15 +233,18 @@ second draft no run, with the list or without, saw that one handler
 swallows the exception the design relied on. A draft with the list was
 about 250 to 350 words longer.
 
-Two things changed after those runs. They were told to write the list
-into the breaks, and all ten wrote it after them; the check now says so,
-since an error handled inside its unit breaks nothing. On the first
-draft all five then left the break above the list at its old, narrower
-cost, and the breaks are what the close readout shows the operator: so a
-stop wider than today's is also stated as a break. With the shipped
-wording five more runs on that draft all found the stage-wide stop, and
-all five stated it as a break. All runs were one host's default model on
-one project, and none tried a design that widens no error.
+Three things changed after those runs. Their wording ended by pointing
+at the test's own notes file, and now ends "With no such type, no list".
+They were told to write the list into the breaks, and all ten wrote it
+after them; the check now says so, since an error handled inside its
+unit breaks nothing. And on the first draft all five left the break
+above the list at its old, narrower cost, while the breaks are what the
+close readout shows the operator: so a stop wider than today's is also
+stated as a break. With the shipped wording five more runs on that draft
+all found the stage-wide stop, and all five stated it as a break; all
+five also stated one for an error that some callers absorb inside their
+unit, where today nothing fails. All runs were one host's default model
+on one project, and none tried a design that widens no error.
 (Basis: measured, 2027-01-01, the runs with the list and without it
 scored blind against keys written before the first run on each draft
 returned, the 3 of 5 and the last five runs by the controller and not
@@ -467,7 +470,7 @@ agent's proposal accepted by the maintainer, 2026-12-19.)
 
 ## Changes
 
-- 2027-01-01: the spec lists each error type its design lets be raised where it was not before, with what stops there; because a sentence in the consumer sweep got the trace made in only some runs, and a required list in all, on two drafts, one of them not the draft it was written from. Two clauses are rejected on their measurements: the author ranking a promise's breaches ranked them the wrong way, and naming the safe error of a claim an agent decides had little to mend (§ Promises that cannot both hold).
+- 2027-01-01: the spec lists each error type its design lets be raised where it was not before, with what stops there; because a sentence in the consumer sweep got the trace made in only some runs, and a required list in all, on two drafts, one of them not the draft it was written from. A stop wider than today's is also stated as a break, because all five runs with the list on the first draft left the break at its old, narrower cost. Two clauses are rejected on their measurements: the author ranking a promise's breaches ranked them the wrong way, and naming the safe error of a claim an agent decides had little to mend (§ Promises that cannot both hold).
 - 2026-12-20: the 2026-12-19 wording test's hits stand on a blind re-score as well as the hand scoring; because the record called that scoring not blind, and a fresh agent scoring blind against the same key matched the hand scores once two swapped rows were corrected.
 - 2026-12-19: a step no run has shown, in the premise or in a mechanism the design proposes, is measured as the premise is, on a stand-in where the real run costs; because three campaigns argued on paper over such a step that a cheap stand-in later settled, and a wording test showed the clause putting the probe before the presentation where the earlier text did not.
 - 2026-12-17: the premise is measured on each production route that reaches the behaviour, naming any not measured; because a probe at the one layer an incoming item named was taken for every route, and a wording test showed the clause finding the layer in front where the earlier text did not.
