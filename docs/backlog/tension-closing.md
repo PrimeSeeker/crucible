@@ -58,103 +58,62 @@
 - Special cases gather on a few mechanisms, across phases. Of the 461 items
   that 20 features of one code project held beyond their intent
   (`docs/decisions/branch-review.md` § What the extra seats leave in the
-  built work), one reader coded 200 as special cases. 140 of them sat on 29
-  mechanisms holding three or more each, and in 28 of the 29 they had
-  entered in more than one phase.
-- They mostly do not repeat from one feature to the next, so a rule for the
-  whole project would not reach many. Two fresh readers grouped the 200 by
-  the one rule that would decide them: 60 and 7 cases fell in groups
-  spanning three or more features, and 28 and 3 of those came after the
-  second feature to meet the group, the most such a rule made then could
-  have spared.
-- Files that earlier branch reviews had found much in drew no more
-  findings a changed line afterwards (2027-01-01, the project's 28 features
-  with archived reviews, ten days). Among files older than the feature, in
-  the later 14: 10.8 citations per 1,000 changed lines where no earlier
-  review had cited the file, 10.9 with one to four earlier citations, 7.2
-  with five or more; within a feature the files with earlier citations had
-  the higher rate in 7 of 9. A file is not a mechanism, piles older than
-  the ten days are unseen, and one finding named by three seats counts
-  three times. Nor can a rate per changed line show a change that costs
-  more: the cost enlarges its divisor.
-- Redesigning a mechanism once its cases gather was tested on that
-  project's code as it stood at that point, and scored on what its later
-  reviews had really found (2026-12-31). No rule was written: each test
-  missed the bar set before it ran.
-  - One redesign, three mechanisms: six redesigns handled 10 of 32 later
-    findings, three ordinary fixes 1 of 16. The lead was clear on one
-    mechanism only. The redesigners stated a general rule and then changed
-    the places the known findings pointed at.
-  - A redesign that checked every place against its rule and restated the
-    rule, up to three rounds, on three other mechanisms: 24 of 34, against
-    10 of 17 for ordinary fixes given the same check. The first round alone
-    reached 22. So most of the gain over the first test came with the
-    check, not with the redesign or its repetition, though the mechanisms
-    differ between the two tests.
-  - A fresh checker given the purpose and the code, on the six redesigns of
-    the second test: 4 of the 10 later findings they still missed, among 65
-    findings whose truth was not checked, in 4 to 10 minutes each.
-  - Special cases did fall. The second test's redesigns left 20 to 39%
-    fewer on two mechanisms, where the ordinary fixes added to them; on the
-    third every arm added.
-  - Redesigns lose protections: three of the twelve dropped one their
-    author did not report. Of the second test's two, the ordinary fixes
-    lost the milder one as well, and the fresh checkers found the worse one
-    only.
-  - Fewer rules as the redesign's goal, a fifth at the least, on three
-    further mechanisms, two redesigns and one ordinary fix each. A fresh
-    reader compared each redesign with the old code for lost protections,
-    and its author repaired once. By a blind scorer's count the redesigns
-    ended 21, 14 and 3% below the start, and the ordinary fixes 15 to 17%
-    above it. Both handled the same share of the later findings, 20 of 48
-    and 10 of 24. Five of the six redesigns still lacked a protection the
-    old code gave, all but one of these losses minor; so did two of the
-    three ordinary fixes, one minor loss each.
-  - The goal and the repair each did harm there. One author, by its own
-    account, removed four guards only to reach the number, and the fresh
-    reader found one of the removals a serious loss. The one serious loss
-    left at the end came in with a repair, which nobody read afterwards.
-  - The project's own tests pinned none of those losses. Run afterwards on
-    that test's nine versions, some 2,400, 7,900 and 17,100 tests touching
-    the three mechanisms, 451 of the last skipped on the host, newly failed
-    12 times in all: six checks of code layout or lint, three for an option
-    a redesign had removed, and three of behaviour that no reader had
-    reported, their causes not traced. None matched the serious loss; one
-    of the three is not ruled out as a minor loss a reader found. So the
-    redesigns kept what tests held and lost what none did, and the readers
-    missed what the three show.
-  - A mechanism's rules written as tests over generated situations, by two
-    authors on each of two of those mechanisms, changing no code
-    (2027-01-01): missed. Run on the code as it stood, they showed 3 and 3
-    of the 8 later findings on one mechanism and 1 and 0 on the other,
-    where the fixes had handled 3. On the six final versions they newly
-    failed once, and on none of the nine known losses. Of 31 causes of
-    failure a scorer ruled 2 false alarms, and found 14 distinct flaws
-    outside the later findings, two of them the finding the authors were
-    given, their truth by reading only. Several tests made a later
-    finding's situation and passed: the rule they asserted was weaker than
-    what the review asked. A test that fails on the code as it stands
-    cannot show a later loss in the same place.
-  - The cost of a later change once its finding is known, on two of those
-    mechanisms (2027-01-01): missed. Eight implementers each fixed one
-    later finding that every version had missed, on a redesign or on the
-    ordinary fix, saying first which places they expected to change; one
-    pair, on a finding where both starting points held the same code,
-    showed how far two implementers differ. By a blind scorer's reading
-    all eight handled their finding, and none newly failed a project test.
-    The change needed was one place in seven and two in the eighth, each
-    named beforehand. On the three findings where the code differed, the
-    redesigns' implementers changed 7, 14 and 17 functions against 4, 9
-    and 6; the same-code pair differed 5 against 2, so this shows no gain
-    rather than a loss. The scorer found four minor losses, three on a
-    redesign, every one in a place changed beyond the one needed, where
-    the implementer followed the same flaw elsewhere. Nothing here was
-    hard to change on either starting point: what differed was how wide
-    a fix went, not whether it was right.
-  - Limits: one project, rulings by reading and not by running, few runs a
-    mechanism, and mechanisms picked because their later findings were
-    known. Rule counts compare only within one reader: five readers counted
-    113 to 230 rules in the same code.
+  built work), two agents, each coding half from the items' text alone,
+  coded 200 as special cases; a second reading of 120 of the items agreed
+  on 108. The controller of the tests below then grouped the 200 by hand:
+  140 sat on 29 mechanisms holding three or more each, and in 28 of the 29
+  they had entered in more than one phase, by a keyword search of the
+  items' traces.
+- Few of them are recorded as answering a situation seen to occur. By the
+  same coding, 18 of the 200 were for a situation the item's text says or
+  shows occurs, 142 for one that can arise though the text does not say it
+  has, and 40 for one that nothing produces, or that only a defect, a hand
+  edit or damaged data does. Where the second reading also coded an item a
+  special case, 49 items, it gave the same answer for 44. The coders had
+  the items' text alone, and nobody asked its writers whether the
+  situation occurs.
+- Whether they repeat from one feature to the next, so that a rule for the
+  whole project could reach them, is not settled. Two fresh readers
+  grouped the 200 by the one rule that would decide them: for one, 60
+  cases fell in groups spanning three or more features, for the other 7,
+  and 28 and 3 of those came after the second feature to meet the group,
+  the most such a rule made then could have spared.
+- Files that earlier branch reviews had found much in were not shown to
+  draw more findings a changed line afterwards (2027-01-01, the project's
+  28 features with archived reviews, ten days). Among files older than the
+  feature, in the later 14: 10.8 citations per 1,000 changed lines where no
+  earlier review had cited the file, 10.9 with one to four earlier
+  citations, 7.2 with five or more. Two figures lean the other way: within
+  a feature the files with earlier citations had the higher rate in 7 of
+  9, and the share of files cited at all rose with earlier citations, 36,
+  42 and 54%. A file is not a mechanism, piles older than the ten days are
+  unseen, and one finding named by three seats counts three times. Nor can
+  a rate per changed line show a change that costs more: the cost enlarges
+  its divisor.
+- Redesigning a mechanism once its cases gather was tested on that project
+  and not written: six tests, each missing the bar set before it ran, and
+  a run of the project's own tests
+  (`docs/decisions/fix-verification-and-merge.md` § Redesigning where
+  special cases gather). The redesigns ended with fewer rules on most
+  mechanisms, and no gain that should follow from that was shown. Against
+  a fix given the same check they handled as large a share of the later
+  reviews' findings in one test and a larger one in another, by less than
+  the bar; a later change was no cheaper on them; and most lost a
+  protection the old code gave. None of the tests made the cost of
+  gathered cases itself visible: given a later finding, an implementer
+  fixed it rightly in minutes on each of the four versions tried.
+- A fix's search for the same flaw through a whole mechanism, wider than
+  the sibling instances a fix report owes today, was then tested by
+  itself on four findings, each fixed from two starting points (the same
+  section). Fixes told to fix the flaw wherever it sits added 45
+  conditions by the scorers' count, against 15 for fixes told to change
+  only what the finding needs, nearly all of the difference on one of the
+  two mechanisms, and broke about as much, 4 minor losses against 3. The
+  26 further places they changed for the flaw were flaws by the scorers'
+  reading, and almost none was something the project's later reviews had
+  raised; they changed 23 more that were no flaw, mostly text and
+  supporting code. Fixes told to search and only list the places listed
+  as many flaws and added 16 conditions.
 
 ## Follow-up
 
@@ -165,14 +124,21 @@
   test's fresh implementers, given the same findings, avoided both of its
   failures. Whether a lane's fix waves, or only its repeat findings, should
   go to a fresh implementer is untested.
-- Ordinary fixes went on adding rules in these tests, and nothing tested
-  lowers that at a price worth paying. Redesigning where special cases
-  gather needs new evidence before it is tried again; a rule count as its
-  goal, and a longer run of checks and restatements, have been tried.
-  So have a mechanism's rule written as tests over generated situations,
-  and the cost of a known later change on a redesign. Unmeasured: what a
-  fix's search for the same flaw elsewhere prevents against what it adds
-  and breaks; in that last test every loss found sat there.
+- What the cases that gather cost. No test or count here showed it, and a
+  remedy cannot be shown to work against a cost no measurement makes
+  visible. A change in a project's own history that went badly because of
+  gathered cases would be a better case to rebuild than mechanisms picked
+  for their later findings. Redesigning where cases gather waits for that,
+  by the judgment of the agent that ran the tests, which the maintainer has
+  not ruled on.
+- Whether a case should be added for a situation nothing produces. One
+  in five of the coded special cases was for one by its own text, and on
+  one mechanism of the search test every fix, narrow or wide, added cases
+  for stored data that only damage leaves, the wide ones six times as
+  many. Unmeasured: what is lost when a finding of that kind is filed and
+  not fixed, and whether places a search finds are better listed for one
+  ruling (a change each, one rule for all, or none) than changed as they
+  are found. A list costs someone a ruling on every place.
 - Inside campaigns, when a read gives a rate for one of them: what, if
   anything, lowers the defects of fixes that add a mechanism. Unmeasured
   candidates are whether adopted seat questions and improvements should

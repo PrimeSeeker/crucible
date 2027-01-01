@@ -511,6 +511,155 @@ agent's call, the maintainer having approved beforehand writing none where
 today's reference did not over-build, which held for two of the three
 cases.)
 
+### Redesigning where special cases gather
+
+On one code project the special cases a feature ends up holding gather on a
+few mechanisms (`docs/backlog/tension-closing.md`). The proposal was to
+answer a finding on such a mechanism by redesigning it from its purpose, in
+place of one more case. It was tested on 2026-12-31 and 2027-01-01 and not
+written. Each test took mechanisms of that project at a commit its branch
+review had still to pass over. Its agents, on the default role but for
+three of the fresh checkers, worked from the findings known at that
+commit, and what they built was scored against findings the later passes
+really made, which no agent was shown. A scorer who was not told the arms
+ruled by reading the code. Six of the seven below had a bar fixed before
+they ran, and each missed it; the fifth is a run of the project's own
+tests, with no bar.
+
+- **One redesign against today's fix dispatch**, on three mechanisms, two
+  redesigns and one fix each. The bar asked the redesigns to handle half of
+  the later findings, and 25 points more than the fix. They handled 10 of
+  32 and the fixes 1 of 16, the lead clear on one mechanism only: the
+  redesigners stated a general rule and then changed the places the known
+  findings pointed at. The fixes left the scorers' rule counts where they
+  were, 20 to 21, 38 to 37 and 66 to 68.
+- **A redesign that then checked every place against its rule and restated
+  it**, up to three rounds, against a fix given the same check and rounds,
+  on three other mechanisms, the same bar. The redesigns handled 24 of 34
+  and the fixes 10 of 17, a lead of 12 points. The redesigns' code as
+  saved before their first check already handled 22 of the 24, so the check
+  and its rounds added 2; the fix's first round was not scored, and an
+  agent that knows a check follows may do less before it. The redesigns
+  ended with 20 to 39% fewer rules on two mechanisms and more on the third;
+  the fixes, with the check, ended with 17 to 35% more.
+- **A fresh checker given the purpose and the code**, on those six
+  redesigns, to find the 10 later findings they still missed; the bar was
+  5. It found 4, matched by the controller, who knew the ten, among 65
+  findings whose truth was not checked, in 4 to 10 minutes a redesign.
+- **Fewer rules as the redesign's goal**, a fifth at the least, on three
+  further mechanisms, against a fix with its siblings, both told to check
+  every place the mechanism acts against its purpose. A fresh reader
+  compared each redesign with the old code for lost protections, and its
+  author repaired once. The bar: a fifth fewer rules on two of the three
+  mechanisms, the later findings handled as often as by the fixes, and no
+  protection lost. By the scorer's count the redesigns ended 21, 14 and 3%
+  below the start and the fixes 15 to 17% above it. Both handled 42% of the
+  later findings, 20 of 48 and 10 of 24. Five of the six redesigns still
+  lacked a protection the old code gave, and so did two of the three
+  fixes; all but one of the losses were minor. The goal and the repair each
+  did harm: one author, by its own account, removed four guards only to
+  reach the number, one of them a serious loss by the reader's ruling, and
+  the one serious loss left at the end came in with a repair nobody read
+  afterwards.
+- **The project's own tests on that test's nine versions**, some 2,400,
+  7,900 and 17,100 tests touching the three mechanisms. They newly failed
+  12 times: six checks of code layout or lint, three for an option a
+  redesign had removed, and three of behaviour, their causes not traced.
+  None is the serious loss, and one of the three is not ruled out as a
+  minor loss a reader had found. Eight of the 17 losses sat on the
+  mechanism most of whose own tests skip on the host, so for those the
+  tests could not speak.
+- **The mechanism's rules written as tests over generated situations**, by
+  two authors on each of two of those mechanisms, changing no code. The bar
+  asked them to show more of the 8 later findings than the fixes had
+  handled, and to catch the known losses. On the code as it stood they
+  showed 3 and 3 on one mechanism and 1 and 0 on the other, where the
+  three versions had handled 3, 3 and 3, and 3, 3 and 2. On the six final
+  versions they newly failed once, and on none of the nine known losses.
+  Two scorers ruled 2 of the failures' 31 causes false alarms, a cause
+  both authors hit counting twice, which met a third bar, and 14 distinct
+  flaws outside the later findings real, by reading only. A test that
+  fails on the code as it stands cannot show a later loss in the same
+  place, and several tests made a later finding's situation and passed,
+  asserting less than the review had asked.
+- **The cost of a later change once its finding is known**, on a redesign
+  and on the fix of two of those mechanisms: eight implementers, each
+  given one later finding every version had missed, and saying first which
+  places they expected to change. The bar asked the redesign's changes to
+  be right more often, or as often with a quarter less changed or fewer
+  needed places unforeseen, and to break no more. All eight were right by
+  a blind scorer's reading, none newly failed a project test, and every
+  needed place, one in seven cases and two in the eighth, was named
+  beforehand. The rule tests of the test before newly failed, or would
+  no longer load, on three of the eight: on two for a loss the scorer also
+  found, on one because they had pinned the finding's own flaw. On the
+  three findings where the code differed the redesigns'
+  implementers changed 7, 14 and 17 functions against 4, 9 and 6; a pair
+  starting from the same code differed 5 against 2, so this shows no gain
+  and not a loss.
+
+So the redesigns lowered rule counts on most mechanisms, and no gain that
+should follow from that was shown. Against a fix given the same check
+they handled as large a share of the later findings in one test and a
+larger one in another, by less than the bar; a later change was no
+cheaper on them; and they usually lost a protection, which readers and
+tests caught only in part. Nor did any test make the cost of gathered
+cases itself visible: once a later finding was known, it was fixed rightly
+in 3 to 10 minutes on each of the four versions tried. The
+tests have one project, mechanisms picked by the controller for their
+known later findings, rulings by reading and not by running, and one or
+two samples a cell; rule counts compare only within one reader, five
+readers having counted 113 to 230 rules in the same code. (Basis:
+measured; judgment, an agent's call the maintainer has not ruled on, for
+writing no rule and for stopping the tests.)
+
+An eighth test (2027-01-01) asked what a fix's search for the same flaw
+elsewhere finds, adds and breaks. The seventh test's fixes had been told
+to make the mechanism do what the finding asks "wherever the same flaw
+sits", a search through the whole mechanism and so wider than the sibling
+instances a fix report owes today
+(`skills/subagent-driven-development/references/task-loop.md` § 5. The fix
+loop). Sixteen further fixes were made from the same starting points and
+findings: eight told to change only what the finding's situation needs and
+to look no further, eight told the same and then to search the mechanism
+for the same flaw and list each place, changing none. Four fresh scorers,
+one a starting point, ruled on all 24, the wide fixes among them a second
+time.
+
+- All 24 handled their finding, and none newly failed a project test.
+- Losses, all minor: 4 in the wide fixes, 3 in the narrow ones and 3 in
+  those that listed. The narrow fixes lost as much through the route the
+  fix took, such as refusing damaged stored data whole where the old code
+  had still shown what it held. The seventh test's reading, that its
+  losses came with the widening, did not hold.
+- The wide fixes changed 26 further places the scorers ruled the same
+  flaw, 22 of them rightly and 4 in part, and 23 more ruled no flaw, mostly
+  text and code supporting the change; the narrow fixes and those that
+  listed changed 7 such places each. The fixes that listed named 39
+  same-flaw places, one flaw of another kind and 5 places ruled no flaw. A
+  scorer counted a place, or a situation at a place, as it saw fit.
+- Of the seven other later findings of each mechanism, the searches
+  reached one, on one mechanism: from one of its two given findings they
+  reached the other. What they found was otherwise nothing a later review
+  had raised.
+- Conditions added, by the scorers' count: 45 in the wide fixes, 15 in the
+  narrow, 16 in those that listed; on one mechanism 32 against 5 and 7, on
+  the other 13 against 10 and 9. Functions changed: 64, 21 and 22.
+- Cost: a mean of 236k and 239k tokens for the two kinds that searched,
+  181k for the narrow one.
+
+The bar for listing in place of changing asked four things: at most half
+the wide fixes' losses, three quarters of the flaws they reached, at most
+a third of the listed places no flaw, and the finding handled as often.
+The first was missed and the other three met. So a fix that lists keeps
+what the search finds and adds a third of the conditions, and is not shown
+to break less; what becomes of the list (a change for each place, one rule
+for all, or none) it leaves to a ruling nobody made here. Limits: the wide
+fixes were run some hours earlier and reused; one run a cell; two starting
+points share each finding, so the eight cells are fewer than eight cases;
+every flaw is a reader's ruling; and one mechanism's findings concern
+stored data that only damage leaves. (Basis: measured. No rule follows.)
+
 ### Blind verification
 
 A study of the maintainer's earlier redteaming on another project
@@ -863,6 +1012,14 @@ and keeping the ids a quoted line carries.)
   toward a rewrite (§ Repeat hits). It returns with a failure a test
   reproduces. (Basis: measured; judgment, on the condition the maintainer
   approved beforehand, 2026-12-03.)
+- **Redesigning a mechanism from its purpose where special cases have
+  gathered on it**, as the answer to a finding there: in six tests on one
+  code project, each missing its bar, the redesigns ended with fewer rules
+  on most mechanisms and showed no gain from it, making a later change no
+  cheaper and usually losing a protection (§ Redesigning where special
+  cases gather). It returns with
+  a measurement that shows what gathered cases cost. (Basis: measured;
+  judgment, an agent's call the maintainer has not ruled on.)
 - **A stand-in run at fix authoring**, for a fix that adds or re-shapes
   a mechanism no run has shown: rebuilt at round 1's merge of the one
   campaign whose fix had deferred such a probe "to before the plan", all
@@ -896,6 +1053,7 @@ and keeping the ids a quoted line carries.)
 
 ## Changes
 
+- 2027-01-01: tests of redesigning a mechanism where special cases gather are recorded, the redesign listed as rejected, with a test of what a fix's search for the same flaw through a whole mechanism finds, adds and breaks; because on one code project six tests of the redesign each missed the bar set beforehand, the redesigns ending with fewer rules on most mechanisms and no gain shown from it, and the wide search added three times the conditions of a narrow fix, nearly all of the difference on one of two mechanisms, while breaking about as much (§ Redesigning where special cases gather). No position changes.
 - 2026-12-19: a stand-in run at fix authoring, for a fix that adds or re-shapes a mechanism no run has shown, is listed as rejected; because rebuilt at the merge where a real campaign had deferred such a probe, today's text planned the stand-in in five runs of five.
 - 2026-12-18: a round readout carrying a decision ask quotes, before the asks, the first line of the `## Verdict` of each seat of the round that reported, any id in it kept, a phase's close quoting none; because on one code project a readout put the controller's cut of half a design to the operator as the review's finding against two seats' verdicts, and under test the sentence moved such readouts from 4 of 5 to 0 of 5. Three alternatives are listed as rejected: a premise ask quoting its finding's claim, today's reference not reproducing that failure; quoting the claim of every finding an ask turns on, which did not show the lean; and verdict lines from every round an ask reaches, which pulled in rounds a carried ask came from.
 
