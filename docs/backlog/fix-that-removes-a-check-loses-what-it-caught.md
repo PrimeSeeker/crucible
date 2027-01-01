@@ -14,8 +14,9 @@
   refuse. The same re-reviewer raised that as a MAJOR on its second check,
   and it took a second wave.
 - In a rebuilt run of that wave (2027-01-01) six fresh implementers were
-  given the proposal. All six used the narrower question, all six lost two
-  minor cases that came with it, and three lost the same-second case too.
+  given the proposal, none shown the loss. All six used the narrower
+  question, all six lost two minor cases that came with it, and three
+  lost the same-second case too.
 - Asking the implementer instead for a comparison of the code before and
   after the fix did not reduce the cases lost
   (`docs/decisions/task-loop.md` § The old cases a fix loses).

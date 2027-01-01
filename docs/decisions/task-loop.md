@@ -447,7 +447,7 @@ finding in full in 7. The bar, set before the first run, was at most half
 the failures, at least 4 fewer, and the finding handled in no more than
 one run fewer. It left little room: in one case every run on both sides
 lost the same two MINOR cases, which came with the command the reviewer
-had proposed. The MAJOR counts point the same way.
+had proposed. Counted by MAJOR alone the bar is missed as well.
 
 The scorers were not wholly alike. One loss, the only one in two of the
 later runs, was not counted as a loss in an earlier run that had it;
@@ -456,20 +456,22 @@ MINOR by a second scorer. Another, put unmarked among the later runs as a
 check, was not found by their scorer; the first scorer's script, run on
 those runs, showed the same loss in one, which had a MAJOR already.
 
-What the comparison did: in the case with the proposed command it exposed
-the MAJOR in two of three runs, which mended it, and in the third its
-inputs did not hold that case; without it one of three mended the same
-defect, after a test failed by chance. In four of the six runs of the
-other cases the report itself names a difference the scorer counted as a
-loss, as intended or acceptable: the implementer saw it and judged it
-right. The runs with the requirement wrote 23% more output tokens and cost
-41% more at list prices; one long run made most of that, and without it
-the cost of a run was about the same. The limits: three waves chosen for
-their losses, so 7 of 9 is no rate for fixes at large, one project, nine
-runs a side, one side after the other. (Basis: measured; judgment,
-proposed by an agent and accepted by the maintainer, for the size of the
-test; judgment, an agent's call the maintainer has not ruled on, for the
-bar.)
+Every run with the requirement made the comparison. In the case with the
+proposed command it exposed the MAJOR in two of three runs, which mended
+it, and in the third its inputs did not hold that case; without it one
+of three mended the same defect, after a test failed by chance. Three
+earlier runs without it in that case mended the defect too and were
+discarded, since a file copied into their trees described the real loss.
+In five of the six runs of the other cases the report itself names a
+difference the scorer counted as a loss, as intended or acceptable: the
+implementer saw it and judged it right. The runs with the requirement
+wrote 23% more output tokens and cost 41% more at list prices; one long
+run made most of that, and without it the cost of a run was about the
+same. The limits: three waves chosen for their losses, so 7 of 9 is no
+rate for fixes at large, one project, nine runs a side, one side after
+the other. (Basis: measured; judgment, proposed by an agent and accepted
+by the maintainer, for the size of the test; judgment, an agent's call
+the maintainer has not ruled on, for the bar.)
 
 Three more proposals were weighed the same day and closed without a rule,
 each resting on one instance. (Basis: judgment, proposed by an agent and
