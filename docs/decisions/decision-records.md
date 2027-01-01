@@ -223,8 +223,8 @@ plan asked for the bases by name, one model and host, hits scored by the
 change's author, and the branch reviewer's sentence run before its
 condition on a workspace was added. The case against, put to the maintainer: the templates lean on a
 fixed location. (Basis: measured; judgment, the controller's proposal
-accepted by the maintainer, save for the branch reviewer's whole range,
-an agent's call the maintainer has not ruled on.)
+accepted by the maintainer, the branch reviewer's whole range at the
+landing.)
 
 With approvals recorded `accepted` by default and `firm` only on the
 operator's word (`docs/decisions/the-spec.md`), "the maintainer's

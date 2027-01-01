@@ -768,8 +768,8 @@ details and not fixes of that kind. Both limits are the controller's, the
 second from a branch reviewer's question. The case against, put to the
 maintainer: the controller judges what rests on the text, and the
 maintainer loses an ask. (Basis: measured, for the six; judgment, the
-controller's proposal accepted by the maintainer, save for the two
-limits, an agent's call the maintainer has not ruled on.)
+controller's proposal accepted by the maintainer, the two limits at the
+landing.)
 
 Whether the verifier earns its keep was the skill text rewrite's open
 question (`docs/crucible/2026-11-01-skill-text-rewrite/umbrella.md`, D5 and
