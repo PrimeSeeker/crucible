@@ -429,52 +429,68 @@ right. In 207 scoped re-reviews (39 features of one code project and 6 of
 crucible, read 2027-01-01), 31 new defects graded MAJOR or BLOCKER stood
 in 19 re-reviews of 6 features, and in 25 of the 31 the re-reviewer's own
 text says the earlier code had the case right; a second reader, given
-neither the first's answers nor the purpose, picked the same 25. The
-re-reviews caught all 31, so what such a loss is known to cost is a wave.
+neither the first's answers nor the purpose, picked the same 25. Each of
+these cost a wave; losses the re-reviews missed were not looked for.
 (Basis: measured.)
 
 A requirement on a fixed answer was tried and not taken: where the fix
 changes what existing code accepts, refuses or reports, the code before
 and after it run on the same inputs, cases the finding does not name among
 them, and each difference with why it is right. Three fix waves of that
-project were rebuilt from their fix base, and fresh implementers got each
-wave's findings, three a case with the template as it was and three with
-the requirement in it (2027-01-01). Blind scorers looked for lost cases,
-and the losses counted were reproduced. Without the requirement 7 of 9
-runs lost a case, 4 at MAJOR; with it 9 of 9, 3 at MAJOR. Both handled the
+project, picked because their real re-review had found such a loss, were
+rebuilt from their fix base, and fresh implementers got each wave's
+findings, three a case with the template as it was and then three with the
+requirement in it (2027-01-01). Blind scorers looked for lost cases, and
+the losses counted were reproduced. Without the requirement 7 of 9 runs
+lost a case, 4 at MAJOR; with it 9 of 9, 3 at MAJOR. Each side handled the
 finding in full in 7. The bar, set before the first run, was at most half
-the failures and at least 4 fewer. The scorers were not wholly alike: one
-loss, the only one in two of the later runs, was not counted as a loss in
-an earlier run that had it, and without it the count is 7 of 9 on both
-sides; a second scorer graded one earlier MAJOR as MINOR. The comparison
-was made, and in two of three runs of one case it exposed the MAJOR there,
-which those runs then mended; in the third its inputs did not hold that
-case. In three of the six runs of the other cases the report itself names
-a difference the scorer counted as a loss, with a reason for it: the
-implementer saw it and judged it right. The other three were not read for
-which it was. The limits: three waves, one project, nine runs a side, the
-second side run after the first. Tokens were about 7% higher with it.
-(Basis: measured; judgment, proposed by an agent and accepted by the
-maintainer, for the bar and the size of the test.)
+the failures, at least 4 fewer, and the finding handled in no more than
+one run fewer. It left little room: in one case every run on both sides
+lost the same two MINOR cases, which came with the command the reviewer
+had proposed. The MAJOR counts point the same way.
 
-Three more proposals for a fix wave were weighed the same day and closed
-without a rule, each resting on one instance. (Basis: judgment, proposed
-by an agent and accepted by the maintainer.)
+The scorers were not wholly alike. One loss, the only one in two of the
+later runs, was not counted as a loss in an earlier run that had it;
+without it the count is 7 of 9 on both sides. One earlier MAJOR was graded
+MINOR by a second scorer. Another, put unmarked among the later runs as a
+check, was not found by their scorer; the first scorer's script, run on
+those runs, showed the same loss in one, which had a MAJOR already.
+
+What the comparison did: in the case with the proposed command it exposed
+the MAJOR in two of three runs, which mended it, and in the third its
+inputs did not hold that case; without it one of three mended the same
+defect, after a test failed by chance. In four of the six runs of the
+other cases the report itself names a difference the scorer counted as a
+loss, as intended or acceptable: the implementer saw it and judged it
+right. The runs with the requirement wrote 23% more output tokens and cost
+41% more at list prices; one long run made most of that, and without it
+the cost of a run was about the same. The limits: three waves chosen for
+their losses, so 7 of 9 is no rate for fixes at large, one project, nine
+runs a side, one side after the other. (Basis: measured; judgment,
+proposed by an agent and accepted by the maintainer, for the size of the
+test; judgment, an agent's call the maintainer has not ruled on, for the
+bar.)
+
+Three more proposals were weighed the same day and closed without a rule,
+each resting on one instance. (Basis: judgment, proposed by an agent and
+accepted by the maintainer.)
 
 - A fix's reach into an outside system that owns what the finding
   constrains: the 207 re-reviews hold no clear second case, though the
   full-scope passes after them were not read for one, and a fixer is
   already told to name the invariant and check its other sites
-  (`skills/systematic-debugging/SKILL.md` `§ Phase 1: Root Cause
-  Investigation`, step 6).
+  (`skills/systematic-debugging/SKILL.md` § Phase 1: Root Cause
+  Investigation, step 6).
 - A bound on a wave's validation: of 593 stretches of implementer work on
-  fixes or resumptions the median took 17 minutes and 19 took over two
-  hours, and of the six longest one was dominated by validation runs, the
-  instance that raised it. There the controller had ordered the runs, and
-  one of them caught a wrong change that two others had passed.
-- A dispatch waiting for the output of the commit it names: the controller
-  saw the failed commit in the same turn's results and corrected the seat
-  within half a minute. No search was made for a second case.
+  fixes or resumptions, in 16 days of host transcripts, the median took 17
+  minutes and 19 took over two hours, and of the six longest one was
+  dominated by validation runs, the instance that raised it. There the
+  controller had ordered the runs, and one of them caught a wrong change
+  that two others had passed.
+- A dispatch to any seat waiting for the output of the commit it names:
+  the controller saw the failed commit in the same turn's results and
+  corrected the seat within half a minute. No search was made for a second
+  case.
 
 ### Drift found after the fact
 
@@ -587,8 +603,8 @@ maintainer.)
   reviewers and the implementer's own reminder hold a task to its
   acceptance, so this would change what they enforce.
 - **A before-and-after comparison owed by every fixed answer**, for the
-  cases a fix loses: in a test of 2027-01-01 as many runs lost one with it
-  as without (§ Why).
+  cases a fix loses: in a test of 2027-01-01 no fewer runs lost one with it
+  than without (§ Why).
 - **A fix's reach into outside systems, a bound on a wave's validation, and
   a dispatch held until its commit's output is read**: one instance each,
   closed 2027-01-01 (§ Why).
@@ -619,7 +635,7 @@ maintainer.)
 
 ## Changes
 
-- 2027-01-01: no requirement that a fixed answer compare the code before and after it, because in a test it did not reduce the cases fixes lose; and three proposals for a fix wave, its reach into outside systems, a bound on its validation and a dispatch held until its commit's output is read, are closed without a rule, each resting on one instance. No position changes.
+- 2027-01-01: no requirement that a fixed answer compare the code before and after it, because in a test it did not reduce the cases fixes lose; and three proposals, a fix's reach into outside systems, a bound on a wave's validation and a dispatch held until its commit's output is read, are closed without a rule, each resting on one instance. No position changes.
 - 2026-12-07: a fix answered fixed names its reach, the sites describing or depending on behaviour it changes and, for a finding stating an invariant, every producer of what it constrains, with a test stating the invariant where a seam reaches it, each with the search that found it or the reason it stays, the searches owed whenever behaviour changes, and for an invariant finding its test or why no seam reaches it, which the controller's check and the scoped re-review confirm; the re-review re-runs those searches and fails one that plainly misses the changed behaviour's names; because four fixes on record closed the named site and left consumers or producers the sibling line, which looks in the diff for the defect's shape, was not placed to see.
 - 2026-12-02: the re-reviewer runs on the default role on the very-small lane, its reasons recorded in `docs/decisions/routes.md`; because there it checks the controller's own fix.
 - 2026-12-01: the outcomes of the read of 2026-11-30 are recorded: task reviews and implementers' first statuses, their stops settled by the controller; 11 of 12 marked tasks completing branch review only, 10 of them after the 2026-11-24 change, no BLOCKER or MAJOR found on them; one task reaching a second fix wave and none a third; and snapshot blessing again not firing. No position changes.
