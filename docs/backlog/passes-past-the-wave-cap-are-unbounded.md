@@ -52,9 +52,10 @@
   started just past a deadline, a race already latent in the base path,
   most staked as drift against literal binding text. Pass 4's was the
   fourth on one invariant and was settled by amending the spec
-  (`invariant-halves-not-checked-together.md`). The review ended by the
-  operator's ruling with pass 6's two MAJORs open: one accepted under the
-  spec's own allowance, one parked to an open item. A hunch from it: the
+  (`docs/decisions/the-spec.md` § Promises that cannot both hold). The
+  review ended by the operator's ruling with pass 6's two MAJORs open:
+  one accepted under the spec's own allowance, one parked to an open
+  item. A hunch from it: the
   controller weighs how a run reaches a MAJOR (its reach) before it puts
   a wave past the cap to the operator.
 - On a fourth feature of the same project (2026-12-21), on a range that

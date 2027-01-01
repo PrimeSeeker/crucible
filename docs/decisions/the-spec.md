@@ -20,6 +20,8 @@
 
 **Rules tied to a trigger are traced.** The same check traces each rule a design ties to a trigger through every route and phase that must reach it; where the trigger occurs and nothing reaches the rule, the design has a gap. The branch reviewer asks the same of the shipped text (`docs/decisions/branch-review.md`).
 
+**Newly raised errors are listed.** The spec lists each error type its design lets be raised where it was not before, with its handlers up to the run's end and what stops there, as a required output of the author's self-review (`crucible:brainstorming § Spec self-review`, check 6).
+
 **A break is stated.** A landing that leaves the base unable to do what it did, or a path someone can reach failing, says so in its Intent; the operator sees it at the design presentation and again before the landing, and the branch reviewer labels an unstated one that follows from what the branch sets out to do, which is restored to what the base did with the operator told, where that gives up nothing they approved, and is otherwise put to them (`crucible:brainstorming § Spec contract`; `skills/subagent-driven-development/references/finish.md`; `skills/requesting-code-review/code-reviewer.md` § What to Check; `crucible:requesting-code-review § The branch-review loop`). A permanent removal counts, stated as permanent. Work nobody can reach yet is not a break.
 
 **The premise is stated.** The design presentation and the Intent, a lane note's included, state the observation a feature rests on and whether it was measured; a measurement a context-gathering probe can take runs before the design is presented, on each production route that reaches the behaviour, naming any not measured, and a paid or production-touching one is a decision ask; a step no run has shown, in the premise or in a mechanism the design proposes, is measured the same way, on a stand-in where the real run costs (`crucible:brainstorming § The dialogue`, § Spec contract).
@@ -206,6 +208,66 @@ self-review and the branch review, and gives no campaign seat a duty: an
 agent's proposal, which the maintainer accepted. (Basis: a single
 incident; judgment, accepted by the maintainer.)
 
+### The raise list
+
+On one code project's feature (2026-12-14 to 2026-12-17) the design had
+an existing error raised on more paths and stated the cost as one unit's
+output. A handler up the call chain already treated that error as fatal
+to the whole stage. Neither the author's sweep, two spec rounds nor the
+feature's own branch review named it; a separate read of the spec did.
+
+A sentence in the consumer sweep did not fix it. The form tested on
+2026-12-17 found the stage-wide stop in none of five runs (§ The
+premise). A reworded one, tested on 2027-01-01 beside another clause,
+found it in 3 of 5; the two that missed traced the design's brand-new
+error and passed over the widened one. So the list is an output the spec
+must carry, and names the existing types first. On the draft it was
+written from, five fresh agents per variant found the stop in 5 of 5 runs
+with the list and 1 of 5 without. On a first draft of another feature of
+the same project, which it was not written from, a handler that would
+report a halt as the operator's interrupt was found in 5 of 5 runs with
+it and 2 of 5 without.
+
+It makes the author list handlers, not read each one fully: on that
+second draft no run, with the list or without, saw that one handler
+swallows the exception the design relied on. A draft with the list was
+about 250 to 350 words longer. All runs were one host's default model on
+one project, no run tried a design that widens no error, and the shipped
+last sentence replaces one that pointed at the test's own notes file.
+(Basis: measured, 2027-01-01, the runs with the list and without it
+scored blind against keys written before the first run on each draft
+returned, the 3 of 5 by the controller and not blind; judgment, for
+shipping it, an agent's proposal accepted by the maintainer, 2027-01-01.
+Runs: the micro-test archive's `2027-01-01-spec-promises`.)
+
+### Promises that cannot both hold
+
+On the first of those features an invariant promised that a routine
+finishes work whose size the input sets, and that it returns within a
+fixed time. Three fix waves re-priced the work before the invariant was
+amended, at the spent cap. Two remedies in the spec were measured on
+2027-01-01, and neither was written.
+
+- **The author says which breach is the lesser.** With a clause asking
+  for it all five authors did, and all five ranked the overrun as the
+  worse breach, as the draft's own wording leaned; the project's later
+  amendment let the overrun stand so that the work finishes. None named
+  the input's size as what sets the halves against each other. Without
+  the clause all five already said what happens at the bound.
+- **The spec names the safe error of a claim an agent decides,** so that
+  reviewers grade by it. Without such a sentence reviewers graded a sound
+  result held back as minor in 16 of 17 runs, so it had little to mend.
+
+A right ranking does move a reviewer. With the sentence the project's
+amendment implies in the spec, the late return was graded MAJOR in 0 of
+17 runs against 5 of 17 without it, on two hosts' models, and a real loss
+stayed MAJOR or above in all 34. What is missing is a way for the author
+to rank rightly before the code shows the cost. (Basis: measured,
+2027-01-01, the authors' drafts read by the controller and not blind,
+each finding graded alone with its consequence spelled out; judgment,
+for writing neither, an agent's proposal accepted by the maintainer,
+2027-01-01. Runs: as above.)
+
 ### Pointers, not copies
 
 Copying spec content into the plan and then into every task brief made
@@ -389,8 +451,13 @@ agent's proposal accepted by the maintainer, 2026-12-19.)
 - **Widening the seats' existing premise checks** in place of a premise
   line at the design (§ Why, The premise).
 
+- **A clause having the author rank the breaches of a promise that cannot
+  always hold**, and **one having the spec name the safe error of a claim
+  an agent decides** (§ Why, Promises that cannot both hold).
+
 ## Changes
 
+- 2027-01-01: the spec lists each error type its design lets be raised where it was not before, with what stops there; because a sentence in the consumer sweep did not get the trace made, and a required list did on two drafts, one of them not the draft it was written from.
 - 2026-12-20: the 2026-12-19 wording test's hits stand on a blind re-score as well as the hand scoring; because the record called that scoring not blind, and a fresh agent scoring blind against the same key matched the hand scores once two swapped rows were corrected.
 - 2026-12-19: a step no run has shown, in the premise or in a mechanism the design proposes, is measured as the premise is, on a stand-in where the real run costs; because three campaigns argued on paper over such a step that a cheap stand-in later settled, and a wording test showed the clause putting the probe before the presentation where the earlier text did not.
 - 2026-12-17: the premise is measured on each production route that reaches the behaviour, naming any not measured; because a probe at the one layer an incoming item named was taken for every route, and a wording test showed the clause finding the layer in front where the earlier text did not.

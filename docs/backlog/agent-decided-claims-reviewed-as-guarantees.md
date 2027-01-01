@@ -30,16 +30,18 @@
 
 ## Follow-up
 
-Three candidates, each from one feature:
+Two candidates, each from one feature. A third, that the spec says which
+error is the safe one for each claim an agent decides, was dropped:
+reviewers graded such a finding rightly without it
+(`docs/decisions/the-spec.md` § Promises that cannot both hold).
 
-- For a feature whose deciders are agents, the spec says of each binding
-  claim whether code guarantees it or an agent decides it, and for the
-  second kind which error is the safe one.
-- Review seats grade by that: a breach to the safe side is MINOR. Against it:
-  a severity definition keyed on reach did not move the other host's seat
-  when tested (`docs/decisions/branch-review.md` § A severity definition,
-  tested and not written). This one is the feature's own and written in its
-  spec, and it has been used in one pass and two re-reviews only.
+- Where a spec does rank a feature's errors, review seats grade by it: a
+  breach to the safe side is MINOR. For it: in the same test a ranking
+  written in the spec moved both hosts' seats, and a real loss kept its
+  grade. Against it: a severity definition keyed on reach did not move the
+  other host's seat when tested (`docs/decisions/branch-review.md` § A
+  severity definition, tested and not written), and a ranking the author
+  writes can point the wrong way.
 - Where a run with real agents is cheap, one follows every few tasks and any
   change to the briefs, before the next review round. Against it: it spends
   outside the session, so each run needs the operator's word.
