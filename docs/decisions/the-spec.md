@@ -248,7 +248,10 @@ on one project, and none tried a design that widens no error.
 (Basis: measured, 2027-01-01, the runs with the list and without it
 scored blind against keys written before the first run on each draft
 returned, the 3 of 5 and the last five runs by the controller and not
-blind; judgment, for shipping it, an agent's proposal accepted by the maintainer, 2027-01-01.)
+blind; judgment, for shipping the list, an agent's proposal accepted by
+the maintainer, 2027-01-01; judgment, for its place after the breaks and
+for the wider stop stated as one, an agent's calls the maintainer has not
+ruled on.)
 
 ### Promises that cannot both hold
 
