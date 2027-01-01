@@ -429,9 +429,9 @@ right. In 207 scoped re-reviews (39 features of one code project and 6 of
 crucible, read 2027-01-01), 31 new defects graded MAJOR or BLOCKER stood
 in 19 re-reviews of 6 features, and in 25 of the 31 the re-reviewer's own
 text says the earlier code had the case right; a second reader, given
-neither the first's answers nor the purpose, picked the same 25. Each of
-these cost a wave; losses the re-reviews missed were not looked for.
-(Basis: measured.)
+neither the first's answers nor the purpose, picked the same 25. The waves
+they cost were not counted, nor were losses the re-reviews missed looked
+for. (Basis: measured.)
 
 A requirement on a fixed answer was tried and not taken: where the fix
 changes what existing code accepts, refuses or reports, the code before
