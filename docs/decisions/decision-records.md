@@ -39,10 +39,11 @@ basis is attributed from its entry's proposer and status in the feature's
 brainstorm decision record, the maintainer's preference where the
 operator proposed it and judgment, accepted by the maintainer, where the
 controller did. The implementer whose work changes a record reads the
-brainstorm record at its fixed place in the workspace, and so does the
-change's first reviewer, the task reviewer or, where no task review ran,
-the branch reviewer; no plan or dispatch has to name it
-(`skills/subagent-driven-development/implementer-prompt.md`
+brainstorm record at its fixed place in the workspace, and so do the task
+reviewer and the branch reviewer, the latter for its whole range, which
+takes in the changes no task review reads: the very-small lane's, a task
+completed branch review only and a fix wave's. No plan or dispatch has to
+name the file (`skills/subagent-driven-development/implementer-prompt.md`
 § Requirements; `skills/subagent-driven-development/task-reviewer-prompt.md`
 § What Was Requested; `skills/requesting-code-review/code-reviewer.md`
 § Execution Trail). An
@@ -199,18 +200,26 @@ though recent plans mostly do. In one feature there (2026-12-28) the
 omission passed the author, round 0, three panel seats, the blind verifier
 and the terminal pass, and the amended records left the controller's own
 unanswered calls reading as the maintainer's. The file's place is fixed,
-so the seats' templates now name it, and the author's duty is gone. Under
-test on a toy task that did not name the file, five implementers of five
-on the new wording read it and attributed all four positions rightly, and
-five task reviewers of five caught the three wrong ones. On the old
-wording all five implementers stopped and asked for the file, four
-reviewers could say only that the bases had no source, and one opened it
-unasked. So the test shows a stop and a re-dispatch saved, not the silent
+so the seats' templates now name it, and the author's duty is gone. The
+branch reviewer checks its whole range, not only the changes it is the
+first to review: one sentence then covers the lane, a task completed
+branch review only and a fix wave, whose re-reviewer is not told of the
+file. Two reviewers had found a narrower wording at odds with that seat's
+read scope and short of the fix wave.
+
+Under test on a toy task that did not name the file, five runs per seat
+and wording, every implementer on the new wording read it and attributed
+all four positions rightly, and every task reviewer and branch reviewer
+caught the three wrong ones. On the old wording all five implementers
+stopped and asked for the file; of ten reviewers one opened it unasked
+and the rest could say only that the bases had no source. So for the
+implementer the test shows a stop and a re-dispatch saved, not the silent
 wrong basis of the real case. Its limits: one toy, whose plan asked for
-the bases by name, one model and host, hits scored by the change's author,
-and the branch reviewer's wording not run. The case against, put to the
-maintainer: the templates lean on a fixed location. (Basis: measured;
-judgment, the controller's proposal accepted by the maintainer.)
+the bases by name, one model and host, and hits scored by the change's
+author. The case against, put to the maintainer: the templates lean on a
+fixed location. (Basis: measured; judgment, the controller's proposal
+accepted by the maintainer, save for the branch reviewer's whole range,
+an agent's call the maintainer has not ruled on.)
 
 With approvals recorded `accepted` by default and `firm` only on the
 operator's word (`docs/decisions/the-spec.md`), "the maintainer's
@@ -246,7 +255,7 @@ judgment, accepted by the maintainer, 2026-10-29.)
 
 ## Changes
 
-- 2027-01-01: the seats that write or first review a change to a record read the brainstorm decision record at its fixed place, and a plan task no longer names it; because nothing checked the naming, tasks went without it, and in one feature the omission passed every review of the plan.
+- 2027-01-01: the implementer, the task reviewer and the branch reviewer read the brainstorm decision record at its fixed place, and a plan task no longer names it; because nothing checked the naming, tasks went without it, and in one feature the omission passed every review of the plan.
 - 2026-11-05: the goal of cutting the remaining 22 records is retired, with a one-off repair of what a check of them confirmed; because nothing shipped reads a record and the check found few statements out of step.
 - 2026-11-04: a position not yet cut takes the short shape when an edit rewrites it, no longer a whole record at the next edit of its Decision; because a clause-sized edit would have carried a far larger cut, and the lanes making such edits did not follow it.
 - 2026-11-04: a Changes line goes with an edit that changes a decision or its reasoning, no longer every edit, and a Decision points at the skill heading holding the procedure rather than restating it; because the lines were a fifth of the records' words with one reader, and restated procedure could go untrue with no test failing.

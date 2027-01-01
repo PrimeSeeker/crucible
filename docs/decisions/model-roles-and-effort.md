@@ -528,9 +528,10 @@ would cost more with no evidence for it.
   applied, of the wave's new claims about code and of what each new rule
   touches (`skills/redteaming/references/fix-application.md`), and the
   round's fix list shows no sign of the second. Another check would save no
-  round, since a fix that re-shapes a major mechanism always gets another
-  panel. The case against, put to the maintainer: that panel would read
-  cleaner text, which matters most at the cap. (Basis: a single incident;
+  round, since a fix that re-shapes a major mechanism gets another panel,
+  or at the cap a decision ask whose answers include another round. The
+  case against, put to the maintainer: that panel would read cleaner text,
+  which matters most in the last round allowed. (Basis: a single incident;
   judgment, the controller's proposal accepted by the maintainer,
   2027-01-01.)
 - **Automatic effort, or a flow choosing `ultra`**: the maintainer's

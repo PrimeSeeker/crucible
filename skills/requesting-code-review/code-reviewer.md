@@ -72,7 +72,7 @@ Here a consequential choice is one the code makes with no decision recording it.
 
 ## Read Scoping
 
-Read only what this dispatch enumerates (the pinned spec, the umbrellas it names, the request file, the requirements source, the diff you build, the execution-trail items below with the files their branch-review-only tasks call for, and the plugin files this template names) and this worktree's code beyond the diff wherever the branch's correctness depends on it; search only this worktree's code and those files. Of `.crucible/<feature-slug>/sdd/`, read only the ledger and the reports the execution-trail items point at; other seats' reports may appear beside yours and are not yours to read.
+Read only what this dispatch enumerates (the pinned spec, the umbrellas it names, the request file, the requirements source, the diff you build, the execution-trail items below with the files their branch-review-only tasks name, the brainstorm decision record where the range touches a decision record, and the plugin files this template names) and this worktree's code beyond the diff wherever the branch's correctness depends on it; search only this worktree's code and those files. Of `.crucible/<feature-slug>/sdd/`, read only the ledger and the reports the execution-trail items point at; other seats' reports may appear beside yours and are not yours to read.
 
 ## Campaign exhaust
 
@@ -112,7 +112,9 @@ Your dispatch also lists the tasks completed branch review only, whose first rev
 - the test-first evidence real: RED before GREEN, or the exception logged with its reason;
 - no change to the plan, a folded document or the spec other than a named amendment commit.
 
-Where its range writes or edits a decision record, check each position's stated basis against its entry's proposer and status in the brainstorm decision record, `.crucible/<feature-slug>/brainstorm-decisions.md` in the workspace holding your report file. Each finding on these tasks names its task.
+Each finding on these tasks names its task.
+
+Where the range you review writes or edits a decision record, check each position's stated basis against its entry's proposer and status in the brainstorm decision record, `.crucible/<feature-slug>/brainstorm-decisions.md` in the workspace holding your report file.
 
 ## Git Range to Review
 
