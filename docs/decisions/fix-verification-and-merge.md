@@ -76,10 +76,13 @@ records the outcome. The verifier runs on the bounded role
 `docs/decisions/model-roles-and-effort.md`). In both phases an item not
 landed or partly landed, and a delta claim found FALSE, takes one scoped
 repair edit and a re-check of it alone by whoever gave the failing
-verdict, the verifier or the controller; one still failing is a decision
-ask, and so, without a repair, is a FALSE claim a
-decision rests on. The verifier's re-check is a fresh seat given the
-repairs alone, writing `verifier-recheck.md`. A hunk the verifier traces
+verdict, the verifier or the controller. Text still failing is a decision
+ask where a decision, constraint or acceptance criterion rests on it;
+otherwise, while a full read is still to come, the controller deletes it,
+or cuts it to what the evidence shows, and records why nothing rests on
+it. A FALSE claim a decision rests on is an ask without a repair. The
+verifier's re-check is a fresh seat given the repairs alone, writing
+`verifier-recheck.md`. A hunk the verifier traces
 to no item is reverted by the same repair or, where an item needs it,
 named under that item. The round record's verifier block records each
 repair and each such hunk, the spec terminal pass's follow-up wave
@@ -745,6 +748,23 @@ verifier checks it against. The spec terminal pass's follow-up wave was
 verified like every wave with nowhere to record it. (Basis: judgment, an
 agent's proposal accepted by the maintainer.)
 
+Until 2027-01-01 every text still failing its re-check was an ask. In six
+campaigns found on disk where one failed, no controller raised it: each
+deleted or corrected the text, recorded that no decision rested on it, and
+left it to the next full read, the ask being a choice between wordings of
+a detail that decides nothing. Not every re-check on disk was read, so
+there may be more. The rule now says what they did, and keeps the ask
+where something binding rests on the text. The full read still to come is
+the next panel, the terminal pass or the second read. Where the re-check
+is itself the second read, the last, what it leaves open goes as the
+close already says (`crucible:redteaming` § Stop rule and terminal pass),
+since a cut there would be read by nobody: a limit the controller added
+while writing the rule. The case against, put to the maintainer: the
+controller judges what rests on the text, and the maintainer loses an
+ask. (Basis: measured, for the six; judgment, the controller's proposal
+accepted by the maintainer, save for that limit, an agent's call the
+maintainer has not ruled on.)
+
 Whether the verifier earns its keep was the skill text rewrite's open
 question (`docs/crucible/2026-11-01-skill-text-rewrite/umbrella.md`, D5 and
 D9). Its eight runs since the retirements, in two campaigns on crucible's own
@@ -1071,6 +1091,7 @@ and keeping the ids a quoted line carries.)
 
 ## Changes
 
+- 2027-01-01: text still failing after its re-check goes to the operator only where a decision, constraint or acceptance criterion rests on it, and is otherwise, while a full read is still to come, deleted or cut to what the evidence shows, with why recorded; because in six campaigns found where one failed no controller raised the ask, each cutting or correcting a detail that decided nothing.
 - 2027-01-01: the maintainer accepted writing no redesign rule and stopping its tests, and a ninth test is recorded; because its first stage, on a change in one code project's history that looked to have gone badly for gathered cases, found that the mechanism as it stood took the feature, so no test has yet shown what gathered cases cost.
 - 2027-01-01: tests of redesigning a mechanism where special cases gather are recorded, the redesign listed as rejected, with a test of what a fix's search for the same flaw through a whole mechanism finds, adds and breaks; because on one code project six tests of the redesign each missed the bar set beforehand, the redesigns ending with fewer rules on most mechanisms and no gain shown from it, and the wide search added three times the conditions of a narrow fix, nearly all of the difference on one of two mechanisms, while breaking about as much (§ Redesigning where special cases gather). No position changes.
 - 2026-12-19: a stand-in run at fix authoring, for a fix that adds or re-shapes a mechanism no run has shown, is listed as rejected; because rebuilt at the merge where a real campaign had deferred such a probe, today's text planned the stand-in in five runs of five.
