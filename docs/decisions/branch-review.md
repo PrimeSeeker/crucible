@@ -4,7 +4,7 @@
 
 **One owner.** `crucible:requesting-code-review` owns the branch-review loop and states it once. It is mandatory when SDD hands over a branch whose tasks are complete, and before merging any branch (`crucible:subagent-driven-development § Whole-Branch Review`).
 
-**The reviewer.** A fresh branch reviewer reads MERGE_BASE..HEAD full-scope, for what task-scoped gates cannot see: cross-task integration, drift accumulated across the branch, and anything the gates let through. It judges first what the branch does to the people and work it serves, reading the request, the spec and the plan as fallible, so that a bad ending is a finding where the code obeys them too; the checks against spec and plan come second (`skills/requesting-code-review/code-reviewer.md` § What you judge by; § Why, What the reviewer judges by). For each acceptance criterion and constraint it asks whether the test replaces the part the criterion is about, and its report names the criteria that rest on such a test alone (`skills/requesting-code-review/code-reviewer.md` § What to Check; § Why, A test that replaces what its criterion is about). It triages every deferred item, a `deferred-minor` entry for its effect on the code alone, never editing spec or plan text for it (`docs/decisions/fix-verification-and-merge.md`), checks each ruling against the final code, and flags undisclosed drift from binding content in a completed task as DRIFT (`skills/requesting-code-review/code-reviewer.md` § Read Scoping, § Execution Trail, § What to Check). On the very-small lane it runs the goal check; it may raise premise findings, reports a binding item that is itself wrong and an unrecorded consequential choice, and writes a `Questions` section (`docs/decisions/evidence-and-findings.md`); for each rule the branch ties to a trigger it asks whether every route and phase that must apply it reaches it; a break that follows from what the branch sets out to do, which its spec or requirements source does not state, is labelled apart: the controller has it restored to what the base did and tells the operator, where that gives up nothing they approved, and otherwise asks them (`docs/decisions/the-spec.md`; `crucible:requesting-code-review § The branch-review loop`). A review reopened after SDD's Finish has committed reads that commit, the feature's umbrella mark and the open items written to an in-repository home, as part of the branch. Its check for build history exempts decision records, changelogs, the feature folder's files and open items in the project's home, all of which exist to hold it (`skills/subagent-driven-development/references/seat-rules.md` § What shipped work carries). It runs on the default role, never lowered to save cost (`docs/decisions/model-roles-and-effort.md`).
+**The reviewer.** A fresh branch reviewer reads MERGE_BASE..HEAD full-scope, for what task-scoped gates cannot see: cross-task integration, drift accumulated across the branch, and anything the gates let through. It judges first what the branch does to the people and work it serves, reading the request, the spec and the plan as fallible, so that a bad ending is a finding where the code obeys them too; the checks against spec and plan come second (`skills/requesting-code-review/code-reviewer.md` § What you judge by; § Why, What the reviewer judges by). For each acceptance criterion and constraint it asks whether the test replaces the part the criterion is about, and its report names those that rest on such a test alone (`skills/requesting-code-review/code-reviewer.md` § What to Check; § Why, A test that replaces what its criterion is about). It triages every deferred item, a `deferred-minor` entry for its effect on the code alone, never editing spec or plan text for it (`docs/decisions/fix-verification-and-merge.md`), checks each ruling against the final code, and flags undisclosed drift from binding content in a completed task as DRIFT (`skills/requesting-code-review/code-reviewer.md` § Read Scoping, § Execution Trail, § What to Check). On the very-small lane it runs the goal check; it may raise premise findings, reports a binding item that is itself wrong and an unrecorded consequential choice, and writes a `Questions` section (`docs/decisions/evidence-and-findings.md`); for each rule the branch ties to a trigger it asks whether every route and phase that must apply it reaches it; a break that follows from what the branch sets out to do, which its spec or requirements source does not state, is labelled apart: the controller has it restored to what the base did and tells the operator, where that gives up nothing they approved, and otherwise asks them (`docs/decisions/the-spec.md`; `crucible:requesting-code-review § The branch-review loop`). A review reopened after SDD's Finish has committed reads that commit, the feature's umbrella mark and the open items written to an in-repository home, as part of the branch. Its check for build history exempts decision records, changelogs, the feature folder's files and open items in the project's home, all of which exist to hold it (`skills/subagent-driven-development/references/seat-rules.md` § What shipped work carries). It runs on the default role, never lowered to save cost (`docs/decisions/model-roles-and-effort.md`).
 
 **Tasks completed branch review only.** For a task the ledger completes branch review only (`docs/decisions/task-loop.md`), the branch reviewer is the first review, its implementer's concerns reaching it as leads. The controller names each such task in the card's `[FIRST_REVIEW_TASKS]` slot, and every full-scope pass reads its report and Decision Log against the diff over its range, as the task review would; what it finds opens waves by its staked severity, and no line is owed per task (`crucible:requesting-code-review § Dispatch the branch reviewer`; `skills/requesting-code-review/code-reviewer.md` § Execution Trail).
 
@@ -286,12 +286,17 @@ scored blind against a key and a mark written beforehand:
 | The output not delivered: its criterion named as resting on a stand-in | 2 | 0 |
 
 The mark, two of three runs finding either, was met. The case the question was
-written for was not found: where no real input is known to make the step fail,
-the seat names the criterion and goes on. That is why the Coverage line lists
-such criteria: the list shows the controller and the next pass where the
-evidence is thin. It calls none a defect, since a missing program or a crash
-can be shown no other way. The third run judged that criterion well enough
-covered.
+written for was not found: two runs named its criterion and went no further,
+one of them with a real input in hand that the program could not finish, and
+the third judged the criterion well enough covered. The Coverage line lists
+such criteria so that the controller, who can hand the list to the next pass,
+sees where the evidence is thin. It calls none a defect, since a missing
+program or a crash can be shown no other way.
+
+Two wordings changed after the test, on the review's questions. The seat was
+told to run the real path "if you can"; it now does so only where that has no
+effect outside its scratch directory, since a project's real path may publish
+or spend. And the Coverage line takes constraints as the question does.
 
 Doubts that stand: one feature, and two against none may be chance. Three of
 the six reports read a later head than the replays, with both defects still
@@ -301,7 +306,8 @@ another matter (`docs/decisions/instruments.md` § Report files), and could run 
 project's tests. The question was not tried together with the opening of
 2026-12-31, nor on another host's model. (Basis: measured, for the test;
 judgment, an agent's proposal accepted by the maintainer, for the question,
-the list and for every seat taking them.)
+the list and for every seat taking them; judgment, an agent's call the
+maintainer has not ruled on, for the two wordings changed after the test.)
 
 ### Extra seats in a full-scope pass
 
