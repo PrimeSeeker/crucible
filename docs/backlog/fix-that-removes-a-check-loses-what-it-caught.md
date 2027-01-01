@@ -31,6 +31,3 @@ refused that the new one lets through, by trying both on the same inputs.
 It would bind whoever thought of the fix. The dispatches of the next two
 waves asked in words for the case a fix could itself break, and neither
 wave opened a BLOCKER or MAJOR, which shows little. One instance.
-
-Related: `fresh-look-text-adopted-unchecked-against-code.md`, the same
-gap for a fresh look's recommendation.

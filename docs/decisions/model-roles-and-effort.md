@@ -522,6 +522,17 @@ would cost more with no evidence for it.
   twice and what recurred was a class of finding across passes, the fresh
   look's ground (§ Why). A fresh look replaces no seat and is not a stuck
   trigger (§ A fresh look).
+- **A claim check of its own on text adopted from a fresh look**: in one
+  spec campaign (2026-12-19) the round after an adoption raised majors where
+  the new rule met code nobody had checked it against. Two checks already
+  applied, of the wave's new claims about code and of what each new rule
+  touches (`skills/redteaming/references/fix-application.md`), and the
+  round's fix list shows no sign of the second. Another check would save no
+  round, since a fix that re-shapes a major mechanism always gets another
+  panel. The case against, put to the maintainer: that panel would read
+  cleaner text, which matters most at the cap. (Basis: a single incident;
+  judgment, the controller's proposal accepted by the maintainer,
+  2027-01-01.)
 - **Automatic effort, or a flow choosing `ultra`**: the maintainer's
   ruling, held lightly; on Codex `ultra` also carries automatic task
   delegation (`docs/decisions/instruments.md`).
@@ -549,6 +560,7 @@ operator's config key.
 
 ## Changes
 
+- 2027-01-01: a claim check of its own on text adopted from a fresh look is listed as rejected; because two checks already reach such text and another would save no round. No position changes.
 - 2026-12-31: the branch-review passes a `gpt-6.2-sol` seat sat on are no longer listed as unmeasured, their read recorded in `docs/decisions/branch-review.md`; no position changes.
 - 2026-12-23: the Antigravity CLI's roles: default `Gemini Neon (High)`, the model the runs were made on; alternate `Gemini Carbon (High)`, unmeasured; bounded the default's, since agy presents the rest as fast tiers. Google's posts call Carbon its strongest for long-horizon engineering, and a third-party index of late November puts Neon level with it or ahead, at unequal thinking levels, so which is the better default is open. Naming a model there sets its effort, which no flow otherwise does.
 - 2026-12-19: a fresh look's brief names, among the symptoms, each mechanism the shape rests on that exists only as text, and its mandate builds and runs a stand-in of such a step, a toy or fresh agents of its own on the model the real step takes, writing only in its scratch directory, outside the suite bound, reporting a step it could not run; because campaign rounds argued on paper over mechanisms a round's fix had re-shaped until a fresh look ran one, and under test the two clauses moved controllers' briefs to a stand-in run where the earlier text did not (§ A fresh look).
