@@ -30,14 +30,19 @@
 ## Follow-up
 
 The raise list answers one member of this family, an error raised on more
-paths (`docs/decisions/the-spec.md` § The raise list). Three stay open:
+paths (`docs/decisions/the-spec.md` § The raise list). Four stay open:
 
 - The consumers of a new kind of entry or state are every reader of that
   family's states, and those of a changed text are every stored record
-  that copies or compares it. A sentence for the first was tried beside
-  other clauses, never on a case of its own (`docs/decisions/the-spec.md`
-  § The premise). What moved the raise trace was a required list, not a
-  sentence, so a list of that kind is the form to test.
+  that copies or compares it. A sentence for the first ("for a new member
+  of a family, every reader of the family's states") was in the clause
+  tested on 2026-12-17, whose cases were a widened raise and a search of
+  the records, so it has had no case of its own. A required list got the
+  raise trace made in every run and a sentence in only some, so a list of
+  that kind is the form to test.
 - A handler named in the list is not read for what it swallows.
 - The same trace could sit in the branch reviewer's mandate: each new or
   widened raise followed to the code that catches it.
+- A campaign's fix that widens a raise after the self-review does not
+  reach the list: `skills/redteaming/references/fix-application.md` sends
+  its author to the consumer sweep and the trace only.

@@ -216,9 +216,9 @@ output. A handler up the call chain already treated that error as fatal
 to the whole stage. Neither the author's sweep, two spec rounds nor the
 feature's own branch review named it; a separate read of the spec did.
 
-A sentence in the consumer sweep did not fix it. The form tested on
-2026-12-17 found the stage-wide stop in none of five runs (§ The
-premise). A reworded one, tested on 2027-01-01 beside another clause,
+A sentence in the consumer sweep got the trace made in only some runs.
+The form tested on 2026-12-17 found the stage-wide stop in none of five
+(§ The premise). A reworded one, tested on 2027-01-01 beside another clause,
 found it in 3 of 5; the two that missed traced the design's brand-new
 error and passed over the widened one. So the list is an output the spec
 must carry, and names the existing types first. On the draft it was
@@ -231,14 +231,16 @@ it and 2 of 5 without.
 It makes the author list handlers, not read each one fully: on that
 second draft no run, with the list or without, saw that one handler
 swallows the exception the design relied on. A draft with the list was
-about 250 to 350 words longer. All runs were one host's default model on
-one project, no run tried a design that widens no error, and the shipped
-last sentence replaces one that pointed at the test's own notes file.
+about 250 to 350 words longer. The list stands after the breaks, where
+all five runs on the first draft put it, since an error handled inside
+its unit breaks nothing; the tested wording put it in them. All runs were
+one host's default model on one project, no run tried a design that
+widens no error, and the shipped last sentence replaces one that pointed
+at the test's own notes file.
 (Basis: measured, 2027-01-01, the runs with the list and without it
 scored blind against keys written before the first run on each draft
 returned, the 3 of 5 by the controller and not blind; judgment, for
-shipping it, an agent's proposal accepted by the maintainer, 2027-01-01.
-Runs: the micro-test archive's `2027-01-01-spec-promises`.)
+shipping it, an agent's proposal accepted by the maintainer, 2027-01-01.)
 
 ### Promises that cannot both hold
 
@@ -260,13 +262,16 @@ amended, at the spent cap. Two remedies in the spec were measured on
 
 A right ranking does move a reviewer. With the sentence the project's
 amendment implies in the spec, the late return was graded MAJOR in 0 of
-17 runs against 5 of 17 without it, on two hosts' models, and a real loss
-stayed MAJOR or above in all 34. What is missing is a way for the author
-to rank rightly before the code shows the cost. (Basis: measured,
+17 runs against 5 of 17 without it (3 of 7 on the other host's model, 2
+of 10 on the default role's), and a real loss stayed MAJOR or above in
+all 34. What is missing is a way for the author
+to rank rightly before the code shows the cost. Nor was the reviewers'
+side tried: a terminal pass asked whether an invariant's halves can both
+hold, which would lengthen its mandate on one instance. (Basis: measured,
 2027-01-01, the authors' drafts read by the controller and not blind,
 each finding graded alone with its consequence spelled out; judgment,
 for writing neither, an agent's proposal accepted by the maintainer,
-2027-01-01. Runs: as above.)
+2027-01-01.)
 
 ### Pointers, not copies
 
@@ -457,7 +462,7 @@ agent's proposal accepted by the maintainer, 2026-12-19.)
 
 ## Changes
 
-- 2027-01-01: the spec lists each error type its design lets be raised where it was not before, with what stops there; because a sentence in the consumer sweep did not get the trace made, and a required list did on two drafts, one of them not the draft it was written from.
+- 2027-01-01: the spec lists each error type its design lets be raised where it was not before, with what stops there; because a sentence in the consumer sweep got the trace made in only some runs, and a required list in all, on two drafts, one of them not the draft it was written from. Two clauses are rejected on their measurements: the author ranking a promise's breaches ranked them the wrong way, and naming the safe error of a claim an agent decides had little to mend (§ Promises that cannot both hold).
 - 2026-12-20: the 2026-12-19 wording test's hits stand on a blind re-score as well as the hand scoring; because the record called that scoring not blind, and a fresh agent scoring blind against the same key matched the hand scores once two swapped rows were corrected.
 - 2026-12-19: a step no run has shown, in the premise or in a mechanism the design proposes, is measured as the premise is, on a stand-in where the real run costs; because three campaigns argued on paper over such a step that a cheap stand-in later settled, and a wording test showed the clause putting the probe before the presentation where the earlier text did not.
 - 2026-12-17: the premise is measured on each production route that reaches the behaviour, naming any not measured; because a probe at the one layer an incoming item named was taken for every route, and a wording test showed the clause finding the layer in front where the earlier text did not.
